@@ -1,0 +1,227 @@
+{
+  "scope": "Single-core closure; complete algebraic states and Jacobians. Not a new full-reaction robustness campaign.",
+  "network": "Existing unweighted RGG36",
+  "core_one_based": 34,
+  "cases": [
+    {
+      "production_exponent": 2,
+      "resource_cubic": 0.0,
+      "zero_dispersal_fold": 1.3467413364435512,
+      "production_at_fold": 1.8137122272857624,
+      "chi_at_fold": 0.7425330855595336,
+      "phi_qq": -1.1027107663011229,
+      "phi_chi": 4.885202457797675,
+      "checks": [
+        {
+          "DN": 0.0,
+          "kappa": 1.3467413364435512,
+          "full_equilibrium_residual": 2.220446049250313e-15,
+          "null_eigenvalue_abs": 1.3491851596136167e-15,
+          "next_eigenvalue_abs": 0.987471264276075,
+          "other_spectral_abscissa": -0.987471264276075,
+          "core_population": 1.3467413364435512,
+          "min_population": 0.0,
+          "min_resource": 1.0
+        },
+        {
+          "DN": 0.05,
+          "kappa": 1.2983136172703702,
+          "full_equilibrium_residual": 2.67841304690819e-15,
+          "null_eigenvalue_abs": 1.6690581953042846e-15,
+          "next_eigenvalue_abs": 0.9876541044418997,
+          "other_spectral_abscissa": -0.9876541044418997,
+          "core_population": 1.3467413364435503,
+          "min_population": 1.7324134159541076e-13,
+          "min_resource": 1.0
+        },
+        {
+          "DN": 0.2,
+          "kappa": 1.164477577360077,
+          "full_equilibrium_residual": 5.10702591327572e-15,
+          "null_eigenvalue_abs": 8.457838562097132e-15,
+          "next_eigenvalue_abs": 0.9888409554578426,
+          "other_spectral_abscissa": -0.9888409554578426,
+          "core_population": 1.3467413364435494,
+          "min_population": 2.1697229809769452e-08,
+          "min_resource": 1.0
+        },
+        {
+          "DN": 0.35,
+          "kappa": 1.039923377941914,
+          "full_equilibrium_residual": 2.220446049250313e-15,
+          "null_eigenvalue_abs": 6.363896119859067e-15,
+          "next_eigenvalue_abs": 0.9921107575571789,
+          "other_spectral_abscissa": -0.9921107575571789,
+          "core_population": 1.3467413364435512,
+          "min_population": 1.348144447640829e-06,
+          "min_resource": 1.0
+        }
+      ]
+    },
+    {
+      "production_exponent": 3,
+      "resource_cubic": 0.0,
+      "zero_dispersal_fold": 1.5738898161427577,
+      "production_at_fold": 2.41828296971435,
+      "chi_at_fold": 0.6353684925992915,
+      "phi_qq": -2.4810992241775276,
+      "phi_chi": 11.418332815754644,
+      "checks": [
+        {
+          "DN": 0.0,
+          "kappa": 1.5738898161427577,
+          "full_equilibrium_residual": 3.1086244689504383e-15,
+          "null_eigenvalue_abs": 2.4701595596876422e-15,
+          "next_eigenvalue_abs": 0.9501495190068928,
+          "other_spectral_abscissa": -0.9501495190068928,
+          "core_population": 1.5365008051459448,
+          "min_population": 0.0,
+          "min_resource": 0.6666666666666667
+        },
+        {
+          "DN": 0.05,
+          "kappa": 1.525264885256876,
+          "full_equilibrium_residual": 3.1086244689504383e-15,
+          "null_eigenvalue_abs": 3.881319890311156e-15,
+          "next_eigenvalue_abs": 0.9506422300042724,
+          "other_spectral_abscissa": -0.9506422300042724,
+          "core_population": 1.5365008051459448,
+          "min_population": 4.735987412604811e-14,
+          "min_resource": 0.6666666666666667
+        },
+        {
+          "DN": 0.2,
+          "kappa": 1.3899285252835005,
+          "full_equilibrium_residual": 6.2727600891321345e-15,
+          "null_eigenvalue_abs": 3.659562716881073e-15,
+          "next_eigenvalue_abs": 0.953830041558821,
+          "other_spectral_abscissa": -0.953830041558821,
+          "core_population": 1.5365008051459434,
+          "min_population": 7.340393689927677e-09,
+          "min_resource": 0.6666666666666667
+        },
+        {
+          "DN": 0.35,
+          "kappa": 1.2634456468772282,
+          "full_equilibrium_residual": 3.1086244689504383e-15,
+          "null_eigenvalue_abs": 5.0771602828894435e-15,
+          "next_eigenvalue_abs": 0.9583649652664078,
+          "other_spectral_abscissa": -0.9583649652664078,
+          "core_population": 1.5365008051459443,
+          "min_population": 5.047084147978362e-07,
+          "min_resource": 0.6666666666666667
+        }
+      ]
+    },
+    {
+      "production_exponent": 2,
+      "resource_cubic": 0.2,
+      "zero_dispersal_fold": 1.1440783977305815,
+      "production_at_fold": 1.7017059427413397,
+      "chi_at_fold": 0.8740659748349602,
+      "phi_qq": -1.3648718506668487,
+      "phi_chi": 3.893770016760242,
+      "checks": [
+        {
+          "DN": 0.0,
+          "kappa": 1.1440783977305815,
+          "full_equilibrium_residual": 4.391709218509732e-12,
+          "null_eigenvalue_abs": 1.7763568394002505e-15,
+          "next_eigenvalue_abs": 1.1440783977305815,
+          "other_spectral_abscissa": -1.1440783977305815,
+          "core_population": 1.487403263724654,
+          "min_population": 0.0,
+          "min_resource": 0.7691783564234346
+        },
+        {
+          "DN": 0.05,
+          "kappa": 1.0958817475690172,
+          "full_equilibrium_residual": 4.391709218509732e-12,
+          "null_eigenvalue_abs": 4.694310600300366e-15,
+          "next_eigenvalue_abs": 1.0968462993692443,
+          "other_spectral_abscissa": -1.0968462993692443,
+          "core_population": 1.4874032637246548,
+          "min_population": 8.372279571520152e-13,
+          "min_resource": 0.7691783564234346
+        },
+        {
+          "DN": 0.2,
+          "kappa": 0.9636982286246916,
+          "full_equilibrium_residual": 4.391709218509732e-12,
+          "null_eigenvalue_abs": 1.6525173400042308e-15,
+          "next_eigenvalue_abs": 0.9680574609695225,
+          "other_spectral_abscissa": -0.9680574609695225,
+          "core_population": 1.4874032637246555,
+          "min_population": 8.288237980642592e-08,
+          "min_resource": 0.7691783564234346
+        },
+        {
+          "DN": 0.35,
+          "kappa": 0.8412957012348332,
+          "full_equilibrium_residual": 4.391709218509732e-12,
+          "null_eigenvalue_abs": 5.089337962850857e-15,
+          "next_eigenvalue_abs": 0.8498817267675135,
+          "other_spectral_abscissa": -0.8498817267675135,
+          "core_population": 1.4874032637246548,
+          "min_population": 4.652083962371307e-06,
+          "min_resource": 0.7691783564234346
+        }
+      ]
+    },
+    {
+      "production_exponent": 3,
+      "resource_cubic": 0.2,
+      "zero_dispersal_fold": 1.3719365272896453,
+      "production_at_fold": 2.1888485402889057,
+      "chi_at_fold": 0.7288966946419662,
+      "phi_qq": -3.05727278421641,
+      "phi_chi": 9.00888379538091,
+      "checks": [
+        {
+          "DN": 0.0,
+          "kappa": 1.3719365272896453,
+          "full_equilibrium_residual": 3.5383918017828364e-12,
+          "null_eigenvalue_abs": 3.552713678800501e-15,
+          "next_eigenvalue_abs": 1.3719365272896453,
+          "other_spectral_abscissa": -1.3719365272896453,
+          "core_population": 1.5954444660884757,
+          "min_population": 0.0,
+          "min_resource": 0.5389774995448537
+        },
+        {
+          "DN": 0.05,
+          "kappa": 1.323484174877632,
+          "full_equilibrium_residual": 3.5383918017828364e-12,
+          "null_eigenvalue_abs": 7.285896137221788e-15,
+          "next_eigenvalue_abs": 1.3244622859016968,
+          "other_spectral_abscissa": -1.3244622859016968,
+          "core_population": 1.5954444660884763,
+          "min_population": 1.7331877111908487e-13,
+          "min_resource": 0.5389774995448537
+        },
+        {
+          "DN": 0.2,
+          "kappa": 1.1894656287264844,
+          "full_equilibrium_residual": 3.5383918017828364e-12,
+          "null_eigenvalue_abs": 1.1635139983233325e-14,
+          "next_eigenvalue_abs": 1.193991257027499,
+          "other_spectral_abscissa": -1.193991257027499,
+          "core_population": 1.595444466088474,
+          "min_population": 2.227818383454171e-08,
+          "min_resource": 0.5389774995448537
+        },
+        {
+          "DN": 0.35,
+          "kappa": 1.0646763116224482,
+          "full_equilibrium_residual": 3.5383918017828364e-12,
+          "null_eigenvalue_abs": 2.8970156860218315e-15,
+          "next_eigenvalue_abs": 1.0736453277314133,
+          "other_spectral_abscissa": -1.0736453277314133,
+          "core_population": 1.595444466088476,
+          "min_population": 1.4007838926097066e-06,
+          "min_resource": 0.5389774995448537
+        }
+      ]
+    }
+  ]
+}

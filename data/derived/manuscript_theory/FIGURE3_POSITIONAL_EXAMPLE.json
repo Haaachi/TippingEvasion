@@ -1,0 +1,54 @@
+{
+  "network_id": "net_6ccf2e2193b61a55826d",
+  "representative_label": "BA_N16_5_r00",
+  "N": 16,
+  "E": 65,
+  "family": "BA",
+  "generation": {
+    "implementation": "networkx",
+    "node_order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "connected_only": true,
+    "outer_rng": "numpy.random.default_rng(draw_seed)",
+    "accepted_seed_rule": "int(rng.integers(0,2**32-1)) repeated until connected",
+    "draw_seed": 2026100360,
+    "accepted_seed": 2653745730,
+    "connectivity_rejections": 0,
+    "function": "barabasi_albert_graph",
+    "N": 16,
+    "m": 5,
+    "initial_graph": "complete_graph(5)",
+    "initial_nodes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "initial_edges": 10,
+    "edge_count_formula": "10+m*(N-5)",
+    "note": "Do not regenerate with the library default initial star."
+  },
+  "source_graph": {
+    "path": "Computation/legacy/production_evasion_20261003/graphs/BA_N16_5_r00.npz",
+    "sha256": "0c3145e91da86e855784b8c036d6275e9053394d8c12146fa3e70d76c25ff80a"
+  },
+  "figure3b_nodes": 1588,
+  "figure3b_graphs": 97
+}

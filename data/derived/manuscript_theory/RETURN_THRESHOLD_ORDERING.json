@@ -1,0 +1,24 @@
+[
+  {
+    "network": "RGG36",
+    "lambda2": 0.06645188290743491,
+    "DT": 0.4839212605294397,
+    "max_return_test": 0.9520447989750016,
+    "max_return_core_1based": 34,
+    "predicted_DP": 0.39980479244626954,
+    "predicted_last_core_1based": 34,
+    "capacity_return_at_half_max": 0.9434689861735062,
+    "scope": "Single-core closure; not a global full-model persistence envelope."
+  },
+  {
+    "network": "Star5",
+    "lambda2": 1.0,
+    "DT": 0.3333333333333333,
+    "max_return_test": 1.0228963604812142,
+    "max_return_core_1based": 2,
+    "predicted_DP": 0.3728563832926524,
+    "predicted_last_core_1based": 4,
+    "capacity_return_at_half_max": 0.9352195295828244,
+    "scope": "Single-core closure; not a global full-model persistence envelope."
+  }
+]

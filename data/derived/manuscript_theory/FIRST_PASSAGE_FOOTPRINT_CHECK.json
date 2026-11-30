@@ -1,0 +1,2170 @@
+{
+  "scope": "Algebraic check on the existing 36-node RGG; no ODE or random-walk sampling.",
+  "claim": "At the single-core closure fold, N_j/N_c=E_j exp[-(kappa_hat/DN) T_c], with all noncore-to-core ratios strictly increasing in DN.",
+  "cases": 216,
+  "max_hitting_error": 8.881784197001252e-16,
+  "max_derivative_identity_error": 3.2741809263825417e-11,
+  "minimum_noncore_derivative": 3.534851928060751e-23,
+  "rows": [
+    {
+      "core": 1,
+      "DN": 0.01,
+      "capacity": 2.0287833451597863,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 7.526154156608766e-16,
+      "minimum_ratio": 9.31592677525139e-19,
+      "maximum_ratio": 0.004904656831963294
+    },
+    {
+      "core": 1,
+      "DN": 0.05,
+      "capacity": 1.8347087034509555,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 8.393693474011463e-11,
+      "minimum_ratio": 4.996991442039405e-13,
+      "maximum_ratio": 0.026497200564230085
+    },
+    {
+      "core": 1,
+      "DN": 0.1,
+      "capacity": 1.6041055117394845,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 1.6818707500020178e-08,
+      "minimum_ratio": 1.9101913690248403e-10,
+      "maximum_ratio": 0.05838740718673497
+    },
+    {
+      "core": 1,
+      "DN": 0.2,
+      "capacity": 1.1908519966942523,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 5.151157393398078e-06,
+      "minimum_ratio": 1.0809895361755962e-07,
+      "maximum_ratio": 0.14080466845569897
+    },
+    {
+      "core": 1,
+      "DN": 0.35,
+      "capacity": 0.726435835929918,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.0006872455424374108,
+      "minimum_ratio": 2.4915109074735248e-05,
+      "maximum_ratio": 0.3061212015933006
+    },
+    {
+      "core": 1,
+      "DN": 0.45,
+      "capacity": 0.5277597484190265,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 2.6645352591003757e-15,
+      "minimum_noncore_derivative": 0.005109436629601278,
+      "minimum_ratio": 0.0002593266551671162,
+      "maximum_ratio": 0.4225954894471086
+    },
+    {
+      "core": 2,
+      "DN": 0.01,
+      "capacity": 1.4977222866543702,
+      "hitting_error": 2.6020852139652106e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 5.706575463376745e-19,
+      "minimum_ratio": 5.74713563485831e-22,
+      "maximum_ratio": 0.006589103100523053
+    },
+    {
+      "core": 2,
+      "DN": 0.05,
+      "capacity": 1.4208342414347739,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 4.547473508864641e-13,
+      "minimum_noncore_derivative": 8.308700006368806e-13,
+      "minimum_ratio": 4.291366485812918e-15,
+      "maximum_ratio": 0.032910295993539854
+    },
+    {
+      "core": 2,
+      "DN": 0.1,
+      "capacity": 1.3303730984060882,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 3.062231134478337e-10,
+      "minimum_ratio": 3.248409415640404e-12,
+      "maximum_ratio": 0.06559730707111773
+    },
+    {
+      "core": 2,
+      "DN": 0.2,
+      "capacity": 1.1672324315843612,
+      "hitting_error": 5.204170427930421e-18,
+      "derivative_identity_error": 5.684341886080802e-14,
+      "minimum_noncore_derivative": 8.875971843489842e-08,
+      "minimum_ratio": 1.966372870620293e-09,
+      "maximum_ratio": 0.12942999307865688
+    },
+    {
+      "core": 2,
+      "DN": 0.35,
+      "capacity": 0.9625185468224793,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 6.611589335302141e-06,
+      "minimum_ratio": 2.708750777980395e-07,
+      "maximum_ratio": 0.21871832598920785
+    },
+    {
+      "core": 2,
+      "DN": 0.45,
+      "capacity": 0.8489794215757428,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 8.881784197001252e-16,
+      "minimum_noncore_derivative": 4.099730132741809e-05,
+      "minimum_ratio": 2.2367919378120075e-06,
+      "maximum_ratio": 0.27271792421060104
+    },
+    {
+      "core": 3,
+      "DN": 0.01,
+      "capacity": 2.453229675359945,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 3.734123788147908e-14,
+      "minimum_ratio": 5.2026497142921945e-17,
+      "maximum_ratio": 0.004043429850771206
+    },
+    {
+      "core": 3,
+      "DN": 0.05,
+      "capacity": 2.1029179532296465,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 3.410605131648481e-13,
+      "minimum_noncore_derivative": 1.3448886679582144e-09,
+      "minimum_ratio": 8.462550064914662e-12,
+      "maximum_ratio": 0.022721701696573646
+    },
+    {
+      "core": 3,
+      "DN": 0.1,
+      "capacity": 1.6892299224275575,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 2.5984848256620377e-07,
+      "minimum_ratio": 2.8826763672719848e-09,
+      "maximum_ratio": 0.053251166285952674
+    },
+    {
+      "core": 3,
+      "DN": 0.2,
+      "capacity": 0.9969381556943586,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 4.263256414560601e-14,
+      "minimum_noncore_derivative": 0.0001466329072050153,
+      "minimum_ratio": 2.737553311022799e-06,
+      "maximum_ratio": 0.14953390577267578
+    },
+    {
+      "core": 3,
+      "DN": 0.35,
+      "capacity": 0.462044815602606,
+      "hitting_error": 3.3306690738754696e-16,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 0.017873411802871372,
+      "minimum_ratio": 0.0007528202312484145,
+      "maximum_ratio": 0.362678833765296
+    },
+    {
+      "core": 3,
+      "DN": 0.45,
+      "capacity": 0.3307477291250567,
+      "hitting_error": 4.440892098500626e-16,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 0.06334813527513246,
+      "minimum_ratio": 0.004616929374382749,
+      "maximum_ratio": 0.4828474982208337
+    },
+    {
+      "core": 4,
+      "DN": 0.01,
+      "capacity": 1.673337033307606,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 1.9355925484562658e-19,
+      "minimum_ratio": 1.9366457993599172e-22,
+      "maximum_ratio": 0.005905706071014279
+    },
+    {
+      "core": 4,
+      "DN": 0.05,
+      "capacity": 1.557648147536051,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 3.704393471610857e-13,
+      "minimum_ratio": 1.855985155062652e-15,
+      "maximum_ratio": 0.030191475045022956
+    },
+    {
+      "core": 4,
+      "DN": 0.1,
+      "capacity": 1.421426261219104,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 1.860111544815781e-10,
+      "minimum_ratio": 1.866372296575507e-12,
+      "maximum_ratio": 0.06192308923673782
+    },
+    {
+      "core": 4,
+      "DN": 0.2,
+      "capacity": 1.1782747191110916,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 9.105231217058772e-08,
+      "minimum_ratio": 1.8392103395044094e-09,
+      "maximum_ratio": 0.1290332478087903
+    },
+    {
+      "core": 4,
+      "DN": 0.35,
+      "capacity": 0.8876930072874251,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 8.881784197001252e-15,
+      "minimum_noncore_derivative": 1.194336358000834e-05,
+      "minimum_ratio": 4.3711504013624837e-07,
+      "maximum_ratio": 0.2342624166444804
+    },
+    {
+      "core": 4,
+      "DN": 0.45,
+      "capacity": 0.7399626348879417,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 6.217248937900877e-15,
+      "minimum_noncore_derivative": 9.378610442544191e-05,
+      "minimum_ratio": 4.612912592835962e-06,
+      "maximum_ratio": 0.30371748420591044
+    },
+    {
+      "core": 5,
+      "DN": 0.01,
+      "capacity": 2.3451101332083377,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 2.546585164964199e-11,
+      "minimum_noncore_derivative": 5.086541520737135e-14,
+      "minimum_ratio": 7.10800874060446e-17,
+      "maximum_ratio": 0.0042281414735523834
+    },
+    {
+      "core": 5,
+      "DN": 0.05,
+      "capacity": 2.033996923932179,
+      "hitting_error": 1.734723475976807e-17,
+      "derivative_identity_error": 5.684341886080801e-13,
+      "minimum_noncore_derivative": 1.6481633394607757e-09,
+      "minimum_ratio": 1.0537685624238103e-11,
+      "maximum_ratio": 0.023436910687202956
+    },
+    {
+      "core": 5,
+      "DN": 0.1,
+      "capacity": 1.6665359412896183,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 2.723401497801974e-07,
+      "minimum_ratio": 3.1256584235725407e-09,
+      "maximum_ratio": 0.05371774810374836
+    },
+    {
+      "core": 5,
+      "DN": 0.2,
+      "capacity": 1.0433957641484752,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 0.00010916568460478705,
+      "minimum_ratio": 2.1568380935378696e-06,
+      "maximum_ratio": 0.14236048609188326
+    },
+    {
+      "core": 5,
+      "DN": 0.35,
+      "capacity": 0.5155576189514337,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 8.881784197001252e-15,
+      "minimum_noncore_derivative": 0.012105526851634248,
+      "minimum_ratio": 0.000500496480944413,
+      "maximum_ratio": 0.33042155796389894
+    },
+    {
+      "core": 5,
+      "DN": 0.45,
+      "capacity": 0.3682484925145483,
+      "hitting_error": 2.7755575615628914e-16,
+      "derivative_identity_error": 1.509903313490213e-14,
+      "minimum_noncore_derivative": 0.047937513818642224,
+      "minimum_ratio": 0.0032989044283990854,
+      "maximum_ratio": 0.4429509200656258
+    },
+    {
+      "core": 6,
+      "DN": 0.01,
+      "capacity": 1.2923289083783214,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 1.0913936421275139e-11,
+      "minimum_noncore_derivative": 4.868087315639844e-22,
+      "minimum_ratio": 4.1247826635998627e-25,
+      "maximum_ratio": 0.007563283531563842
+    },
+    {
+      "core": 6,
+      "DN": 0.05,
+      "capacity": 1.2540384796217434,
+      "hitting_error": 4.0657581468206416e-20,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 1.0655360764172069e-14,
+      "minimum_ratio": 4.7883620922830604e-17,
+      "maximum_ratio": 0.0357040815747534
+    },
+    {
+      "core": 6,
+      "DN": 0.1,
+      "capacity": 1.208941943738487,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 9.086552101097169e-12,
+      "minimum_ratio": 8.675289368534767e-14,
+      "maximum_ratio": 0.06688668195481191
+    },
+    {
+      "core": 6,
+      "DN": 0.2,
+      "capacity": 1.126133496738669,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 4.350985061466046e-09,
+      "minimum_ratio": 9.104345091656631e-11,
+      "maximum_ratio": 0.1194011059783194
+    },
+    {
+      "core": 6,
+      "DN": 0.35,
+      "capacity": 1.0158995439900933,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 1.0658141036401503e-14,
+      "minimum_noncore_derivative": 3.754729981933398e-07,
+      "minimum_ratio": 1.5102387533869735e-08,
+      "maximum_ratio": 0.181846481277392
+    },
+    {
+      "core": 6,
+      "DN": 0.45,
+      "capacity": 0.9496237086625208,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 2.6645352591003757e-15,
+      "minimum_noncore_derivative": 2.367463285780199e-06,
+      "minimum_ratio": 1.2812010111960085e-07,
+      "maximum_ratio": 0.21637874026559084
+    },
+    {
+      "core": 7,
+      "DN": 0.01,
+      "capacity": 1.9721742425970283,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 6.998856419989623e-18,
+      "minimum_ratio": 7.704361799436824e-21,
+      "maximum_ratio": 0.005019893598452359
+    },
+    {
+      "core": 7,
+      "DN": 0.05,
+      "capacity": 1.7785189778373558,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 3.976088187536635e-12,
+      "minimum_ratio": 2.1098319427979208e-14,
+      "maximum_ratio": 0.02665403520612206
+    },
+    {
+      "core": 7,
+      "DN": 0.1,
+      "capacity": 1.5500700178825508,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 1.6169801607065233e-09,
+      "minimum_ratio": 1.6446072051887585e-11,
+      "maximum_ratio": 0.05750775291242404
+    },
+    {
+      "core": 7,
+      "DN": 0.2,
+      "capacity": 1.149409507445572,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 6.394884621840902e-14,
+      "minimum_noncore_derivative": 9.637810201024888e-07,
+      "minimum_ratio": 1.8475673401501906e-08,
+      "maximum_ratio": 0.13335034584988972
+    },
+    {
+      "core": 7,
+      "DN": 0.35,
+      "capacity": 0.7219260279042078,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 8.881784197001252e-15,
+      "minimum_noncore_derivative": 0.00017785714376510755,
+      "minimum_ratio": 6.222585743550181e-06,
+      "maximum_ratio": 0.2779538727952495
+    },
+    {
+      "core": 7,
+      "DN": 0.45,
+      "capacity": 0.5495581196575464,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 0.0013251547068348036,
+      "minimum_ratio": 6.74133881496041e-05,
+      "maximum_ratio": 0.3790425029576766
+    },
+    {
+      "core": 8,
+      "DN": 0.01,
+      "capacity": 1.819161515576086,
+      "hitting_error": 2.6020852139652106e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 1.697097026221698e-19,
+      "minimum_ratio": 1.6902719007903806e-22,
+      "maximum_ratio": 0.00546666687973611
+    },
+    {
+      "core": 8,
+      "DN": 0.05,
+      "capacity": 1.66458381531068,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.0231815394945443e-12,
+      "minimum_noncore_derivative": 3.9562987486647786e-13,
+      "minimum_ratio": 1.939301218083885e-15,
+      "maximum_ratio": 0.029117908520065634
+    },
+    {
+      "core": 8,
+      "DN": 0.1,
+      "capacity": 1.4825802088499842,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 2.510000097407016e-10,
+      "minimum_ratio": 2.4173957462587555e-12,
+      "maximum_ratio": 0.06280090334967024
+    },
+    {
+      "core": 8,
+      "DN": 0.2,
+      "capacity": 1.1619455048271876,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 1.846020086005459e-07,
+      "minimum_ratio": 3.4894961538334056e-09,
+      "maximum_ratio": 0.14326841852817956
+    },
+    {
+      "core": 8,
+      "DN": 0.35,
+      "capacity": 0.8031885658990394,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 1.2434497875801753e-14,
+      "minimum_noncore_derivative": 3.495990671534657e-05,
+      "minimum_ratio": 1.2102706269606764e-06,
+      "maximum_ratio": 0.2840379761139139
+    },
+    {
+      "core": 8,
+      "DN": 0.45,
+      "capacity": 0.6410075531930585,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 0.000290604252073019,
+      "minimum_ratio": 1.4036523031475732e-05,
+      "maximum_ratio": 0.37623808276378873
+    },
+    {
+      "core": 9,
+      "DN": 0.01,
+      "capacity": 2.4056210907657216,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 9.892532314917327e-16,
+      "minimum_ratio": 1.2075694541037308e-18,
+      "maximum_ratio": 0.004139314839253089
+    },
+    {
+      "core": 9,
+      "DN": 0.05,
+      "capacity": 2.055729340803458,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 1.5916157281026244e-12,
+      "minimum_noncore_derivative": 1.8808274449429118e-10,
+      "minimum_ratio": 1.0425294649848597e-12,
+      "maximum_ratio": 0.02368143079599064
+    },
+    {
+      "core": 9,
+      "DN": 0.1,
+      "capacity": 1.6446852246855341,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 7.71471823089483e-08,
+      "minimum_ratio": 7.61196945128042e-10,
+      "maximum_ratio": 0.056647438665901426
+    },
+    {
+      "core": 9,
+      "DN": 0.2,
+      "capacity": 0.9731352039860828,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 8.51310221456859e-05,
+      "minimum_ratio": 1.4812328713544672e-06,
+      "maximum_ratio": 0.16182410685196125
+    },
+    {
+      "core": 9,
+      "DN": 0.35,
+      "capacity": 0.47567828925464595,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 0.012249187852951432,
+      "minimum_ratio": 0.0005062283966445306,
+      "maximum_ratio": 0.3756310144434635
+    },
+    {
+      "core": 9,
+      "DN": 0.45,
+      "capacity": 0.3492002138617332,
+      "hitting_error": 5.551115123125783e-16,
+      "derivative_identity_error": 5.773159728050814e-15,
+      "minimum_noncore_derivative": 0.046019908699634245,
+      "minimum_ratio": 0.00324640274518222,
+      "maximum_ratio": 0.4895012450850388
+    },
+    {
+      "core": 10,
+      "DN": 0.01,
+      "capacity": 1.8481089412139946,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 1.4551915228366852e-11,
+      "minimum_noncore_derivative": 1.1015228063899104e-19,
+      "minimum_ratio": 1.0960997029108371e-22,
+      "maximum_ratio": 0.005325111869150965
+    },
+    {
+      "core": 10,
+      "DN": 0.05,
+      "capacity": 1.6933371276716402,
+      "hitting_error": 3.469446951953614e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 2.6740106913803824e-13,
+      "minimum_ratio": 1.3047479994484935e-15,
+      "maximum_ratio": 0.027207020863626037
+    },
+    {
+      "core": 10,
+      "DN": 0.1,
+      "capacity": 1.5102738557988875,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.4210854715202004e-13,
+      "minimum_noncore_derivative": 1.791372852849676e-10,
+      "minimum_ratio": 1.7082264090959791e-12,
+      "maximum_ratio": 0.055963285757994835
+    },
+    {
+      "core": 10,
+      "DN": 0.2,
+      "capacity": 1.182765756657532,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 1.509283895136728e-07,
+      "minimum_ratio": 2.7803432004898983e-09,
+      "maximum_ratio": 0.11892891045266235
+    },
+    {
+      "core": 10,
+      "DN": 0.35,
+      "capacity": 0.8036299945618003,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 3.6965970417524694e-05,
+      "minimum_ratio": 1.215113820834016e-06,
+      "maximum_ratio": 0.22909478180574944
+    },
+    {
+      "core": 10,
+      "DN": 0.45,
+      "capacity": 0.6296872554321021,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 4.440892098500626e-15,
+      "minimum_noncore_derivative": 0.0003510364158185529,
+      "minimum_ratio": 1.6108627891859985e-05,
+      "maximum_ratio": 0.31030903451168057
+    },
+    {
+      "core": 11,
+      "DN": 0.01,
+      "capacity": 1.7554431300376665,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 1.125989817778343e-21,
+      "minimum_ratio": 1.0182951321732481e-24,
+      "maximum_ratio": 0.005664298302466164
+    },
+    {
+      "core": 11,
+      "DN": 0.05,
+      "capacity": 1.601189176516681,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 1.4112319491739582e-14,
+      "minimum_ratio": 6.253392817546275e-17,
+      "maximum_ratio": 0.030279868551233137
+    },
+    {
+      "core": 11,
+      "DN": 0.1,
+      "capacity": 1.4207904264299236,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 5.684341886080802e-14,
+      "minimum_noncore_derivative": 1.9444286322276154e-11,
+      "minimum_ratio": 1.686692349010703e-13,
+      "maximum_ratio": 0.06573186739544266
+    },
+    {
+      "core": 11,
+      "DN": 0.2,
+      "capacity": 1.1106849095626583,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 3.142936962123897e-08,
+      "minimum_ratio": 5.386133740457552e-10,
+      "maximum_ratio": 0.15217763082693078
+    },
+    {
+      "core": 11,
+      "DN": 0.35,
+      "capacity": 0.7884503100891681,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 9.134584483185998e-06,
+      "minimum_ratio": 3.0125182952876677e-07,
+      "maximum_ratio": 0.30399169663747283
+    },
+    {
+      "core": 11,
+      "DN": 0.45,
+      "capacity": 0.654483927328528,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 7.949764754971929e-05,
+      "minimum_ratio": 3.7810931564929023e-06,
+      "maximum_ratio": 0.40004393528184634
+    },
+    {
+      "core": 12,
+      "DN": 0.01,
+      "capacity": 2.4406451555514437,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 7.087932297104242e-16,
+      "minimum_ratio": 8.650932045026387e-19,
+      "maximum_ratio": 0.004064238533449688
+    },
+    {
+      "core": 12,
+      "DN": 0.05,
+      "capacity": 2.0904344474247942,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 3.410605131648481e-13,
+      "minimum_noncore_derivative": 1.355699948250731e-10,
+      "minimum_ratio": 7.507938249102342e-13,
+      "maximum_ratio": 0.02286983800849751
+    },
+    {
+      "core": 12,
+      "DN": 0.1,
+      "capacity": 1.6773744455964386,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.7053025658242404e-13,
+      "minimum_noncore_derivative": 5.6444399386014795e-08,
+      "minimum_ratio": 5.549122353768242e-10,
+      "maximum_ratio": 0.053763177563810244
+    },
+    {
+      "core": 12,
+      "DN": 0.2,
+      "capacity": 0.9901568704853257,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 6.975845531823034e-05,
+      "minimum_ratio": 1.181809644172324e-06,
+      "maximum_ratio": 0.1519432732564972
+    },
+    {
+      "core": 12,
+      "DN": 0.35,
+      "capacity": 0.46545802742829084,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 1.2434497875801753e-14,
+      "minimum_noncore_derivative": 0.012941069061193881,
+      "minimum_ratio": 0.0005134257474813078,
+      "maximum_ratio": 0.3669263207388735
+    },
+    {
+      "core": 12,
+      "DN": 0.45,
+      "capacity": 0.33594107511614424,
+      "hitting_error": 8.881784197001252e-16,
+      "derivative_identity_error": 9.769962616701378e-15,
+      "minimum_noncore_derivative": 0.05053641596674578,
+      "minimum_ratio": 0.0034944245503517528,
+      "maximum_ratio": 0.48670161181035726
+    },
+    {
+      "core": 13,
+      "DN": 0.01,
+      "capacity": 1.824286573235744,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 1.0913936421275139e-11,
+      "minimum_noncore_derivative": 1.0505019631942426e-17,
+      "minimum_ratio": 1.1607491694443715e-20,
+      "maximum_ratio": 0.0054513953543771825
+    },
+    {
+      "core": 13,
+      "DN": 0.05,
+      "capacity": 1.6697283651778525,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 9.094947017729282e-13,
+      "minimum_noncore_derivative": 5.1289325393483245e-12,
+      "minimum_ratio": 2.772119957665209e-14,
+      "maximum_ratio": 0.02903138301593963
+    },
+    {
+      "core": 13,
+      "DN": 0.1,
+      "capacity": 1.48790383645412,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 3.979039320256561e-13,
+      "minimum_noncore_derivative": 1.7244721866318988e-09,
+      "minimum_ratio": 1.8180717979407632e-11,
+      "maximum_ratio": 0.06259499245857209
+    },
+    {
+      "core": 13,
+      "DN": 0.2,
+      "capacity": 1.1684278968948403,
+      "hitting_error": 4.163336342344337e-17,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 7.090687466446131e-07,
+      "minimum_ratio": 1.4506123540886817e-08,
+      "maximum_ratio": 0.14255332830049403
+    },
+    {
+      "core": 13,
+      "DN": 0.35,
+      "capacity": 0.8105295621921632,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 9.034776721187592e-05,
+      "minimum_ratio": 3.3348922567630025e-06,
+      "maximum_ratio": 0.28069686980137293
+    },
+    {
+      "core": 13,
+      "DN": 0.45,
+      "capacity": 0.6445890478578762,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.0006697406191335692,
+      "minimum_ratio": 3.384478275527452e-05,
+      "maximum_ratio": 0.36976641774729685
+    },
+    {
+      "core": 14,
+      "DN": 0.01,
+      "capacity": 2.332450020772724,
+      "hitting_error": 3.469446951953614e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 1.0110943302949508e-15,
+      "minimum_ratio": 1.237813236393932e-18,
+      "maximum_ratio": 0.004251041536755302
+    },
+    {
+      "core": 14,
+      "DN": 0.05,
+      "capacity": 2.021438079676079,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 5.684341886080801e-13,
+      "minimum_noncore_derivative": 1.713077590503903e-10,
+      "minimum_ratio": 9.643004226842987e-13,
+      "maximum_ratio": 0.02359538926556272
+    },
+    {
+      "core": 14,
+      "DN": 0.1,
+      "capacity": 1.654589670818919,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 5.969917329613295e-08,
+      "minimum_ratio": 6.075340026217544e-10,
+      "maximum_ratio": 0.05423540549681745
+    },
+    {
+      "core": 14,
+      "DN": 0.2,
+      "capacity": 1.036112842804464,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 5.049043978898571e-05,
+      "minimum_ratio": 9.04446859227077e-07,
+      "maximum_ratio": 0.14450549590826212
+    },
+    {
+      "core": 14,
+      "DN": 0.35,
+      "capacity": 0.5186232895425358,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 0.008498606265541822,
+      "minimum_ratio": 0.0003303973999836356,
+      "maximum_ratio": 0.33383051384799345
+    },
+    {
+      "core": 14,
+      "DN": 0.45,
+      "capacity": 0.3738034529808825,
+      "hitting_error": 4.440892098500626e-16,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 0.0372642731484518,
+      "minimum_ratio": 0.0024318736486048523,
+      "maximum_ratio": 0.4455212578813528
+    },
+    {
+      "core": 15,
+      "DN": 0.01,
+      "capacity": 1.7554431300376676,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 1.125989817778335e-21,
+      "minimum_ratio": 1.0182951321732404e-24,
+      "maximum_ratio": 0.0056642983024661605
+    },
+    {
+      "core": 15,
+      "DN": 0.05,
+      "capacity": 1.6011891765166804,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 4.547473508864641e-13,
+      "minimum_noncore_derivative": 1.4112319491739643e-14,
+      "minimum_ratio": 6.253392817546305e-17,
+      "maximum_ratio": 0.030279868551233154
+    },
+    {
+      "core": 15,
+      "DN": 0.1,
+      "capacity": 1.4207904264299234,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 1.944428632227625e-11,
+      "minimum_ratio": 1.6866923490107108e-13,
+      "maximum_ratio": 0.06573186739544269
+    },
+    {
+      "core": 15,
+      "DN": 0.2,
+      "capacity": 1.1106849095626583,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 7.815970093361102e-14,
+      "minimum_noncore_derivative": 3.1429369621238996e-08,
+      "minimum_ratio": 5.386133740457552e-10,
+      "maximum_ratio": 0.15217763082693078
+    },
+    {
+      "core": 15,
+      "DN": 0.35,
+      "capacity": 0.7884503100891661,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 9.13458448318615e-06,
+      "minimum_ratio": 3.0125182952877196e-07,
+      "maximum_ratio": 0.30399169663747333
+    },
+    {
+      "core": 15,
+      "DN": 0.45,
+      "capacity": 0.6544839273285271,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 4.440892098500626e-15,
+      "minimum_noncore_derivative": 7.949764754971979e-05,
+      "minimum_ratio": 3.781093156492928e-06,
+      "maximum_ratio": 0.4000439352818467
+    },
+    {
+      "core": 16,
+      "DN": 0.01,
+      "capacity": 1.6865315903610112,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 2.0937300194654267e-17,
+      "minimum_ratio": 2.3257817034653594e-20,
+      "maximum_ratio": 0.005860039914623152
+    },
+    {
+      "core": 16,
+      "DN": 0.05,
+      "capacity": 1.5708086610000023,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 5.684341886080801e-13,
+      "minimum_noncore_derivative": 8.282807692018461e-12,
+      "minimum_ratio": 4.593389956701347e-14,
+      "maximum_ratio": 0.029952212434994522
+    },
+    {
+      "core": 16,
+      "DN": 0.1,
+      "capacity": 1.4344693205524,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 2.1615281137832964e-09,
+      "minimum_ratio": 2.392440694541334e-11,
+      "maximum_ratio": 0.061405447442304056
+    },
+    {
+      "core": 16,
+      "DN": 0.2,
+      "capacity": 1.1906608486855743,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 5.679886133796638e-07,
+      "minimum_ratio": 1.2583311779877228e-08,
+      "maximum_ratio": 0.1276136081275609
+    },
+    {
+      "core": 16,
+      "DN": 0.35,
+      "capacity": 0.8965197820574319,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 4.744665540243316e-05,
+      "minimum_ratio": 1.8846090486308423e-06,
+      "maximum_ratio": 0.22909528605669344
+    },
+    {
+      "core": 16,
+      "DN": 0.45,
+      "capacity": 0.7432209062163264,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 8.881784197001252e-16,
+      "minimum_noncore_derivative": 0.0003178708522968882,
+      "minimum_ratio": 1.6738606315985606e-05,
+      "maximum_ratio": 0.29359176669961096
+    },
+    {
+      "core": 17,
+      "DN": 0.01,
+      "capacity": 1.6196753545570863,
+      "hitting_error": 2.6020852139652106e-18,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 3.5348519280607656e-23,
+      "minimum_ratio": 2.946595781077623e-26,
+      "maximum_ratio": 0.006135745879838318
+    },
+    {
+      "core": 17,
+      "DN": 0.05,
+      "capacity": 1.5042229421352533,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 1.703578675791247e-15,
+      "minimum_ratio": 7.106394931458435e-18,
+      "maximum_ratio": 0.032114890865268586
+    },
+    {
+      "core": 17,
+      "DN": 0.1,
+      "capacity": 1.3691352489559052,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 3.428475893510493e-12,
+      "minimum_ratio": 2.866190152276391e-14,
+      "maximum_ratio": 0.06762809157073942
+    },
+    {
+      "core": 17,
+      "DN": 0.2,
+      "capacity": 1.1330954971297795,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 3.552713678800501e-14,
+      "minimum_noncore_derivative": 6.399291518602476e-09,
+      "minimum_ratio": 1.0891509995727321e-10,
+      "maximum_ratio": 0.14670950773636082
+    },
+    {
+      "core": 17,
+      "DN": 0.35,
+      "capacity": 0.8679353457016583,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 1.2434497875801753e-14,
+      "minimum_noncore_derivative": 1.98120670517734e-06,
+      "minimum_ratio": 6.397729687107212e-08,
+      "maximum_ratio": 0.27269002113983554
+    },
+    {
+      "core": 17,
+      "DN": 0.45,
+      "capacity": 0.7430897726904774,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 8.881784197001252e-16,
+      "minimum_noncore_derivative": 1.9511694649230095e-05,
+      "minimum_ratio": 8.802496872651219e-07,
+      "maximum_ratio": 0.3513827053799192
+    },
+    {
+      "core": 18,
+      "DN": 0.01,
+      "capacity": 1.8242865732357454,
+      "hitting_error": 2.6020852139652106e-18,
+      "derivative_identity_error": 1.8189894035458565e-11,
+      "minimum_noncore_derivative": 1.0505019631942373e-17,
+      "minimum_ratio": 1.1607491694443653e-20,
+      "maximum_ratio": 0.005451395354377179
+    },
+    {
+      "core": 18,
+      "DN": 0.05,
+      "capacity": 1.6697283651778505,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 3.410605131648481e-13,
+      "minimum_noncore_derivative": 5.128932539348371e-12,
+      "minimum_ratio": 2.772119957665235e-14,
+      "maximum_ratio": 0.02903138301593966
+    },
+    {
+      "core": 18,
+      "DN": 0.1,
+      "capacity": 1.4879038364541197,
+      "hitting_error": 4.163336342344337e-17,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 1.7244721866319002e-09,
+      "minimum_ratio": 1.8180717979407655e-11,
+      "maximum_ratio": 0.06259499245857209
+    },
+    {
+      "core": 18,
+      "DN": 0.2,
+      "capacity": 1.1684278968948403,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 7.090687466446127e-07,
+      "minimum_ratio": 1.4506123540886814e-08,
+      "maximum_ratio": 0.14255332830049403
+    },
+    {
+      "core": 18,
+      "DN": 0.35,
+      "capacity": 0.8105295621921643,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 9.034776721187517e-05,
+      "minimum_ratio": 3.334892256762976e-06,
+      "maximum_ratio": 0.2806968698013726
+    },
+    {
+      "core": 18,
+      "DN": 0.45,
+      "capacity": 0.6445890478578746,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 9.769962616701378e-15,
+      "minimum_noncore_derivative": 0.0006697406191335767,
+      "minimum_ratio": 3.384478275527489e-05,
+      "maximum_ratio": 0.36976641774729735
+    },
+    {
+      "core": 19,
+      "DN": 0.01,
+      "capacity": 2.4056210907657167,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 9.892532314917494e-16,
+      "minimum_ratio": 1.207569454103751e-18,
+      "maximum_ratio": 0.0041393148392530965
+    },
+    {
+      "core": 19,
+      "DN": 0.05,
+      "capacity": 2.055729340803456,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.0231815394945443e-12,
+      "minimum_noncore_derivative": 1.8808274449429242e-10,
+      "minimum_ratio": 1.0425294649848664e-12,
+      "maximum_ratio": 0.02368143079599067
+    },
+    {
+      "core": 19,
+      "DN": 0.1,
+      "capacity": 1.6446852246855346,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 7.714718230894823e-08,
+      "minimum_ratio": 7.611969451280412e-10,
+      "maximum_ratio": 0.0566474386659014
+    },
+    {
+      "core": 19,
+      "DN": 0.2,
+      "capacity": 0.973135203986083,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 8.51310221456857e-05,
+      "minimum_ratio": 1.4812328713544649e-06,
+      "maximum_ratio": 0.1618241068519612
+    },
+    {
+      "core": 19,
+      "DN": 0.35,
+      "capacity": 0.4756782892546456,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 0.012249187852951444,
+      "minimum_ratio": 0.0005062283966445312,
+      "maximum_ratio": 0.3756310144434634
+    },
+    {
+      "core": 19,
+      "DN": 0.45,
+      "capacity": 0.34920021386173067,
+      "hitting_error": 5.551115123125783e-16,
+      "derivative_identity_error": 4.884981308350689e-15,
+      "minimum_noncore_derivative": 0.046019908699635105,
+      "minimum_ratio": 0.0032464027451822816,
+      "maximum_ratio": 0.48950124508503984
+    },
+    {
+      "core": 20,
+      "DN": 0.01,
+      "capacity": 1.6621725424409388,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 4.09440461845726e-19,
+      "minimum_ratio": 4.1002298582923932e-22,
+      "maximum_ratio": 0.005980034029218212
+    },
+    {
+      "core": 20,
+      "DN": 0.05,
+      "capacity": 1.5465174767449845,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 7.54887475159996e-13,
+      "minimum_ratio": 3.797898993697901e-15,
+      "maximum_ratio": 0.03129015826281494
+    },
+    {
+      "core": 20,
+      "DN": 0.1,
+      "capacity": 1.4104567252281122,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 3.62794808231299e-10,
+      "minimum_ratio": 3.6689279855172584e-12,
+      "maximum_ratio": 0.06596542598080238
+    },
+    {
+      "core": 20,
+      "DN": 0.2,
+      "capacity": 1.1685583003752373,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 1.632791935972534e-07,
+      "minimum_ratio": 3.349718088433104e-09,
+      "maximum_ratio": 0.1440490981093894
+    },
+    {
+      "core": 20,
+      "DN": 0.35,
+      "capacity": 0.8835758872389261,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 1.2434497875801753e-14,
+      "minimum_noncore_derivative": 1.8705926311124452e-05,
+      "minimum_ratio": 7.062504153490453e-07,
+      "maximum_ratio": 0.2726019814224306
+    },
+    {
+      "core": 20,
+      "DN": 0.45,
+      "capacity": 0.7411829856742356,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 0.00013364385011655576,
+      "minimum_ratio": 6.852395336566347e-06,
+      "maximum_ratio": 0.35618119240392987
+    },
+    {
+      "core": 21,
+      "DN": 0.01,
+      "capacity": 1.8113296337942437,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 1.4712068772299295e-17,
+      "minimum_ratio": 1.62782139395357e-20,
+      "maximum_ratio": 0.005490492565349802
+    },
+    {
+      "core": 21,
+      "DN": 0.05,
+      "capacity": 1.6567781921332387,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 4.547473508864641e-13,
+      "minimum_noncore_derivative": 6.799536877364055e-12,
+      "minimum_ratio": 3.69982577861539e-14,
+      "maximum_ratio": 0.029293749242212216
+    },
+    {
+      "core": 21,
+      "DN": 0.1,
+      "capacity": 1.4748946235518314,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 2.137105222586272e-09,
+      "minimum_ratio": 2.2821644592581787e-11,
+      "maximum_ratio": 0.06347458413459349
+    },
+    {
+      "core": 21,
+      "DN": 0.2,
+      "capacity": 1.155247850850734,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 5.684341886080802e-14,
+      "minimum_noncore_derivative": 7.763046081698103e-07,
+      "minimum_ratio": 1.6239285256007118e-08,
+      "maximum_ratio": 0.14716640609963214
+    },
+    {
+      "core": 21,
+      "DN": 0.35,
+      "capacity": 0.8013181368577638,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 8.344301694222694e-05,
+      "minimum_ratio": 3.2010716358286496e-06,
+      "maximum_ratio": 0.3001849388976091
+    },
+    {
+      "core": 21,
+      "DN": 0.45,
+      "capacity": 0.6432044471716127,
+      "hitting_error": 1.3877787807814457e-16,
+      "derivative_identity_error": 6.217248937900877e-15,
+      "minimum_noncore_derivative": 0.0005467449634671809,
+      "minimum_ratio": 2.9231280158591867e-05,
+      "maximum_ratio": 0.4028526051505872
+    },
+    {
+      "core": 22,
+      "DN": 0.01,
+      "capacity": 2.1466375372762636,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 5.563349748194904e-17,
+      "minimum_ratio": 6.117346998807314e-20,
+      "maximum_ratio": 0.0046368477906721176
+    },
+    {
+      "core": 22,
+      "DN": 0.05,
+      "capacity": 1.9134924985752173,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.3642420526593924e-12,
+      "minimum_noncore_derivative": 3.327800685640388e-11,
+      "minimum_ratio": 1.7538529547687537e-13,
+      "maximum_ratio": 0.025464828633815436
+    },
+    {
+      "core": 22,
+      "DN": 0.1,
+      "capacity": 1.6366165173863387,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 1.4708270682018712e-08,
+      "minimum_ratio": 1.4712914739664527e-10,
+      "maximum_ratio": 0.05758323671279085
+    },
+    {
+      "core": 22,
+      "DN": 0.2,
+      "capacity": 1.1465084452553753,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 1.0830131468274999e-05,
+      "minimum_ratio": 1.9992450389257149e-07,
+      "maximum_ratio": 0.14853230271576093
+    },
+    {
+      "core": 22,
+      "DN": 0.35,
+      "capacity": 0.6398560197860581,
+      "hitting_error": 1.3877787807814457e-16,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 0.0023220222752219155,
+      "minimum_ratio": 8.113528223415362e-05,
+      "maximum_ratio": 0.3535867772725643
+    },
+    {
+      "core": 22,
+      "DN": 0.45,
+      "capacity": 0.45761286771644666,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 9.769962616701378e-15,
+      "minimum_noncore_derivative": 0.01500670522968381,
+      "minimum_ratio": 0.0008176094149115995,
+      "maximum_ratio": 0.49580610412917536
+    },
+    {
+      "core": 23,
+      "DN": 0.01,
+      "capacity": 1.5487532293983628,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 1.0913936421275139e-11,
+      "minimum_noncore_derivative": 8.190106635136222e-15,
+      "minimum_ratio": 1.0309964415911485e-17,
+      "maximum_ratio": 0.006334369492230684
+    },
+    {
+      "core": 23,
+      "DN": 0.05,
+      "capacity": 1.471671047745188,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 3.410605131648481e-13,
+      "minimum_noncore_derivative": 5.030638973659876e-10,
+      "minimum_ratio": 3.2485267406408648e-12,
+      "maximum_ratio": 0.03086351345881066
+    },
+    {
+      "core": 23,
+      "DN": 0.1,
+      "capacity": 1.3802926909154531,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 4.912472916467746e-08,
+      "minimum_ratio": 6.517166915948926e-10,
+      "maximum_ratio": 0.05974961989876343
+    },
+    {
+      "core": 23,
+      "DN": 0.2,
+      "capacity": 1.2117989623253795,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 3.977889919968008e-06,
+      "minimum_ratio": 1.0981863919353219e-07,
+      "maximum_ratio": 0.1120515297332091
+    },
+    {
+      "core": 23,
+      "DN": 0.35,
+      "capacity": 0.9882524900276447,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 0.00011847137625178457,
+      "minimum_ratio": 5.911762368887466e-06,
+      "maximum_ratio": 0.17897324851663354
+    },
+    {
+      "core": 23,
+      "DN": 0.45,
+      "capacity": 0.8554430467118,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 0.0005287561259599262,
+      "minimum_ratio": 3.418608686429768e-05,
+      "maximum_ratio": 0.21756107755758056
+    },
+    {
+      "core": 24,
+      "DN": 0.01,
+      "capacity": 1.9213782729741242,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 7.577250504920541e-13,
+      "minimum_ratio": 1.0815029249421077e-15,
+      "maximum_ratio": 0.0051511170419520505
+    },
+    {
+      "core": 24,
+      "DN": 0.05,
+      "capacity": 1.7662333388935738,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 4.547473508864641e-13,
+      "minimum_noncore_derivative": 1.2316166779752372e-08,
+      "minimum_ratio": 8.733633687905625e-11,
+      "maximum_ratio": 0.026811709236910685
+    },
+    {
+      "core": 24,
+      "DN": 0.1,
+      "capacity": 1.5814001561344524,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 8.489661469906595e-07,
+      "minimum_ratio": 1.1886964488113652e-08,
+      "maximum_ratio": 0.05632366224234283
+    },
+    {
+      "core": 24,
+      "DN": 0.2,
+      "capacity": 1.2432157130658386,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 6.676234187543493e-05,
+      "minimum_ratio": 1.8064664794265243e-06,
+      "maximum_ratio": 0.12380069404063498
+    },
+    {
+      "core": 24,
+      "DN": 0.35,
+      "capacity": 0.8235951364341496,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.002732591991761061,
+      "minimum_ratio": 0.0001240609041691198,
+      "maximum_ratio": 0.24661520326428488
+    },
+    {
+      "core": 24,
+      "DN": 0.45,
+      "capacity": 0.6105362775463797,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.993605777301127e-15,
+      "minimum_noncore_derivative": 0.014517027047251546,
+      "minimum_ratio": 0.0008581066055379018,
+      "maximum_ratio": 0.3410136831490047
+    },
+    {
+      "core": 25,
+      "DN": 0.01,
+      "capacity": 1.8996992423121557,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 7.275957614183426e-12,
+      "minimum_noncore_derivative": 2.809912587395558e-13,
+      "minimum_ratio": 3.9964969782950834e-16,
+      "maximum_ratio": 0.005236009061727328
+    },
+    {
+      "core": 25,
+      "DN": 0.05,
+      "capacity": 1.7447521664298722,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 4.547473508864641e-13,
+      "minimum_noncore_derivative": 5.056551439629195e-09,
+      "minimum_ratio": 3.533710379419652e-11,
+      "maximum_ratio": 0.027803573086359737
+    },
+    {
+      "core": 25,
+      "DN": 0.1,
+      "capacity": 1.5609698634540854,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.7053025658242404e-13,
+      "minimum_noncore_derivative": 3.8572276191724504e-07,
+      "minimum_ratio": 5.278351583156123e-09,
+      "maximum_ratio": 0.05973006647360425
+    },
+    {
+      "core": 25,
+      "DN": 0.2,
+      "capacity": 1.2288941054530267,
+      "hitting_error": 4.163336342344337e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 3.4625402327003176e-05,
+      "minimum_ratio": 9.131605688491484e-07,
+      "maximum_ratio": 0.1356922670896422
+    },
+    {
+      "core": 25,
+      "DN": 0.35,
+      "capacity": 0.8264452491806433,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 0.0015243947794650807,
+      "minimum_ratio": 6.832633140707548e-05,
+      "maximum_ratio": 0.27277585246675834
+    },
+    {
+      "core": 25,
+      "DN": 0.45,
+      "capacity": 0.622738720680147,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.008335758521108091,
+      "minimum_ratio": 0.00048454815752571774,
+      "maximum_ratio": 0.36905390140000405
+    },
+    {
+      "core": 26,
+      "DN": 0.01,
+      "capacity": 1.6196753545570868,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 1.4551915228366852e-11,
+      "minimum_noncore_derivative": 3.534851928060751e-23,
+      "minimum_ratio": 2.946595781077611e-26,
+      "maximum_ratio": 0.0061357458798383165
+    },
+    {
+      "core": 26,
+      "DN": 0.05,
+      "capacity": 1.5042229421352535,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 5.684341886080801e-13,
+      "minimum_noncore_derivative": 1.7035786757912423e-15,
+      "minimum_ratio": 7.10639493145842e-18,
+      "maximum_ratio": 0.03211489086526857
+    },
+    {
+      "core": 26,
+      "DN": 0.1,
+      "capacity": 1.3691352489559054,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 3.428475893510493e-12,
+      "minimum_ratio": 2.8661901522763897e-14,
+      "maximum_ratio": 0.0676280915707394
+    },
+    {
+      "core": 26,
+      "DN": 0.2,
+      "capacity": 1.133095497129779,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 4.973799150320701e-14,
+      "minimum_noncore_derivative": 6.3992915186024724e-09,
+      "minimum_ratio": 1.0891509995727323e-10,
+      "maximum_ratio": 0.14670950773636085
+    },
+    {
+      "core": 26,
+      "DN": 0.35,
+      "capacity": 0.8679353457016595,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 1.981206705177318e-06,
+      "minimum_ratio": 6.397729687107146e-08,
+      "maximum_ratio": 0.27269002113983526
+    },
+    {
+      "core": 26,
+      "DN": 0.45,
+      "capacity": 0.743089772690478,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 1.9511694649229993e-05,
+      "minimum_ratio": 8.802496872651166e-07,
+      "maximum_ratio": 0.35138270537991884
+    },
+    {
+      "core": 27,
+      "DN": 0.01,
+      "capacity": 1.6399107686410943,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 2.1827872842550278e-11,
+      "minimum_noncore_derivative": 4.613500152504437e-21,
+      "minimum_ratio": 4.199994832706522e-24,
+      "maximum_ratio": 0.006060933833552852
+    },
+    {
+      "core": 27,
+      "DN": 0.05,
+      "capacity": 1.524356884757636,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 4.2276473346192815e-14,
+      "minimum_ratio": 1.9339862359272433e-16,
+      "maximum_ratio": 0.03175899980752918
+    },
+    {
+      "core": 27,
+      "DN": 0.1,
+      "capacity": 1.388769858037413,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 5.684341886080802e-14,
+      "minimum_noncore_derivative": 4.017102967731787e-11,
+      "minimum_ratio": 3.698024777830329e-13,
+      "maximum_ratio": 0.06716954904757817
+    },
+    {
+      "core": 27,
+      "DN": 0.2,
+      "capacity": 1.1496903486399963,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 3.4592425066123617e-08,
+      "minimum_ratio": 6.499974737379522e-10,
+      "maximum_ratio": 0.14818213688904885
+    },
+    {
+      "core": 27,
+      "DN": 0.35,
+      "capacity": 0.8746344403822424,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 8.881784197001252e-15,
+      "minimum_noncore_derivative": 6.0650727194480444e-06,
+      "minimum_ratio": 2.1389035404562078e-07,
+      "maximum_ratio": 0.28579957288377034
+    },
+    {
+      "core": 27,
+      "DN": 0.45,
+      "capacity": 0.7416049482723158,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 8.881784197001252e-16,
+      "minimum_noncore_derivative": 4.911490475953933e-05,
+      "minimum_ratio": 2.391039111742677e-06,
+      "maximum_ratio": 0.3776419363249926
+    },
+    {
+      "core": 28,
+      "DN": 0.01,
+      "capacity": 1.2700268844066886,
+      "hitting_error": 6.776263578034403e-21,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 9.562119247747247e-16,
+      "minimum_ratio": 1.0839552862817967e-18,
+      "maximum_ratio": 0.007752235232394697
+    },
+    {
+      "core": 28,
+      "DN": 0.05,
+      "capacity": 1.2318289528769193,
+      "hitting_error": 2.168404344971009e-19,
+      "derivative_identity_error": 2.2737367544323206e-13,
+      "minimum_noncore_derivative": 1.8125265608132207e-10,
+      "minimum_ratio": 1.0992573817505602e-12,
+      "maximum_ratio": 0.0375918164510791
+    },
+    {
+      "core": 28,
+      "DN": 0.1,
+      "capacity": 1.1871914464560762,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 7.105427357601002e-14,
+      "minimum_noncore_derivative": 2.1662931998175228e-08,
+      "minimum_ratio": 2.807971903001523e-10,
+      "maximum_ratio": 0.0724208440171064
+    },
+    {
+      "core": 28,
+      "DN": 0.2,
+      "capacity": 1.1068816997174542,
+      "hitting_error": 6.505213034913027e-19,
+      "derivative_identity_error": 1.0658141036401503e-14,
+      "minimum_noncore_derivative": 1.6134048734677008e-06,
+      "minimum_ratio": 4.623598481905235e-08,
+      "maximum_ratio": 0.13466168831544134
+    },
+    {
+      "core": 28,
+      "DN": 0.35,
+      "capacity": 1.0042072802467295,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 3.374514258538397e-05,
+      "minimum_ratio": 1.8863639471630609e-06,
+      "maximum_ratio": 0.21216548054961323
+    },
+    {
+      "core": 28,
+      "DN": 0.45,
+      "capacity": 0.9447513545479317,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 4.440892098500626e-15,
+      "minimum_noncore_derivative": 0.00011467445318478472,
+      "minimum_ratio": 8.7174445818237e-06,
+      "maximum_ratio": 0.25511553887459343
+    },
+    {
+      "core": 29,
+      "DN": 0.01,
+      "capacity": 1.484956610535017,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 3.637978807091713e-12,
+      "minimum_noncore_derivative": 3.272143293415195e-14,
+      "minimum_ratio": 4.139539960352709e-17,
+      "maximum_ratio": 0.0066891573504739964
+    },
+    {
+      "core": 29,
+      "DN": 0.05,
+      "capacity": 1.4080977206833143,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 1.7247770120789527e-09,
+      "minimum_ratio": 1.1361506678096266e-11,
+      "maximum_ratio": 0.034291254482291006
+    },
+    {
+      "core": 29,
+      "DN": 0.1,
+      "capacity": 1.317756631997516,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 8.526512829121202e-14,
+      "minimum_noncore_derivative": 1.4527416399897683e-07,
+      "minimum_ratio": 1.9911724048237064e-09,
+      "maximum_ratio": 0.07053396735595395
+    },
+    {
+      "core": 29,
+      "DN": 0.2,
+      "capacity": 1.1554387578273413,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 9.341802163146799e-06,
+      "minimum_ratio": 2.7206632807943024e-07,
+      "maximum_ratio": 0.14755369716635802
+    },
+    {
+      "core": 29,
+      "DN": 0.35,
+      "capacity": 0.9546161318281383,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.00020319747090268004,
+      "minimum_ratio": 1.1156024163861939e-05,
+      "maximum_ratio": 0.2682781482316568
+    },
+    {
+      "core": 29,
+      "DN": 0.45,
+      "capacity": 0.8457522751731181,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 1.3322676295501878e-14,
+      "minimum_noncore_derivative": 0.000722280725817759,
+      "minimum_ratio": 5.343534934839052e-05,
+      "maximum_ratio": 0.3472886049456313
+    },
+    {
+      "core": 30,
+      "DN": 0.01,
+      "capacity": 1.9980961377218451,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 1.0913936421275139e-11,
+      "minimum_noncore_derivative": 1.1235130262172201e-15,
+      "minimum_ratio": 1.3916230944052946e-18,
+      "maximum_ratio": 0.004979600283510816
+    },
+    {
+      "core": 30,
+      "DN": 0.05,
+      "capacity": 1.8043242203531011,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.0231815394945443e-12,
+      "minimum_noncore_derivative": 1.2211071595332975e-10,
+      "minimum_ratio": 7.296146067718022e-13,
+      "maximum_ratio": 0.026929496994250467
+    },
+    {
+      "core": 30,
+      "DN": 0.1,
+      "capacity": 1.5753319158262713,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.4210854715202004e-13,
+      "minimum_noncore_derivative": 2.351410134972987e-08,
+      "minimum_ratio": 2.6945164372797796e-10,
+      "maximum_ratio": 0.05936406956982333
+    },
+    {
+      "core": 30,
+      "DN": 0.2,
+      "capacity": 1.171071677157657,
+      "hitting_error": 4.163336342344337e-17,
+      "derivative_identity_error": 5.684341886080802e-14,
+      "minimum_noncore_derivative": 6.397834953711729e-06,
+      "minimum_ratio": 1.3785784807910122e-07,
+      "maximum_ratio": 0.14238347906836932
+    },
+    {
+      "core": 30,
+      "DN": 0.35,
+      "capacity": 0.728360898843741,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 0.0006635103077190831,
+      "minimum_ratio": 2.5492450441355167e-05,
+      "maximum_ratio": 0.3009519469405722
+    },
+    {
+      "core": 30,
+      "DN": 0.45,
+      "capacity": 0.5415023931584756,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 2.6645352591003757e-15,
+      "minimum_noncore_derivative": 0.004198462174687104,
+      "minimum_ratio": 0.0002289215446495502,
+      "maximum_ratio": 0.405104475979153
+    },
+    {
+      "core": 31,
+      "DN": 0.01,
+      "capacity": 2.4056210907657176,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 3.2741809263825417e-11,
+      "minimum_noncore_derivative": 9.892532314917467e-16,
+      "minimum_ratio": 1.207569454103748e-18,
+      "maximum_ratio": 0.004139314839253096
+    },
+    {
+      "core": 31,
+      "DN": 0.05,
+      "capacity": 2.0557293408034587,
+      "hitting_error": 1.0408340855860843e-17,
+      "derivative_identity_error": 1.4779288903810084e-12,
+      "minimum_noncore_derivative": 1.880827444942907e-10,
+      "minimum_ratio": 1.0425294649848571e-12,
+      "maximum_ratio": 0.023681430795990638
+    },
+    {
+      "core": 31,
+      "DN": 0.1,
+      "capacity": 1.6446852246855346,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 7.71471823089482e-08,
+      "minimum_ratio": 7.611969451280414e-10,
+      "maximum_ratio": 0.0566474386659014
+    },
+    {
+      "core": 31,
+      "DN": 0.2,
+      "capacity": 0.9731352039860839,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 8.513102214568525e-05,
+      "minimum_ratio": 1.4812328713544577e-06,
+      "maximum_ratio": 0.1618241068519611
+    },
+    {
+      "core": 31,
+      "DN": 0.35,
+      "capacity": 0.47567828925464484,
+      "hitting_error": 1.6653345369377348e-16,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 0.012249187852951508,
+      "minimum_ratio": 0.0005062283966445344,
+      "maximum_ratio": 0.3756310144434636
+    },
+    {
+      "core": 31,
+      "DN": 0.45,
+      "capacity": 0.3492002138617333,
+      "hitting_error": 2.7755575615628914e-16,
+      "derivative_identity_error": 9.325873406851315e-15,
+      "minimum_noncore_derivative": 0.04601990869963405,
+      "minimum_ratio": 0.0032464027451822113,
+      "maximum_ratio": 0.4895012450850386
+    },
+    {
+      "core": 32,
+      "DN": 0.01,
+      "capacity": 2.417119540558195,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 1.8189894035458565e-11,
+      "minimum_noncore_derivative": 4.139693869669903e-14,
+      "minimum_ratio": 5.765562425901201e-17,
+      "maximum_ratio": 0.004119577043648254
+    },
+    {
+      "core": 32,
+      "DN": 0.05,
+      "capacity": 2.067126961050634,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 1.5108729851968052e-09,
+      "minimum_ratio": 9.488665082243275e-12,
+      "maximum_ratio": 0.02353565507221272
+    },
+    {
+      "core": 32,
+      "DN": 0.1,
+      "capacity": 1.6554455128150984,
+      "hitting_error": 4.85722573273506e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 2.9612252743423376e-07,
+      "minimum_ratio": 3.2774154921008953e-09,
+      "maximum_ratio": 0.05613055283435287
+    },
+    {
+      "core": 32,
+      "DN": 0.2,
+      "capacity": 0.9789523110331235,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 3.552713678800501e-14,
+      "minimum_noncore_derivative": 0.00016021837053568216,
+      "minimum_ratio": 3.039930233040977e-06,
+      "maximum_ratio": 0.15946117440441526
+    },
+    {
+      "core": 32,
+      "DN": 0.35,
+      "capacity": 0.47262293996892857,
+      "hitting_error": 2.7755575615628914e-16,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 0.016202211541957286,
+      "minimum_ratio": 0.0007053049988389587,
+      "maximum_ratio": 0.3715124859926058
+    },
+    {
+      "core": 32,
+      "DN": 0.45,
+      "capacity": 0.344567196540236,
+      "hitting_error": 5.551115123125783e-16,
+      "derivative_identity_error": 8.881784197001252e-16,
+      "minimum_noncore_derivative": 0.05613581256056068,
+      "minimum_ratio": 0.004143490516628925,
+      "maximum_ratio": 0.4854892510244212
+    },
+    {
+      "core": 33,
+      "DN": 0.01,
+      "capacity": 2.204600640704159,
+      "hitting_error": 2.6020852139652106e-18,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 1.475701385387119e-11,
+      "minimum_ratio": 2.4247846518264043e-14,
+      "maximum_ratio": 0.004494845523988507
+    },
+    {
+      "core": 33,
+      "DN": 0.05,
+      "capacity": 1.9711867018304066,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.1368683772161603e-13,
+      "minimum_noncore_derivative": 6.909364178306407e-08,
+      "minimum_ratio": 5.364560322663501e-10,
+      "maximum_ratio": 0.02409867534096694
+    },
+    {
+      "core": 33,
+      "DN": 0.1,
+      "capacity": 1.6929381137566657,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 3.6994009807085255e-06,
+      "minimum_ratio": 5.360491109918967e-08,
+      "maximum_ratio": 0.05250658222974006
+    },
+    {
+      "core": 33,
+      "DN": 0.2,
+      "capacity": 1.192021521789568,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.1316282072803006e-14,
+      "minimum_noncore_derivative": 0.0003310850092924403,
+      "minimum_ratio": 8.496815377049292e-06,
+      "maximum_ratio": 0.1236511558568544
+    },
+    {
+      "core": 33,
+      "DN": 0.35,
+      "capacity": 0.6391517294218044,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 0.01781088535169134,
+      "minimum_ratio": 0.0007794969231636643,
+      "maximum_ratio": 0.2626978903569031
+    },
+    {
+      "core": 33,
+      "DN": 0.45,
+      "capacity": 0.4281926720965054,
+      "hitting_error": 3.3306690738754696e-16,
+      "derivative_identity_error": 1.7763568394002505e-15,
+      "minimum_noncore_derivative": 0.07767343332458107,
+      "minimum_ratio": 0.005126129211925182,
+      "maximum_ratio": 0.3600662349121406
+    },
+    {
+      "core": 34,
+      "DN": 0.01,
+      "capacity": 1.3368129465171545,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 2.781607691295391e-17,
+      "minimum_ratio": 2.840813141761706e-20,
+      "maximum_ratio": 0.0071610073603579705
+    },
+    {
+      "core": 34,
+      "DN": 0.05,
+      "capacity": 1.298313617270368,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 9.094947017729282e-13,
+      "minimum_noncore_derivative": 2.344272106578242e-11,
+      "minimum_ratio": 1.2863742792131553e-13,
+      "maximum_ratio": 0.031445616536358946
+    },
+    {
+      "core": 34,
+      "DN": 0.1,
+      "capacity": 1.25223054025352,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 4.951116561652462e-09,
+      "minimum_ratio": 5.826428359810004e-11,
+      "maximum_ratio": 0.05489203809969065
+    },
+    {
+      "core": 34,
+      "DN": 0.2,
+      "capacity": 1.1644775773600755,
+      "hitting_error": 4.163336342344337e-17,
+      "derivative_identity_error": 3.552713678800501e-14,
+      "minimum_noncore_derivative": 6.207608296702809e-07,
+      "minimum_ratio": 1.611091099874256e-08,
+      "maximum_ratio": 0.08868120458261985
+    },
+    {
+      "core": 34,
+      "DN": 0.35,
+      "capacity": 1.0399233779419146,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 1.4210854715202004e-14,
+      "minimum_noncore_derivative": 2.0211523245974987e-05,
+      "minimum_ratio": 1.0010418564866954e-06,
+      "maximum_ratio": 0.12337726142389277
+    },
+    {
+      "core": 34,
+      "DN": 0.45,
+      "capacity": 0.9604125086982037,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 8.881784197001252e-15,
+      "minimum_noncore_derivative": 8.701240258020284e-05,
+      "minimum_ratio": 5.73292853266724e-06,
+      "maximum_ratio": 0.14149149389922433
+    },
+    {
+      "core": 35,
+      "DN": 0.01,
+      "capacity": 1.8508000301507286,
+      "hitting_error": 1.734723475976807e-18,
+      "derivative_identity_error": 2.1827872842550278e-11,
+      "minimum_noncore_derivative": 1.2156726956832595e-17,
+      "minimum_ratio": 1.345201583903496e-20,
+      "maximum_ratio": 0.00534560979251637
+    },
+    {
+      "core": 35,
+      "DN": 0.05,
+      "capacity": 1.6960546861927506,
+      "hitting_error": 6.938893903907228e-18,
+      "derivative_identity_error": 1.2505552149377763e-12,
+      "minimum_noncore_derivative": 5.601533506543613e-12,
+      "minimum_ratio": 3.0488888995787555e-14,
+      "maximum_ratio": 0.027880332873166696
+    },
+    {
+      "core": 35,
+      "DN": 0.1,
+      "capacity": 1.513191991208546,
+      "hitting_error": 2.0816681711721685e-17,
+      "derivative_identity_error": 1.4210854715202004e-13,
+      "minimum_noncore_derivative": 1.7599630976259767e-09,
+      "minimum_ratio": 1.878831355858776e-11,
+      "maximum_ratio": 0.05874070410424846
+    },
+    {
+      "core": 35,
+      "DN": 0.2,
+      "capacity": 1.1869129564116354,
+      "hitting_error": 5.551115123125783e-17,
+      "derivative_identity_error": 4.973799150320701e-14,
+      "minimum_noncore_derivative": 6.581421587665458e-07,
+      "minimum_ratio": 1.3645294740500047e-08,
+      "maximum_ratio": 0.129581624572589
+    },
+    {
+      "core": 35,
+      "DN": 0.35,
+      "capacity": 0.808810788838201,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 7.105427357601002e-15,
+      "minimum_noncore_derivative": 8.305558021958644e-05,
+      "minimum_ratio": 3.048215558818212e-06,
+      "maximum_ratio": 0.254059483389642
+    },
+    {
+      "core": 35,
+      "DN": 0.45,
+      "capacity": 0.6319601959557485,
+      "hitting_error": 1.1102230246251565e-16,
+      "derivative_identity_error": 5.329070518200751e-15,
+      "minimum_noncore_derivative": 0.000628672363027413,
+      "minimum_ratio": 3.1532153864467305e-05,
+      "maximum_ratio": 0.3406866003863496
+    },
+    {
+      "core": 36,
+      "DN": 0.01,
+      "capacity": 2.5061231681111336,
+      "hitting_error": 8.673617379884035e-19,
+      "derivative_identity_error": 1.0913936421275139e-11,
+      "minimum_noncore_derivative": 6.420476350769402e-14,
+      "minimum_ratio": 8.923452227555906e-17,
+      "maximum_ratio": 0.003974008411726291
+    },
+    {
+      "core": 36,
+      "DN": 0.05,
+      "capacity": 2.117023626909562,
+      "hitting_error": 1.3877787807814457e-17,
+      "derivative_identity_error": 0.0,
+      "minimum_noncore_derivative": 2.5241683762027685e-09,
+      "minimum_ratio": 1.5678260488235784e-11,
+      "maximum_ratio": 0.023015705285629073
+    },
+    {
+      "core": 36,
+      "DN": 0.1,
+      "capacity": 1.659981451283241,
+      "hitting_error": 2.7755575615628914e-17,
+      "derivative_identity_error": 2.842170943040401e-14,
+      "minimum_noncore_derivative": 5.505369491590871e-07,
+      "minimum_ratio": 5.959451304397569e-09,
+      "maximum_ratio": 0.05618952471440285
+    },
+    {
+      "core": 36,
+      "DN": 0.2,
+      "capacity": 0.9253250185343375,
+      "hitting_error": 8.326672684688674e-17,
+      "derivative_identity_error": 3.552713678800501e-14,
+      "minimum_noncore_derivative": 0.00034981300688665166,
+      "minimum_ratio": 6.543379660985585e-06,
+      "maximum_ratio": 0.16907141387585303
+    },
+    {
+      "core": 36,
+      "DN": 0.35,
+      "capacity": 0.4316099541562548,
+      "hitting_error": 3.3306690738754696e-16,
+      "derivative_identity_error": 3.552713678800501e-15,
+      "minimum_noncore_derivative": 0.02756077744903616,
+      "minimum_ratio": 0.0013008680464360184,
+      "maximum_ratio": 0.4015544240401877
+    },
+    {
+      "core": 36,
+      "DN": 0.45,
+      "capacity": 0.318253182652799,
+      "hitting_error": 2.220446049250313e-16,
+      "derivative_identity_error": 1.3322676295501878e-15,
+      "minimum_noncore_derivative": 0.0799431548315441,
+      "minimum_ratio": 0.006532364829981075,
+      "maximum_ratio": 0.5185806451002637
+    }
+  ]
+}

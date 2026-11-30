@@ -1,0 +1,22 @@
+[
+  {
+    "source": "Computation/campaigns/spatial_proximity36_20261014/network.npz",
+    "sha256": "43581a9602951e4cb007df02cba61515bdd3d1e5ea42424a87a277857930e271"
+  },
+  {
+    "source": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h00.npz",
+    "sha256": "4f00879b0461b0db08dc423102d6bcb80d809a975ec56bc4ff438bce94061d7b"
+  },
+  {
+    "source": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h02.npz",
+    "sha256": "ec6a618794c27b4117a4648cf0ffeb27c2d03e1e7aa5b21079fdd2012deb0702"
+  },
+  {
+    "source": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h03.npz",
+    "sha256": "52fde8ebcebe9628329f882557448814a441db674e85a5ad0a15463ba073ecfe"
+  },
+  {
+    "source": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h32.npz",
+    "sha256": "1c136c4127d50d8204c71be5f1001dee747f0d490348e28ed82518031bd9257b"
+  }
+]

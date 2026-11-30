@@ -1,0 +1,232 @@
+{
+  "source": "Computation/registry.sqlite",
+  "collection": "star_selection_equal_n_20261123",
+  "protocol_id": "star_equal_n_afd08b0d108c08664bac",
+  "effective_sampling": "Computation/campaigns/star_selection_equal_n_20261123/SAMPLING_AMENDMENT.json",
+  "rows": [
+    {
+      "DN": 0.04,
+      "hub_count": 13,
+      "n": 30,
+      "probability": 0.43333333333333335,
+      "wilson95": [
+        0.27377485576466526,
+        0.6080269299918639
+      ],
+      "binomial_p_against_half": 0.5846647117286922
+    },
+    {
+      "DN": 0.07,
+      "hub_count": 15,
+      "n": 30,
+      "probability": 0.5,
+      "wilson95": [
+        0.3315412564053377,
+        0.6684587435946623
+      ],
+      "binomial_p_against_half": 1.0
+    },
+    {
+      "DN": 0.1,
+      "hub_count": 11,
+      "n": 30,
+      "probability": 0.36666666666666664,
+      "wilson95": [
+        0.21873920806100708,
+        0.5448643634520511
+      ],
+      "binomial_p_against_half": 0.20048842206597334
+    },
+    {
+      "DN": 0.115,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.12,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.124,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.126,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.128,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.13,
+      "hub_count": 30,
+      "n": 30,
+      "probability": 1.0,
+      "wilson95": [
+        0.8864866068260312,
+        1.0
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.131,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.132,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.134,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.136,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.14,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.148,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.15,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.16,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.18,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.2,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    },
+    {
+      "DN": 0.24,
+      "hub_count": 0,
+      "n": 30,
+      "probability": 0.0,
+      "wilson95": [
+        0.0,
+        0.11351339317396875
+      ],
+      "binomial_p_against_half": 1.862645149230957e-09
+    }
+  ],
+  "reference_probability": 0.5,
+  "reference_scope": "Weak-dispersal equal-sign benchmark; not substituted for observations.",
+  "statistical_scope": "Independent seeds within each DN; paired across DN. Pointwise Wilson 95% intervals. Same numerical protocol and n=30 for all 20 original points.",
+  "new_ODE": true
+}

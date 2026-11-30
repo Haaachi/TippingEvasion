@@ -1,0 +1,85 @@
+{
+  "n_total_settings": 5529,
+  "n_included_settings": 4075,
+  "n_graphs": 97,
+  "n_network_dispersal_settings_with_observed_postfold_endpoint": 4029,
+  "n_other_included_settings": 46,
+  "DN_of_other_settings": [
+    0.16,
+    0.17,
+    0.19,
+    0.2,
+    0.24,
+    0.25,
+    0.26,
+    0.27,
+    0.28,
+    0.29,
+    0.3,
+    0.31,
+    0.33,
+    0.34,
+    0.35,
+    0.38
+  ],
+  "n_capacity_pairs": 4075,
+  "capacity_endpoint_pearson": 0.9946973245255165,
+  "capacity_mean_absolute_error": 0.03082096589155771,
+  "families": {
+    "BA": 1474,
+    "RR": 432,
+    "WS": 1567,
+    "Empirical": 52,
+    "ER": 464,
+    "LatticeOpen": 48,
+    "Lattice": 38
+  },
+  "DN_unique": 52,
+  "DN_range": [
+    0.001,
+    0.38
+  ],
+  "unmatched": [],
+  "original_inclusion_definition": {
+    "panel_c": "Mean observed onset-bracket midpoint within each included graph/DN over exactly the paired histories used in d; no minimum-onset or theoretical replacement.",
+    "panel_d": "Maximum last accepted stable-pattern pressure among the same paired histories in each graph/DN.",
+    "setting_mean": "Both panels then give equal weight to exactly the same included adjacencies within family/generation setting.",
+    "missing": "If a graph/DN lacks a resolved maximum or complete entry pairing of finite patterned histories, it enters neither panel; retained in coverage and source ledger.",
+    "display": "Both panels use57 DN positions for means and the same25 prespecified positions for graph marks, inherited from previous d.",
+    "sampling": "Existing unequal repeats and .005/.00125 pressure resolutions retained per history, not a balanced-budget or common-resolution experiment.",
+    "scope": "c and d now share exact source histories and included graph/DN cases. a/b untouched; old captions explicitly deferred by user."
+  },
+  "original_coverage": {
+    "archived_histories": 26210,
+    "networks": 97,
+    "DN_count": 57,
+    "graph_DN_cases": 5529,
+    "included_cases": 4075,
+    "included_histories": 24042,
+    "paired_histories_total": 24052,
+    "entry_routes": {
+      "inherited_observed_onset_bracket": 5601,
+      "no_accepted_pattern": 2107,
+      "inherited_unresolved_entry_completed_same_pressure": 1,
+      "same_history_homogeneous_to_pattern": 18501
+    },
+    "case_exclusions": {
+      "no_pattern": 1452,
+      "unresolved_or_censored": 2
+    },
+    "previously_resolved_cases_lost": [],
+    "checked_raw_chains": 359,
+    "budgets": {
+      "1": 4941,
+      "51": 360,
+      "10": 159,
+      "60": 12,
+      "7": 53,
+      "57": 4
+    },
+    "source_history_counts": {
+      "scan": 7410,
+      "expanded": 18800
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "definition": "Graph-only terminal profile conditional on observed selected core: (kappa_hat I + DN L)^(-1) e_c; compare its centered unit vector with the observed entrance pattern.",
+  "selection": "One terminal net-exporting population node: exactly one (L N_end)_i > 1e-8. At DN=0 this selects the geometric high-side node.",
+  "conditional_inputs": [
+    "graph",
+    "DN",
+    "model parameters",
+    "entry population vector",
+    "selected terminal core identity"
+  ],
+  "not_used": [
+    "observed endpoint mortality",
+    "terminal population amplitudes",
+    "terminal production profile",
+    "fitted parameters"
+  ],
+  "all_patterned": 401,
+  "single_core": {
+    "n": 383,
+    "pearson": 0.9994092533912965,
+    "mae": 0.004941712433259564,
+    "rmse": 0.006939829145292654,
+    "max_absolute_error": 0.016724928499877695,
+    "mean_terminal_shape_correlation": 0.9989523774273646,
+    "min_terminal_shape_correlation": 0.9949815307673001,
+    "max_modal_overlap_residual": 7.077671781985373e-15,
+    "max_eigenvalue_residual": 2.5761864844865612e-15,
+    "max_capacity_identity_residual": 9.992007221626409e-16
+  },
+  "excluded_multicore": {
+    "0.3": 17,
+    "0.4": 1
+  },
+  "by_DN": {
+    "0.0": {
+      "n": 50,
+      "pearson": 1.0,
+      "mae": 5.162537064506978e-17,
+      "rmse": 8.976686965309749e-17,
+      "max_absolute_error": 2.220446049250313e-16,
+      "mean_terminal_shape_correlation": 1.0,
+      "min_terminal_shape_correlation": 0.9999999999999997,
+      "max_modal_overlap_residual": 6.661338147750939e-16,
+      "max_eigenvalue_residual": 0.0,
+      "max_capacity_identity_residual": 0.0
+    },
+    "0.05": {
+      "n": 50,
+      "pearson": 0.9999991345904515,
+      "mae": 0.00025260541523351525,
+      "rmse": 0.0003121909461878001,
+      "max_absolute_error": 0.0005221218473407258,
+      "mean_terminal_shape_correlation": 0.9999955315744856,
+      "min_terminal_shape_correlation": 0.9999952761609237,
+      "max_modal_overlap_residual": 2.2898349882893854e-16,
+      "max_eigenvalue_residual": 1.4115221958464062e-15,
+      "max_capacity_identity_residual": 6.661338147750939e-16
+    },
+    "0.1": {
+      "n": 50,
+      "pearson": 0.9998916312414726,
+      "mae": 0.00181955023724003,
+      "rmse": 0.002083685074742031,
+      "max_absolute_error": 0.0033791217643875937,
+      "mean_terminal_shape_correlation": 0.9998331055120769,
+      "min_terminal_shape_correlation": 0.9997791386066838,
+      "max_modal_overlap_residual": 4.3368086899420177e-16,
+      "max_eigenvalue_residual": 1.5165468839142264e-15,
+      "max_capacity_identity_residual": 4.440892098500626e-16
+    },
+    "0.15": {
+      "n": 50,
+      "pearson": 0.9840739036902953,
+      "mae": 0.007005288607472165,
+      "rmse": 0.00767019416989723,
+      "max_absolute_error": 0.011507664440285906,
+      "mean_terminal_shape_correlation": 0.9989455824744993,
+      "min_terminal_shape_correlation": 0.9985335873492663,
+      "max_modal_overlap_residual": 9.020562075079397e-16,
+      "max_eigenvalue_residual": 1.3615966449560095e-15,
+      "max_capacity_identity_residual": 3.3306690738754696e-16
+    },
+    "0.2": {
+      "n": 50,
+      "pearson": 0.9978376371974881,
+      "mae": 0.014279986173427739,
+      "rmse": 0.014396020115990458,
+      "max_absolute_error": 0.016724928499877695,
+      "mean_terminal_shape_correlation": 0.99595064594696,
+      "min_terminal_shape_correlation": 0.9949815307673001,
+      "max_modal_overlap_residual": 1.9012569296705806e-15,
+      "max_eigenvalue_residual": 1.6654071587058128e-15,
+      "max_capacity_identity_residual": 9.992007221626409e-16
+    },
+    "0.25": {
+      "n": 50,
+      "pearson": 0.9996341424078388,
+      "mae": 0.00540257975229028,
+      "rmse": 0.006072501762779471,
+      "max_absolute_error": 0.009671298064570233,
+      "mean_terminal_shape_correlation": 0.998986673561713,
+      "min_terminal_shape_correlation": 0.9983261779631695,
+      "max_modal_overlap_residual": 2.040034807748725e-15,
+      "max_eigenvalue_residual": 1.6982149693194863e-15,
+      "max_capacity_identity_residual": 2.220446049250313e-16
+    },
+    "0.3": {
+      "n": 33,
+      "pearson": 0.9994795421088302,
+      "mae": 0.00329956665655071,
+      "rmse": 0.0033578055478169235,
+      "max_absolute_error": 0.00522265585378151,
+      "mean_terminal_shape_correlation": 0.9976314040329806,
+      "min_terminal_shape_correlation": 0.9966591485085883,
+      "max_modal_overlap_residual": 4.052314039881821e-15,
+      "max_eigenvalue_residual": 2.149654184847743e-15,
+      "max_capacity_identity_residual": 4.440892098500626e-16
+    },
+    "0.35": {
+      "n": 50,
+      "pearson": 0.9966500649135078,
+      "mae": 0.0069157930597809995,
+      "rmse": 0.007354036058517685,
+      "max_absolute_error": 0.010093647795709315,
+      "mean_terminal_shape_correlation": 0.9998269453621121,
+      "min_terminal_shape_correlation": 0.9998075375352813,
+      "max_modal_overlap_residual": 7.077671781985373e-15,
+      "max_eigenvalue_residual": 2.5761864844865612e-15,
+      "max_capacity_identity_residual": 7.771561172376096e-16
+    },
+    "0.4": {
+      "n": 0
+    }
+  }
+}

@@ -1,0 +1,2777 @@
+{
+  "bars": "minimum to maximum across included networks; equal graph weights",
+  "rows": [
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.001,
+      "networks": 40,
+      "mean": 0.51515,
+      "minimum": 0.4825,
+      "maximum": 0.5745
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.002,
+      "networks": 40,
+      "mean": 0.525725,
+      "minimum": 0.4945,
+      "maximum": 0.5814999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.003,
+      "networks": 40,
+      "mean": 0.5361,
+      "minimum": 0.5075000000000001,
+      "maximum": 0.5894999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.005,
+      "networks": 40,
+      "mean": 0.55615,
+      "minimum": 0.5305,
+      "maximum": 0.6034999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.008,
+      "networks": 40,
+      "mean": 0.5847499999999999,
+      "minimum": 0.5645,
+      "maximum": 0.6245
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.01,
+      "networks": 40,
+      "mean": 0.603135294117647,
+      "minimum": 0.5863774509803922,
+      "maximum": 0.6376225490196078
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.02,
+      "networks": 40,
+      "mean": 0.688925,
+      "minimum": 0.6865000000000001,
+      "maximum": 0.7004999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.03,
+      "networks": 40,
+      "mean": 0.7579367647058822,
+      "minimum": 0.7576225490196077,
+      "maximum": 0.7638872549019606
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.04,
+      "networks": 40,
+      "mean": 0.80695,
+      "minimum": 0.8065,
+      "maximum": 0.8115000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.05,
+      "networks": 40,
+      "mean": 0.8434499999999998,
+      "minimum": 0.8425,
+      "maximum": 0.8474999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.06,
+      "networks": 40,
+      "mean": 0.871675,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8734999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.07,
+      "networks": 40,
+      "mean": 0.89355,
+      "minimum": 0.8935,
+      "maximum": 0.8945000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.08,
+      "networks": 40,
+      "mean": 0.911575,
+      "minimum": 0.9115,
+      "maximum": 0.9135
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.1,
+      "networks": 40,
+      "mean": 0.9384085784313726,
+      "minimum": 0.9376225490196077,
+      "maximum": 0.9413774509803923
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.12,
+      "networks": 40,
+      "mean": 0.95895,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9675
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.15,
+      "networks": 40,
+      "mean": 0.9801,
+      "minimum": 0.9735,
+      "maximum": 0.9944999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.17,
+      "networks": 33,
+      "mean": 0.986339393939394,
+      "minimum": 0.9815,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.18,
+      "networks": 30,
+      "mean": 0.9885833333333333,
+      "minimum": 0.9844999999999999,
+      "maximum": 0.9975
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.2,
+      "networks": 25,
+      "mean": 0.992279294117647,
+      "minimum": 0.9888872549019609,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.25,
+      "networks": 16,
+      "mean": 0.99745,
+      "minimum": 0.9955,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.28,
+      "networks": 10,
+      "mean": 0.9984999999999999,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9984999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "BA",
+      "DN": 0.3,
+      "networks": 10,
+      "mean": 0.999475,
+      "minimum": 0.99925,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.001,
+      "networks": 10,
+      "mean": 0.5902000000000001,
+      "minimum": 0.5674999999999999,
+      "maximum": 0.6145
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.002,
+      "networks": 10,
+      "mean": 0.5972,
+      "minimum": 0.5754999999999999,
+      "maximum": 0.6205
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.003,
+      "networks": 10,
+      "mean": 0.604,
+      "minimum": 0.5834999999999999,
+      "maximum": 0.6265000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.005,
+      "networks": 10,
+      "mean": 0.6172000000000001,
+      "minimum": 0.5985,
+      "maximum": 0.6375
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.008,
+      "networks": 10,
+      "mean": 0.6362,
+      "minimum": 0.6194999999999999,
+      "maximum": 0.6545000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.01,
+      "networks": 10,
+      "mean": 0.648617156862745,
+      "minimum": 0.6338676470588235,
+      "maximum": 0.6651323529411766
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.02,
+      "networks": 10,
+      "mean": 0.7064,
+      "minimum": 0.6984999999999999,
+      "maximum": 0.7164999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.03,
+      "networks": 10,
+      "mean": 0.7594975490196079,
+      "minimum": 0.7576225490196077,
+      "maximum": 0.7626421568627452
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.04,
+      "networks": 10,
+      "mean": 0.8066000000000001,
+      "minimum": 0.8065,
+      "maximum": 0.8075000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.05,
+      "networks": 10,
+      "mean": 0.8432000000000001,
+      "minimum": 0.8425,
+      "maximum": 0.8434999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.06,
+      "networks": 10,
+      "mean": 0.8714999999999999,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8714999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.07,
+      "networks": 10,
+      "mean": 0.8934999999999998,
+      "minimum": 0.8935,
+      "maximum": 0.8935
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.08,
+      "networks": 10,
+      "mean": 0.9115,
+      "minimum": 0.9115,
+      "maximum": 0.9115
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.1,
+      "networks": 10,
+      "mean": 0.9377568627450981,
+      "minimum": 0.9376225490196077,
+      "maximum": 0.938887254901961
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.12,
+      "networks": 10,
+      "mean": 0.9565999999999999,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9575
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.15,
+      "networks": 10,
+      "mean": 0.974,
+      "minimum": 0.9735,
+      "maximum": 0.9744999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.17,
+      "networks": 10,
+      "mean": 0.9816,
+      "minimum": 0.9815,
+      "maximum": 0.9824999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.18,
+      "networks": 10,
+      "mean": 0.9845,
+      "minimum": 0.9844999999999999,
+      "maximum": 0.9844999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.2,
+      "networks": 10,
+      "mean": 0.9892549019607845,
+      "minimum": 0.9888872549019609,
+      "maximum": 0.9901127450980391
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.25,
+      "networks": 10,
+      "mean": 0.9959999999999999,
+      "minimum": 0.9955,
+      "maximum": 0.9964999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.28,
+      "networks": 10,
+      "mean": 0.9980500000000001,
+      "minimum": 0.9975,
+      "maximum": 0.99925
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.3,
+      "networks": 9,
+      "mean": 0.9988,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "ER",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9997,
+      "minimum": 0.9997,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.001,
+      "networks": 34,
+      "mean": 0.6111764705882353,
+      "minimum": 0.5745,
+      "maximum": 0.6595000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.002,
+      "networks": 34,
+      "mean": 0.617264705882353,
+      "minimum": 0.5814999999999999,
+      "maximum": 0.6645000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.003,
+      "networks": 34,
+      "mean": 0.6233823529411766,
+      "minimum": 0.5894999999999999,
+      "maximum": 0.6685
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.005,
+      "networks": 34,
+      "mean": 0.6351764705882352,
+      "minimum": 0.6034999999999999,
+      "maximum": 0.6775000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.008,
+      "networks": 34,
+      "mean": 0.652264705882353,
+      "minimum": 0.6245,
+      "maximum": 0.6905
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.01,
+      "networks": 34,
+      "mean": 0.663414094275481,
+      "minimum": 0.6376225490196078,
+      "maximum": 0.6989517543859649
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.02,
+      "networks": 34,
+      "mean": 0.7154705882352941,
+      "minimum": 0.7004999999999999,
+      "maximum": 0.7395000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.03,
+      "networks": 34,
+      "mean": 0.763212028774358,
+      "minimum": 0.7576225490196077,
+      "maximum": 0.776390350877193
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.04,
+      "networks": 34,
+      "mean": 0.8070294117647059,
+      "minimum": 0.8065,
+      "maximum": 0.8105000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.05,
+      "networks": 34,
+      "mean": 0.8431764705882353,
+      "minimum": 0.8425,
+      "maximum": 0.8434999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.06,
+      "networks": 34,
+      "mean": 0.8715,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8715
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.07,
+      "networks": 34,
+      "mean": 0.8935,
+      "minimum": 0.8934999999999997,
+      "maximum": 0.8935
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.08,
+      "networks": 34,
+      "mean": 0.9115294117647059,
+      "minimum": 0.9115,
+      "maximum": 0.9125000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.1,
+      "networks": 34,
+      "mean": 0.9380266496691556,
+      "minimum": 0.9376225490196077,
+      "maximum": 0.9401323529411765
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.12,
+      "networks": 34,
+      "mean": 0.9564999999999998,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9565
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.15,
+      "networks": 34,
+      "mean": 0.9741470588235293,
+      "minimum": 0.9735,
+      "maximum": 0.9764999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.17,
+      "networks": 34,
+      "mean": 0.9824411764705882,
+      "minimum": 0.9815,
+      "maximum": 0.9874999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.18,
+      "networks": 34,
+      "mean": 0.9853235294117646,
+      "minimum": 0.9844999999999999,
+      "maximum": 0.9904999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.2,
+      "networks": 34,
+      "mean": 0.989611788988041,
+      "minimum": 0.9888872549019609,
+      "maximum": 0.9926096491228071
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.25,
+      "networks": 34,
+      "mean": 0.9961470588235292,
+      "minimum": 0.9955,
+      "maximum": 0.9984999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.28,
+      "networks": 33,
+      "mean": 0.998187878787879,
+      "minimum": 0.9975,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.3,
+      "networks": 31,
+      "mean": 0.9989451612903226,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "WS",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9997,
+      "minimum": 0.9997,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.001,
+      "networks": 10,
+      "mean": 0.6293,
+      "minimum": 0.6165,
+      "maximum": 0.6395
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.002,
+      "networks": 10,
+      "mean": 0.6346999999999999,
+      "minimum": 0.6225,
+      "maximum": 0.6445000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.003,
+      "networks": 10,
+      "mean": 0.6401,
+      "minimum": 0.6285000000000001,
+      "maximum": 0.6495
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.005,
+      "networks": 10,
+      "mean": 0.6506000000000001,
+      "minimum": 0.6395,
+      "maximum": 0.6595
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.008,
+      "networks": 10,
+      "mean": 0.6664000000000001,
+      "minimum": 0.6565000000000001,
+      "maximum": 0.6745000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.01,
+      "networks": 10,
+      "mean": 0.6762372549019607,
+      "minimum": 0.6663774509803921,
+      "maximum": 0.6838676470588236
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.02,
+      "networks": 10,
+      "mean": 0.7234,
+      "minimum": 0.7175,
+      "maximum": 0.7284999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.03,
+      "networks": 10,
+      "mean": 0.7665078431372548,
+      "minimum": 0.7638676470588234,
+      "maximum": 0.768887254901961
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.04,
+      "networks": 10,
+      "mean": 0.807,
+      "minimum": 0.8065,
+      "maximum": 0.8075000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.05,
+      "networks": 10,
+      "mean": 0.8432000000000001,
+      "minimum": 0.8425,
+      "maximum": 0.8434999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.06,
+      "networks": 10,
+      "mean": 0.8714999999999999,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8714999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.07,
+      "networks": 10,
+      "mean": 0.8934999999999998,
+      "minimum": 0.8935,
+      "maximum": 0.8935
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.08,
+      "networks": 10,
+      "mean": 0.9115,
+      "minimum": 0.9115,
+      "maximum": 0.9115
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.1,
+      "networks": 10,
+      "mean": 0.9380000000000001,
+      "minimum": 0.9376225490196077,
+      "maximum": 0.9388676470588238
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.12,
+      "networks": 10,
+      "mean": 0.9565999999999999,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9575
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.15,
+      "networks": 10,
+      "mean": 0.9738,
+      "minimum": 0.9735,
+      "maximum": 0.9744999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.17,
+      "networks": 10,
+      "mean": 0.98145,
+      "minimum": 0.977,
+      "maximum": 0.9824999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.18,
+      "networks": 10,
+      "mean": 0.9852000000000001,
+      "minimum": 0.9844999999999999,
+      "maximum": 0.9864999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.2,
+      "networks": 10,
+      "mean": 0.9895039215686274,
+      "minimum": 0.9888872549019609,
+      "maximum": 0.991377450980392
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.25,
+      "networks": 10,
+      "mean": 0.9970000000000001,
+      "minimum": 0.9955,
+      "maximum": 0.9984999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.28,
+      "networks": 8,
+      "mean": 0.99895625,
+      "minimum": 0.9975,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "RR",
+      "DN": 0.3,
+      "networks": 3,
+      "mean": 0.9991499999999999,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 0.6065000000000002,
+      "minimum": 0.6065000000000002,
+      "maximum": 0.6065000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 0.6125,
+      "minimum": 0.6125,
+      "maximum": 0.6125
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 0.6185,
+      "minimum": 0.6185,
+      "maximum": 0.6185
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 0.6305,
+      "minimum": 0.6305,
+      "maximum": 0.6305
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 0.6485000000000001,
+      "minimum": 0.6485000000000001,
+      "maximum": 0.6485000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.01,
+      "networks": 1,
+      "mean": 0.6600208333333332,
+      "minimum": 0.6600208333333332,
+      "maximum": 0.6600208333333332
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 0.7125,
+      "minimum": 0.7125,
+      "maximum": 0.7125
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 0.7613958333333335,
+      "minimum": 0.7613958333333335,
+      "maximum": 0.7613958333333335
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 0.8065,
+      "minimum": 0.8065,
+      "maximum": 0.8065
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 0.8434999999999999,
+      "minimum": 0.8434999999999999,
+      "maximum": 0.8434999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 0.8725000000000002,
+      "minimum": 0.8725000000000002,
+      "maximum": 0.8725000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 0.8945000000000002,
+      "minimum": 0.8945000000000002,
+      "maximum": 0.8945000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 0.9115,
+      "minimum": 0.9115,
+      "maximum": 0.9115
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 0.9413958333333333,
+      "minimum": 0.9413958333333333,
+      "maximum": 0.9413958333333333
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 0.9585000000000001,
+      "minimum": 0.9585000000000001,
+      "maximum": 0.9585000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 0.9734999999999999,
+      "minimum": 0.9734999999999999,
+      "maximum": 0.9734999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 0.9824999999999999,
+      "minimum": 0.9824999999999999,
+      "maximum": 0.9824999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 0.9864999999999998,
+      "minimum": 0.9864999999999998,
+      "maximum": 0.9864999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "Lattice",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 0.9926041666666665,
+      "minimum": 0.9926041666666665,
+      "maximum": 0.9926041666666665
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 0.6395,
+      "minimum": 0.6395,
+      "maximum": 0.6395
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 0.6445000000000001,
+      "minimum": 0.6445000000000001,
+      "maximum": 0.6445000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 0.6495,
+      "minimum": 0.6495,
+      "maximum": 0.6495
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 0.6594999999999999,
+      "minimum": 0.6594999999999999,
+      "maximum": 0.6594999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 0.6744000000000001,
+      "minimum": 0.6744000000000001,
+      "maximum": 0.6744000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 0.7285,
+      "minimum": 0.7285,
+      "maximum": 0.7285
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 0.7689791666666667,
+      "minimum": 0.7689791666666667,
+      "maximum": 0.7689791666666667
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 0.8075000000000001,
+      "minimum": 0.8075000000000001,
+      "maximum": 0.8075000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 0.8434999999999999,
+      "minimum": 0.8434999999999999,
+      "maximum": 0.8434999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 0.8714999999999999,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8714999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 0.8945000000000002,
+      "minimum": 0.8945000000000002,
+      "maximum": 0.8945000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 0.9115,
+      "minimum": 0.9115,
+      "maximum": 0.9115
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 0.9377708333333331,
+      "minimum": 0.9377708333333331,
+      "maximum": 0.9377708333333331
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 0.9564999999999999,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9564999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 0.9734999999999999,
+      "minimum": 0.9734999999999999,
+      "maximum": 0.9734999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 0.9824999999999999,
+      "minimum": 0.9824999999999999,
+      "maximum": 0.9824999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 0.9855,
+      "minimum": 0.9855,
+      "maximum": 0.9855
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 0.9889791666666667,
+      "minimum": 0.9889791666666667,
+      "maximum": 0.9889791666666667
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.25,
+      "networks": 1,
+      "mean": 0.9964999999999998,
+      "minimum": 0.9964999999999998,
+      "maximum": 0.9964999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.28,
+      "networks": 1,
+      "mean": 0.9975000000000002,
+      "minimum": 0.9975000000000002,
+      "maximum": 0.9975000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.3,
+      "networks": 1,
+      "mean": 0.9984999999999999,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9984999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "Open grid",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9997,
+      "minimum": 0.9997,
+      "maximum": 0.9997
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 0.6955,
+      "minimum": 0.6955,
+      "maximum": 0.6955
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 0.6995000000000001,
+      "minimum": 0.6995000000000001,
+      "maximum": 0.6995000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 0.7024999999999999,
+      "minimum": 0.7024999999999999,
+      "maximum": 0.7024999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 0.7104999999999999,
+      "minimum": 0.7104999999999999,
+      "maximum": 0.7104999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 0.7204999999999998,
+      "minimum": 0.7204999999999998,
+      "maximum": 0.7204999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.01,
+      "networks": 1,
+      "mean": 0.7276041666666668,
+      "minimum": 0.7276041666666668,
+      "maximum": 0.7276041666666668
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 0.7605000000000001,
+      "minimum": 0.7605000000000001,
+      "maximum": 0.7605000000000001
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 0.7911666666666669,
+      "minimum": 0.7911666666666669,
+      "maximum": 0.7911666666666669
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 0.8194999999999999,
+      "minimum": 0.8194999999999999,
+      "maximum": 0.8194999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 0.8454999999999998,
+      "minimum": 0.8454999999999998,
+      "maximum": 0.8454999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 0.8714999999999999,
+      "minimum": 0.8714999999999999,
+      "maximum": 0.8714999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 0.8934999999999998,
+      "minimum": 0.8934999999999998,
+      "maximum": 0.8934999999999998
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 0.9115,
+      "minimum": 0.9115,
+      "maximum": 0.9115
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 0.9376041666666665,
+      "minimum": 0.9376041666666665,
+      "maximum": 0.9376041666666665
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 0.9564999999999999,
+      "minimum": 0.9564999999999999,
+      "maximum": 0.9564999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 0.9734999999999999,
+      "minimum": 0.9734999999999999,
+      "maximum": 0.9734999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 0.9815000000000002,
+      "minimum": 0.9815000000000002,
+      "maximum": 0.9815000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 0.9845,
+      "minimum": 0.9845,
+      "maximum": 0.9845
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 0.9889791666666667,
+      "minimum": 0.9889791666666667,
+      "maximum": 0.9889791666666667
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.25,
+      "networks": 1,
+      "mean": 0.9955,
+      "minimum": 0.9955,
+      "maximum": 0.9955
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.28,
+      "networks": 1,
+      "mean": 0.9975000000000002,
+      "minimum": 0.9975000000000002,
+      "maximum": 0.9975000000000002
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.3,
+      "networks": 1,
+      "mean": 0.9984999999999999,
+      "minimum": 0.9984999999999999,
+      "maximum": 0.9984999999999999
+    },
+    {
+      "panel": "onset",
+      "family": "River",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9997000000000001,
+      "minimum": 0.9997000000000001,
+      "maximum": 0.9997000000000001
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.001,
+      "networks": 40,
+      "mean": 2.639025,
+      "minimum": 2.295,
+      "maximum": 2.849
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.002,
+      "networks": 40,
+      "mean": 2.6170999999999998,
+      "minimum": 2.292,
+      "maximum": 2.835
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.003,
+      "networks": 40,
+      "mean": 2.608475,
+      "minimum": 2.28,
+      "maximum": 2.818
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.005,
+      "networks": 40,
+      "mean": 2.5854,
+      "minimum": 2.264,
+      "maximum": 2.792
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.008,
+      "networks": 40,
+      "mean": 2.544625,
+      "minimum": 2.245,
+      "maximum": 2.751
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.01,
+      "networks": 40,
+      "mean": 2.5808999999999997,
+      "minimum": 2.3195,
+      "maximum": 2.7245
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.02,
+      "networks": 40,
+      "mean": 2.45605,
+      "minimum": 2.236,
+      "maximum": 2.583
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.03,
+      "networks": 40,
+      "mean": 2.35339375,
+      "minimum": 2.16075,
+      "maximum": 2.447
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.04,
+      "networks": 40,
+      "mean": 2.2167000000000003,
+      "minimum": 1.819,
+      "maximum": 2.307
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.05,
+      "networks": 40,
+      "mean": 2.101325,
+      "minimum": 1.954,
+      "maximum": 2.159
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.06,
+      "networks": 40,
+      "mean": 1.9704249999999999,
+      "minimum": 1.632,
+      "maximum": 2.037
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.07,
+      "networks": 40,
+      "mean": 1.8735500000000003,
+      "minimum": 1.634,
+      "maximum": 1.924
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.08,
+      "networks": 40,
+      "mean": 1.7917,
+      "minimum": 1.567,
+      "maximum": 1.837
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.1,
+      "networks": 40,
+      "mean": 1.65015,
+      "minimum": 1.5845,
+      "maximum": 1.68825
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.12,
+      "networks": 40,
+      "mean": 1.515075,
+      "minimum": 1.362,
+      "maximum": 1.565
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.15,
+      "networks": 40,
+      "mean": 1.397975,
+      "minimum": 1.314,
+      "maximum": 1.427
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.17,
+      "networks": 33,
+      "mean": 1.3001484848484848,
+      "minimum": 0.9995,
+      "maximum": 1.354
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.18,
+      "networks": 30,
+      "mean": 1.3021,
+      "minimum": 1.27,
+      "maximum": 1.322
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.2,
+      "networks": 25,
+      "mean": 1.232898,
+      "minimum": 0.9999,
+      "maximum": 1.2695
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.25,
+      "networks": 16,
+      "mean": 1.1240875,
+      "minimum": 0.9999,
+      "maximum": 1.157
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.28,
+      "networks": 10,
+      "mean": 1.097,
+      "minimum": 1.064,
+      "maximum": 1.109
+    },
+    {
+      "panel": "end",
+      "family": "BA",
+      "DN": 0.3,
+      "networks": 10,
+      "mean": 1.0567,
+      "minimum": 1.0249,
+      "maximum": 1.0745
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.001,
+      "networks": 10,
+      "mean": 2.2472000000000003,
+      "minimum": 2.185,
+      "maximum": 2.409
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.002,
+      "networks": 10,
+      "mean": 2.2497,
+      "minimum": 2.066,
+      "maximum": 2.397
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.003,
+      "networks": 10,
+      "mean": 2.1885000000000003,
+      "minimum": 2.063,
+      "maximum": 2.389
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.005,
+      "networks": 10,
+      "mean": 2.1602,
+      "minimum": 2.055,
+      "maximum": 2.275
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.008,
+      "networks": 10,
+      "mean": 2.1597,
+      "minimum": 2.037,
+      "maximum": 2.345
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.01,
+      "networks": 10,
+      "mean": 2.227325,
+      "minimum": 2.136,
+      "maximum": 2.337
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.02,
+      "networks": 10,
+      "mean": 2.1064,
+      "minimum": 1.977,
+      "maximum": 2.256
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.03,
+      "networks": 10,
+      "mean": 2.09075,
+      "minimum": 2.017,
+      "maximum": 2.17825
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.04,
+      "networks": 10,
+      "mean": 2.0210999999999997,
+      "minimum": 1.957,
+      "maximum": 2.098
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.05,
+      "networks": 10,
+      "mean": 1.9402000000000001,
+      "minimum": 1.839,
+      "maximum": 2.019
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.06,
+      "networks": 10,
+      "mean": 1.876,
+      "minimum": 1.782,
+      "maximum": 1.942
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.07,
+      "networks": 10,
+      "mean": 1.812,
+      "minimum": 1.744,
+      "maximum": 1.869
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.08,
+      "networks": 10,
+      "mean": 1.7449999999999999,
+      "minimum": 1.717,
+      "maximum": 1.787
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.1,
+      "networks": 10,
+      "mean": 1.620325,
+      "minimum": 1.5695,
+      "maximum": 1.642
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.12,
+      "networks": 10,
+      "mean": 1.4881,
+      "minimum": 1.417,
+      "maximum": 1.527
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.15,
+      "networks": 10,
+      "mean": 1.381,
+      "minimum": 1.354,
+      "maximum": 1.4
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.17,
+      "networks": 10,
+      "mean": 1.3151,
+      "minimum": 1.297,
+      "maximum": 1.327
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.18,
+      "networks": 10,
+      "mean": 1.2825,
+      "minimum": 1.26,
+      "maximum": 1.295
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.2,
+      "networks": 10,
+      "mean": 1.23535,
+      "minimum": 1.2245,
+      "maximum": 1.24075
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.25,
+      "networks": 10,
+      "mean": 1.1305,
+      "minimum": 1.082,
+      "maximum": 1.156
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.28,
+      "networks": 10,
+      "mean": 1.068,
+      "minimum": 0.998,
+      "maximum": 1.103
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.3,
+      "networks": 9,
+      "mean": 1.0403222222222224,
+      "minimum": 0.999,
+      "maximum": 1.084
+    },
+    {
+      "panel": "end",
+      "family": "ER",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 1.0299,
+      "minimum": 1.0299,
+      "maximum": 1.0299
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.001,
+      "networks": 34,
+      "mean": 2.120352941176471,
+      "minimum": 1.88,
+      "maximum": 2.405
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.002,
+      "networks": 34,
+      "mean": 2.102764705882353,
+      "minimum": 1.815,
+      "maximum": 2.309
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.003,
+      "networks": 34,
+      "mean": 2.124617647058824,
+      "minimum": 1.869,
+      "maximum": 2.39
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.005,
+      "networks": 34,
+      "mean": 2.1058235294117646,
+      "minimum": 1.803,
+      "maximum": 2.374
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.008,
+      "networks": 34,
+      "mean": 2.0984999999999996,
+      "minimum": 1.791,
+      "maximum": 2.35
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.01,
+      "networks": 34,
+      "mean": 2.116213235294117,
+      "minimum": 1.84325,
+      "maximum": 2.3345
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.02,
+      "networks": 34,
+      "mean": 2.010823529411765,
+      "minimum": 1.8,
+      "maximum": 2.256
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.03,
+      "networks": 34,
+      "mean": 1.9988602941176472,
+      "minimum": 1.7645,
+      "maximum": 2.177
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.04,
+      "networks": 34,
+      "mean": 1.9153235294117645,
+      "minimum": 1.726,
+      "maximum": 2.098
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.05,
+      "networks": 34,
+      "mean": 1.8689705882352943,
+      "minimum": 1.688,
+      "maximum": 2.019
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.06,
+      "networks": 34,
+      "mean": 1.7999411764705882,
+      "minimum": 1.647,
+      "maximum": 1.942
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.07,
+      "networks": 34,
+      "mean": 1.7459117647058824,
+      "minimum": 1.609,
+      "maximum": 1.844
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.08,
+      "networks": 34,
+      "mean": 1.6801176470588235,
+      "minimum": 1.572,
+      "maximum": 1.772
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.1,
+      "networks": 34,
+      "mean": 1.5980661764705881,
+      "minimum": 1.50075,
+      "maximum": 1.64825
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.12,
+      "networks": 34,
+      "mean": 1.4900882352941176,
+      "minimum": 1.427,
+      "maximum": 1.537
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.15,
+      "networks": 34,
+      "mean": 1.3655294117647059,
+      "minimum": 1.322,
+      "maximum": 1.394
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.17,
+      "networks": 34,
+      "mean": 1.298970588235294,
+      "minimum": 1.253,
+      "maximum": 1.332
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.18,
+      "networks": 34,
+      "mean": 1.2730294117647056,
+      "minimum": 1.221,
+      "maximum": 1.305
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.2,
+      "networks": 34,
+      "mean": 1.2281323529411765,
+      "minimum": 1.16075,
+      "maximum": 1.25575
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.25,
+      "networks": 34,
+      "mean": 1.107970588235294,
+      "minimum": 1.043,
+      "maximum": 1.151
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.28,
+      "networks": 33,
+      "mean": 1.0573,
+      "minimum": 1.028,
+      "maximum": 1.0999
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.3,
+      "networks": 31,
+      "mean": 1.032696774193548,
+      "minimum": 0.9995,
+      "maximum": 1.0699
+    },
+    {
+      "panel": "end",
+      "family": "WS",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9999,
+      "minimum": 0.9999,
+      "maximum": 0.9999
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.001,
+      "networks": 10,
+      "mean": 1.9332999999999998,
+      "minimum": 1.924,
+      "maximum": 1.947
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.002,
+      "networks": 10,
+      "mean": 1.9267000000000003,
+      "minimum": 1.909,
+      "maximum": 1.941
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.003,
+      "networks": 10,
+      "mean": 1.9235999999999998,
+      "minimum": 1.904,
+      "maximum": 1.939
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.005,
+      "networks": 10,
+      "mean": 1.9146,
+      "minimum": 1.903,
+      "maximum": 1.927
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.008,
+      "networks": 10,
+      "mean": 1.9049000000000003,
+      "minimum": 1.884,
+      "maximum": 1.918
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.01,
+      "networks": 10,
+      "mean": 1.9009999999999998,
+      "minimum": 1.89075,
+      "maximum": 1.912
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.02,
+      "networks": 10,
+      "mean": 1.8584,
+      "minimum": 1.84,
+      "maximum": 1.872
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.03,
+      "networks": 10,
+      "mean": 1.8221249999999998,
+      "minimum": 1.812,
+      "maximum": 1.83325
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.04,
+      "networks": 10,
+      "mean": 1.7779999999999998,
+      "minimum": 1.758,
+      "maximum": 1.793
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.05,
+      "networks": 10,
+      "mean": 1.7427,
+      "minimum": 1.723,
+      "maximum": 1.754
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.06,
+      "networks": 10,
+      "mean": 1.7005000000000003,
+      "minimum": 1.682,
+      "maximum": 1.717
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.07,
+      "networks": 10,
+      "mean": 1.6630000000000003,
+      "minimum": 1.649,
+      "maximum": 1.679
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.08,
+      "networks": 10,
+      "mean": 1.6235,
+      "minimum": 1.592,
+      "maximum": 1.642
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.1,
+      "networks": 10,
+      "mean": 1.5563749999999998,
+      "minimum": 1.53825,
+      "maximum": 1.5695
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.12,
+      "networks": 10,
+      "mean": 1.4826,
+      "minimum": 1.467,
+      "maximum": 1.497
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.15,
+      "networks": 10,
+      "mean": 1.3822999999999999,
+      "minimum": 1.364,
+      "maximum": 1.39
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.17,
+      "networks": 10,
+      "mean": 1.3158999999999998,
+      "minimum": 1.307,
+      "maximum": 1.323
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.18,
+      "networks": 10,
+      "mean": 1.2822,
+      "minimum": 1.272,
+      "maximum": 1.29
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.2,
+      "networks": 10,
+      "mean": 1.2184750000000002,
+      "minimum": 1.21,
+      "maximum": 1.227
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.25,
+      "networks": 10,
+      "mean": 1.0580000000000003,
+      "minimum": 1.037,
+      "maximum": 1.068
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.28,
+      "networks": 8,
+      "mean": 1.0299125,
+      "minimum": 1.018,
+      "maximum": 1.0349
+    },
+    {
+      "panel": "end",
+      "family": "RR",
+      "DN": 0.3,
+      "networks": 3,
+      "mean": 1.0178,
+      "minimum": 1.014,
+      "maximum": 1.0245
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 1.942,
+      "minimum": 1.942,
+      "maximum": 1.942
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 1.938,
+      "minimum": 1.938,
+      "maximum": 1.938
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 1.934,
+      "minimum": 1.934,
+      "maximum": 1.934
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 1.926,
+      "minimum": 1.926,
+      "maximum": 1.926
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 1.914,
+      "minimum": 1.914,
+      "maximum": 1.914
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.01,
+      "networks": 1,
+      "mean": 1.90825,
+      "minimum": 1.90825,
+      "maximum": 1.90825
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 1.868,
+      "minimum": 1.868,
+      "maximum": 1.868
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 1.8295,
+      "minimum": 1.8295,
+      "maximum": 1.8295
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 1.787,
+      "minimum": 1.787,
+      "maximum": 1.787
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 1.749,
+      "minimum": 1.749,
+      "maximum": 1.749
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 1.713,
+      "minimum": 1.713,
+      "maximum": 1.713
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 1.675,
+      "minimum": 1.675,
+      "maximum": 1.675
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 1.637,
+      "minimum": 1.637,
+      "maximum": 1.637
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 1.56325,
+      "minimum": 1.56325,
+      "maximum": 1.56325
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 1.489,
+      "minimum": 1.489,
+      "maximum": 1.489
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 1.384,
+      "minimum": 1.384,
+      "maximum": 1.384
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 1.318,
+      "minimum": 1.318,
+      "maximum": 1.318
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 1.282,
+      "minimum": 1.282,
+      "maximum": 1.282
+    },
+    {
+      "panel": "end",
+      "family": "Lattice",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 1.22075,
+      "minimum": 1.22075,
+      "maximum": 1.22075
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 1.92,
+      "minimum": 1.92,
+      "maximum": 1.92
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 1.915,
+      "minimum": 1.915,
+      "maximum": 1.915
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 1.91,
+      "minimum": 1.91,
+      "maximum": 1.91
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 1.905,
+      "minimum": 1.905,
+      "maximum": 1.905
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 1.89,
+      "minimum": 1.89,
+      "maximum": 1.89
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 1.844,
+      "minimum": 1.844,
+      "maximum": 1.844
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 1.80575,
+      "minimum": 1.80575,
+      "maximum": 1.80575
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 1.763,
+      "minimum": 1.763,
+      "maximum": 1.763
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 1.729,
+      "minimum": 1.729,
+      "maximum": 1.729
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 1.687,
+      "minimum": 1.687,
+      "maximum": 1.687
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 1.65,
+      "minimum": 1.65,
+      "maximum": 1.65
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 1.612,
+      "minimum": 1.612,
+      "maximum": 1.612
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 1.54075,
+      "minimum": 1.54075,
+      "maximum": 1.54075
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 1.467,
+      "minimum": 1.467,
+      "maximum": 1.467
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 1.364,
+      "minimum": 1.364,
+      "maximum": 1.364
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 1.293,
+      "minimum": 1.293,
+      "maximum": 1.293
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 1.206,
+      "minimum": 1.206,
+      "maximum": 1.206
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 1.18075,
+      "minimum": 1.18075,
+      "maximum": 1.18075
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.25,
+      "networks": 1,
+      "mean": 1.092,
+      "minimum": 1.092,
+      "maximum": 1.092
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.28,
+      "networks": 1,
+      "mean": 1.038,
+      "minimum": 1.038,
+      "maximum": 1.038
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.3,
+      "networks": 1,
+      "mean": 1.024,
+      "minimum": 1.024,
+      "maximum": 1.024
+    },
+    {
+      "panel": "end",
+      "family": "Open grid",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 0.9999,
+      "minimum": 0.9999,
+      "maximum": 0.9999
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.001,
+      "networks": 1,
+      "mean": 1.746,
+      "minimum": 1.746,
+      "maximum": 1.746
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.002,
+      "networks": 1,
+      "mean": 1.74,
+      "minimum": 1.74,
+      "maximum": 1.74
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.003,
+      "networks": 1,
+      "mean": 1.738,
+      "minimum": 1.738,
+      "maximum": 1.738
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.005,
+      "networks": 1,
+      "mean": 1.731,
+      "minimum": 1.731,
+      "maximum": 1.731
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.008,
+      "networks": 1,
+      "mean": 1.721,
+      "minimum": 1.721,
+      "maximum": 1.721
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.01,
+      "networks": 1,
+      "mean": 1.7195,
+      "minimum": 1.7195,
+      "maximum": 1.7195
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.02,
+      "networks": 1,
+      "mean": 1.686,
+      "minimum": 1.686,
+      "maximum": 1.686
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.03,
+      "networks": 1,
+      "mean": 1.6595,
+      "minimum": 1.6595,
+      "maximum": 1.6595
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.04,
+      "networks": 1,
+      "mean": 1.63,
+      "minimum": 1.63,
+      "maximum": 1.63
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.05,
+      "networks": 1,
+      "mean": 1.601,
+      "minimum": 1.601,
+      "maximum": 1.601
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.06,
+      "networks": 1,
+      "mean": 1.542,
+      "minimum": 1.542,
+      "maximum": 1.542
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.07,
+      "networks": 1,
+      "mean": 1.529,
+      "minimum": 1.529,
+      "maximum": 1.529
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.08,
+      "networks": 1,
+      "mean": 1.517,
+      "minimum": 1.517,
+      "maximum": 1.517
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.1,
+      "networks": 1,
+      "mean": 1.463,
+      "minimum": 1.463,
+      "maximum": 1.463
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.12,
+      "networks": 1,
+      "mean": 1.407,
+      "minimum": 1.407,
+      "maximum": 1.407
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.15,
+      "networks": 1,
+      "mean": 1.299,
+      "minimum": 1.299,
+      "maximum": 1.299
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.17,
+      "networks": 1,
+      "mean": 1.277,
+      "minimum": 1.277,
+      "maximum": 1.277
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.18,
+      "networks": 1,
+      "mean": 1.225,
+      "minimum": 1.225,
+      "maximum": 1.225
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.2,
+      "networks": 1,
+      "mean": 1.20825,
+      "minimum": 1.20825,
+      "maximum": 1.20825
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.25,
+      "networks": 1,
+      "mean": 1.106,
+      "minimum": 1.106,
+      "maximum": 1.106
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.28,
+      "networks": 1,
+      "mean": 1.068,
+      "minimum": 1.068,
+      "maximum": 1.068
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.3,
+      "networks": 1,
+      "mean": 1.054,
+      "minimum": 1.054,
+      "maximum": 1.054
+    },
+    {
+      "panel": "end",
+      "family": "River",
+      "DN": 0.35,
+      "networks": 1,
+      "mean": 1.0199,
+      "minimum": 1.0199,
+      "maximum": 1.0199
+    }
+  ]
+}

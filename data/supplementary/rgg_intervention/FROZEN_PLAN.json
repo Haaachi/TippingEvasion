@@ -1,0 +1,281 @@
+{
+  "created": "2026-11-03T18:54:03.688272",
+  "DN": 0.1,
+  "DR": 1,
+  "target_1based": 33,
+  "network_sha256": "43581a9602951e4cb007df02cba61515bdd3d1e5ea42424a87a277857930e271",
+  "score": "2*Nc^2*H[c,j]*Rj*Nj-DN*A[c,j], H=(I+L+diag(N^2))^-1",
+  "selection": "largest versus smallest score among all other active production sources; equal absolute removals",
+  "doses_fraction_of_smaller_competitor": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.7,
+    0.95
+  ],
+  "routes": [
+    {
+      "id": "c1_h02",
+      "theta": 1.19325,
+      "source_index": 793,
+      "source_npz": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h02.npz",
+      "source_sha256": "ec6a618794c27b4117a4648cf0ffeb27c2d03e1e7aa5b21079fdd2012deb0702",
+      "seed": 2026101436002,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 204877676792076605256408234697052806232,
+          "inc": 93209841035280993315565045426818845859
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "protocol": {
+        "theta_step": 0.00125,
+        "theta_cap": 6.0,
+        "epsilon": 1e-05,
+        "rtol": 2e-09,
+        "atol": 2e-11,
+        "max_step": 10.0,
+        "initial_chunk": 200.0,
+        "initial_chunk_until": 800.0,
+        "subsequent_chunk": 1000.0,
+        "late_chunk_after": 40000.0,
+        "late_chunk": 10000.0,
+        "late_max_step": 100.0,
+        "max_dwell": 2000000.0,
+        "max_wall_seconds": 25.0,
+        "residual_tolerance": 1e-09,
+        "stable_margin": 1e-08,
+        "tail_tolerance": 1e-07,
+        "pattern_tolerance": 1e-05,
+        "extinction_n_tolerance": 1e-08,
+        "extinction_R_tolerance": 1e-07,
+        "negative_tolerance": 1e-07,
+        "tail_fraction": 0.2,
+        "tail_samples": 21,
+        "trace_samples_per_chunk": 17,
+        "max_trace_samples_per_step": 256,
+        "max_trace_events": 12,
+        "max_diagnostics_per_trace": 128,
+        "transition_relative_distance": 0.05,
+        "bdf_fallback_after": 40000.0,
+        "bdf_max_dwell": 40000.0,
+        "checkpoint_every_steps": 25,
+        "checkpoint_interval_seconds": 15.0,
+        "max_steps_per_call": 100
+      },
+      "ranking": [
+        {
+          "node_1based": 24,
+          "N": 2.229314985079951,
+          "score": 0.07225871840426792,
+          "adjacent": true
+        },
+        {
+          "node_1based": 5,
+          "N": 3.035394907300581,
+          "score": 0.06897050260097712,
+          "adjacent": true
+        },
+        {
+          "node_1based": 18,
+          "N": 2.5834421870593505,
+          "score": 0.012065232855437128,
+          "adjacent": false
+        },
+        {
+          "node_1based": 20,
+          "N": 2.047201686230563,
+          "score": 0.006837225127164333,
+          "adjacent": false
+        },
+        {
+          "node_1based": 8,
+          "N": 2.736144292426178,
+          "score": 0.004735708596887341,
+          "adjacent": false
+        },
+        {
+          "node_1based": 26,
+          "N": 2.2024839921261687,
+          "score": 0.0007177736869888417,
+          "adjacent": false
+        }
+      ],
+      "top_0based": 23,
+      "control_0based": 25,
+      "dose_scale": 2.2024839921261687,
+      "parent_record": {
+        "theta": 1.19325,
+        "status": "pattern",
+        "reason": "stable_equilibrium",
+        "dwell": 2800.0,
+        "inherited_dwell": 0.0,
+        "nfev": 993,
+        "njev": 51,
+        "chunks": 6,
+        "residual": 2.8138602559124593e-12,
+        "spectral_abscissa": -0.006352295871511248,
+        "tail_range": 1.0923135729257183e-09,
+        "heterogeneity": 2.353805221278116,
+        "rng_state_after_perturbation": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 204877676792076605256408234697052806232,
+            "inc": 93209841035280993315565045426818845859
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        },
+        "no_new_perturbation": false,
+        "method": "LSODA",
+        "fallback_attempted": false,
+        "fallback_dwell": 0.0,
+        "fallback_reason": null,
+        "failed_solver_attempts": [],
+        "trace_samples_before_compaction": 117,
+        "index": 793,
+        "parent_index": 792,
+        "equilibrium_at_this_theta": true,
+        "partial_checkpoint": false,
+        "stage": "exit_continuation",
+        "inherited_parent": false,
+        "state_change_rms": 0.008256273357005108,
+        "event_candidate_reasons": []
+      }
+    },
+    {
+      "id": "c1_h32",
+      "theta": 1.18325,
+      "source_index": 785,
+      "source_npz": "Computation/campaigns/spatial_proximity36_20261014/histories/c1_h32.npz",
+      "source_sha256": "1c136c4127d50d8204c71be5f1001dee747f0d490348e28ed82518031bd9257b",
+      "seed": 2026101436032,
+      "rng_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 119657389456892951753865917853698681275,
+          "inc": 181378366142835202529155703955436364183
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      },
+      "protocol": {
+        "theta_step": 0.00125,
+        "theta_cap": 6.0,
+        "epsilon": 1e-05,
+        "rtol": 2e-09,
+        "atol": 2e-11,
+        "max_step": 10.0,
+        "initial_chunk": 200.0,
+        "initial_chunk_until": 800.0,
+        "subsequent_chunk": 1000.0,
+        "late_chunk_after": 40000.0,
+        "late_chunk": 10000.0,
+        "late_max_step": 100.0,
+        "max_dwell": 2000000.0,
+        "max_wall_seconds": 25.0,
+        "residual_tolerance": 1e-09,
+        "stable_margin": 1e-08,
+        "tail_tolerance": 1e-07,
+        "pattern_tolerance": 1e-05,
+        "extinction_n_tolerance": 1e-08,
+        "extinction_R_tolerance": 1e-07,
+        "negative_tolerance": 1e-07,
+        "tail_fraction": 0.2,
+        "tail_samples": 21,
+        "trace_samples_per_chunk": 17,
+        "max_trace_samples_per_step": 256,
+        "max_trace_events": 12,
+        "max_diagnostics_per_trace": 128,
+        "transition_relative_distance": 0.05,
+        "bdf_fallback_after": 40000.0,
+        "bdf_max_dwell": 40000.0,
+        "checkpoint_every_steps": 25,
+        "checkpoint_interval_seconds": 15.0,
+        "max_steps_per_call": 400
+      },
+      "ranking": [
+        {
+          "node_1based": 3,
+          "N": 2.4973009732321705,
+          "score": 0.11370982994527312,
+          "adjacent": true
+        },
+        {
+          "node_1based": 24,
+          "N": 2.2813569533394227,
+          "score": 0.08674321771890675,
+          "adjacent": true
+        },
+        {
+          "node_1based": 1,
+          "N": 2.846806437776416,
+          "score": 0.027908109559228792,
+          "adjacent": false
+        },
+        {
+          "node_1based": 20,
+          "N": 2.092431338819563,
+          "score": 0.007281344565216979,
+          "adjacent": false
+        },
+        {
+          "node_1based": 8,
+          "N": 2.7613255550285616,
+          "score": 0.0051067531356437604,
+          "adjacent": false
+        },
+        {
+          "node_1based": 17,
+          "N": 2.4103079981001914,
+          "score": 0.0003817956546491206,
+          "adjacent": false
+        }
+      ],
+      "top_0based": 2,
+      "control_0based": 16,
+      "dose_scale": 2.4103079981001914,
+      "parent_record": {
+        "theta": 1.18325,
+        "status": "pattern",
+        "reason": "stable_equilibrium",
+        "dwell": 800.0,
+        "inherited_dwell": 0.0,
+        "nfev": 862,
+        "njev": 28,
+        "chunks": 4,
+        "residual": 7.392055856314528e-10,
+        "spectral_abscissa": -0.015883427860937886,
+        "tail_range": 4.1319161425690254e-08,
+        "heterogeneity": 2.1598515827195994,
+        "rng_state_after_perturbation": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 119657389456892951753865917853698681275,
+            "inc": 181378366142835202529155703955436364183
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        },
+        "no_new_perturbation": false,
+        "method": "LSODA",
+        "fallback_attempted": false,
+        "fallback_dwell": 0.0,
+        "fallback_reason": null,
+        "failed_solver_attempts": [],
+        "trace_samples_before_compaction": 85,
+        "index": 785,
+        "parent_index": 784,
+        "equilibrium_at_this_theta": true,
+        "partial_checkpoint": false,
+        "stage": "exit_continuation",
+        "inherited_parent": false,
+        "state_change_rms": 0.002947104344346344,
+        "event_candidate_reasons": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "expert_source": "independent_analysis_Gemini_Argon/figures_unified/render_fig5_synthesis.py",
+  "inputs": [
+    {
+      "name": "c1_h02.npz",
+      "source": "independent_analysis_gpt6Astra/rgg_core_balloon/c1_h02.npz",
+      "sha256": "a508619c5596760f397e679fad06c459d1e61df2fcb645dbf51c019fd95f883b"
+    },
+    {
+      "name": "STABLE_INTERVALS.csv",
+      "source": "independent_analysis_gpt6Astra/rgg_core_balloon/STABLE_INTERVALS.csv",
+      "sha256": "7cb4ba38886436df4fbd4403b4e94fc8a3982340559191ec84adbf3371cf84ea"
+    },
+    {
+      "name": "SUMMARY.json",
+      "source": "independent_analysis_gpt6Astra/rgg_core_balloon/SUMMARY.json",
+      "sha256": "93144e13dc5c27f348f51446a32ae5c0b16982fb99dd223c2baa9f068080db3c"
+    },
+    {
+      "name": "SOURCES.json",
+      "source": "independent_analysis_gpt6Astra/rgg_core_balloon/SOURCES.json",
+      "sha256": "b9b556fdca056c4392502cd0feec9a4bc762de4ab7565280cde107795ec1f48a"
+    },
+    {
+      "name": "Figure_5_theory.csv",
+      "source": "paper/figures/Figure_5/Figure_5_theory.csv",
+      "sha256": "5ed877eec59fc2ab30734b0985535fee05f808de84528afacb33e2b3219b5928"
+    }
+  ],
+  "shared_inputs": [
+    "data/derived/rgg_morse",
+    "data/derived/rgg_paths"
+  ],
+  "graph_identity": "Adjacency and coordinates exactly match across balloon, path and Morse sources."
+}

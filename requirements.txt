@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.14
+matplotlib>=3.9
+networkx>=3.3
+Pillow>=10.0
+PyMuPDF>=1.24

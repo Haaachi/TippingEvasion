@@ -1,0 +1,220 @@
+{
+  "DN": 0.1,
+  "DR": 1,
+  "cores": [
+    {
+      "core": 33,
+      "lower_theta": 1.2337200863758537,
+      "upper_theta": 1.6859217145120775,
+      "lower_type": "fold",
+      "upper_type": "fold",
+      "sources_in_stable_component": [
+        1
+      ],
+      "dominant_nodes_in_stable_component": [
+        33
+      ],
+      "visited_intervals": [],
+      "min_distances": [
+        {
+          "history": "c1_h00",
+          "min_state_distance": 2.7377856452429397
+        },
+        {
+          "history": "c1_h02",
+          "min_state_distance": 2.5369393639235227
+        },
+        {
+          "history": "c1_h03",
+          "min_state_distance": 2.8198691104855547
+        },
+        {
+          "history": "c1_h32",
+          "min_state_distance": 2.413582804528176
+        }
+      ],
+      "producer_losses": [
+        {
+          "history": "c1_h02",
+          "last_producer_theta": 1.19325,
+          "next_theta": 1.1945,
+          "N33_before": 1.922497886335114,
+          "N33_after": 0.8546426845015443
+        },
+        {
+          "history": "c1_h32",
+          "last_producer_theta": 1.18325,
+          "next_theta": 1.1845,
+          "N33_before": 2.0993385513767095,
+          "N33_after": 0.7732070162897782
+        }
+      ],
+      "max_branch_residual": 6.417089082333405e-14
+    },
+    {
+      "core": 3,
+      "lower_theta": 1.1652067358713312,
+      "upper_theta": 1.671095976255555,
+      "lower_type": "fold",
+      "upper_type": "fold",
+      "sources_in_stable_component": [
+        1
+      ],
+      "dominant_nodes_in_stable_component": [
+        3
+      ],
+      "visited_intervals": [
+        {
+          "history": "c1_h32",
+          "first_theta": 1.46575,
+          "last_theta": 1.67075,
+          "points": 165
+        }
+      ],
+      "min_distances": [
+        {
+          "history": "c1_h00",
+          "min_state_distance": 2.8860440148949533
+        },
+        {
+          "history": "c1_h02",
+          "min_state_distance": 2.6873327575434045
+        },
+        {
+          "history": "c1_h03",
+          "min_state_distance": 2.9798814898775814
+        },
+        {
+          "history": "c1_h32",
+          "min_state_distance": 4.440892098500626e-16
+        }
+      ],
+      "producer_losses": [],
+      "max_branch_residual": 2.5052182550666657e-13
+    },
+    {
+      "core": 5,
+      "lower_theta": 1.1549058907008747,
+      "upper_theta": 1.6510486843419214,
+      "lower_type": "fold",
+      "upper_type": "fold",
+      "sources_in_stable_component": [
+        1
+      ],
+      "dominant_nodes_in_stable_component": [
+        5
+      ],
+      "visited_intervals": [
+        {
+          "history": "c1_h02",
+          "first_theta": 1.467,
+          "last_theta": 1.65075,
+          "points": 148
+        }
+      ],
+      "min_distances": [
+        {
+          "history": "c1_h00",
+          "min_state_distance": 2.4987433697813985
+        },
+        {
+          "history": "c1_h02",
+          "min_state_distance": 4.440892098500626e-16
+        },
+        {
+          "history": "c1_h03",
+          "min_state_distance": 2.7203169452103673
+        },
+        {
+          "history": "c1_h32",
+          "min_state_distance": 2.687332757603987
+        }
+      ],
+      "producer_losses": [],
+      "max_branch_residual": 1.971756091734278e-13
+    },
+    {
+      "core": 14,
+      "lower_theta": 1.149420090672446,
+      "upper_theta": 1.6383229208999002,
+      "lower_type": "fold",
+      "upper_type": "fold",
+      "sources_in_stable_component": [
+        1
+      ],
+      "dominant_nodes_in_stable_component": [
+        14
+      ],
+      "visited_intervals": [
+        {
+          "history": "c1_h00",
+          "first_theta": 1.4695,
+          "last_theta": 1.63825,
+          "points": 136
+        }
+      ],
+      "min_distances": [
+        {
+          "history": "c1_h00",
+          "min_state_distance": 6.661338147750939e-16
+        },
+        {
+          "history": "c1_h02",
+          "min_state_distance": 2.4987433698199597
+        },
+        {
+          "history": "c1_h03",
+          "min_state_distance": 2.485362376095782
+        },
+        {
+          "history": "c1_h32",
+          "min_state_distance": 2.886044014906878
+        }
+      ],
+      "producer_losses": [],
+      "max_branch_residual": 3.652633751016765e-14
+    },
+    {
+      "core": 22,
+      "lower_theta": 1.1000410552051079,
+      "upper_theta": 1.6276351308616772,
+      "lower_type": "fold",
+      "upper_type": "fold",
+      "sources_in_stable_component": [
+        1
+      ],
+      "dominant_nodes_in_stable_component": [
+        22
+      ],
+      "visited_intervals": [
+        {
+          "history": "c1_h03",
+          "first_theta": 1.472,
+          "last_theta": 1.627,
+          "points": 125
+        }
+      ],
+      "min_distances": [
+        {
+          "history": "c1_h00",
+          "min_state_distance": 2.4853623760971866
+        },
+        {
+          "history": "c1_h02",
+          "min_state_distance": 2.72031694521066
+        },
+        {
+          "history": "c1_h03",
+          "min_state_distance": 6.661338147750939e-16
+        },
+        {
+          "history": "c1_h32",
+          "min_state_distance": 2.9798814898778567
+        }
+      ],
+      "producer_losses": [],
+      "max_branch_residual": 6.145084441300241e-14
+    }
+  ],
+  "scope": "Stable connected component adjoining each terminal fold. Full 72D stability; does not exclude other branches with the same core. Visits require full-state agreement within 1e-5 with independently continued equilibria."
+}

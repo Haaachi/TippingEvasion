@@ -1,0 +1,67 @@
+{
+  "source": "Computation/campaigns/paper_closure_12h_20261014/analysis/star_accessibility/interactive/HISTORY_INPUTS.json",
+  "source_sha256": "a8ca842beb0ff32f60a9cfcdee285a66ba6039d8346c46137ba891601c6ab3e8",
+  "figure_selection": "render_fig4.py panel_route selects histories[0] at each DN",
+  "histories": [
+    {
+      "DN": 0.13,
+      "history_index": 0,
+      "history_metadata": {
+        "DN": 0.13,
+        "initial_theta": 0.202,
+        "seed": 51001,
+        "source": "Computation/legacy/star_leaf_candidate_20261007/pressure_validation/du_0.130000_s51001.npz",
+        "metadata_source": "Computation/legacy/star_leaf_candidate_20261007/pressure_validation/du_0.130000_s51001.json",
+        "terminal_status": "extinct",
+        "last_equilibrium_index": 389,
+        "selected_final_core": 0,
+        "final_core_type": "hub",
+        "selection_note": "Same seed51001 preferred; smallest completed seed at best available resolution, no outcome selection.",
+        "raw_point_count": 2075,
+        "sampling_note": "Actual archived samples; retain initial state and approximately 400 samples above theta .6; onset, all detected jump brackets and endpoints retained.",
+        "history_id": "DN0.130000_s51001"
+      },
+      "last_theta": 1.2385,
+      "next_theta": 1.239,
+      "last_population": [
+        1.711833871,
+        0.2095600304,
+        0.2095600304,
+        0.2095600304,
+        0.2095600304
+      ],
+      "postfold_window": 0.23849999999999993
+    },
+    {
+      "DN": 0.131,
+      "history_index": 0,
+      "history_metadata": {
+        "DN": 0.131,
+        "initial_theta": 0.202,
+        "seed": 51001,
+        "source": "Computation/legacy/star_leaf_candidate_20261007/pressure_validation/du_0.131000_s51001.npz",
+        "metadata_source": "Computation/legacy/star_leaf_candidate_20261007/pressure_validation/du_0.131000_s51001.json",
+        "terminal_status": "extinct",
+        "last_equilibrium_index": 389,
+        "selected_final_core": 3,
+        "final_core_type": "leaf",
+        "selection_note": "Same seed51001 preferred; smallest completed seed at best available resolution, no outcome selection.",
+        "raw_point_count": 1972,
+        "sampling_note": "Actual archived samples; retain initial state and approximately 400 samples above theta .6; onset, all detected jump brackets and endpoints retained.",
+        "history_id": "DN0.131000_s51001"
+      },
+      "last_theta": 1.187,
+      "next_theta": 1.1875,
+      "last_population": [
+        0.1193780527,
+        0.01206984073,
+        0.01206984073,
+        1.338005167,
+        0.01206984073
+      ],
+      "postfold_window": 0.18700000000000006
+    }
+  ],
+  "dispersal_relative_change": 0.007692307692307699,
+  "postfold_window_relative_reduction": 0.21593291404612114
+}

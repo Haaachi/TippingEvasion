@@ -1,0 +1,14 @@
+{
+  "remote": "/home/tiger/ode-work/tipping_evasion/figure5_rgg_accessibility_20261104/morse_fold_release",
+  "hdfs_archive": "hdfs://harunavolc/home/byte_STEM_01/user/huzifeng/ode/tipping_evasion/figure5_rgg_accessibility_20261104/morse_fold_release.tgz",
+  "input_sha256": "384a9a488980236b24f577dcf95ea5034b6c9cf2ccde65db7d754bd77e912b0c",
+  "solver": "full 72D BDF, rtol=1e-10, atol=1e-12; local Newton polish and full Jacobian stability",
+  "overshoots": [
+    1e-06,
+    1e-07,
+    1e-08
+  ],
+  "result": "same stable multicore destination for all three theta increments",
+  "hdfs_archive_sha256": "867194993db03decbaad9ba73da3cb31be23e7461e54e0aea1492bb0636dc513",
+  "hdfs_archive_bytes": 2320761
+}

@@ -1,0 +1,477 @@
+{
+  "message": "Compare population persistence along all sampled histories at four dispersal rates.",
+  "quantity": "First arithmetic mean of all 36 patch populations within each history, then mean of ten histories at the same theta.",
+  "amplitude": "Lower panel: mean of the ten within-history spatial standard deviations, ddof=0, at the same theta. Filled triangles. Not the amplitude of an averaged spatial state.",
+  "homogeneous_reference": "Both positive homogeneous branches N=(1 +/- sqrt(1-theta^2))/theta, .6<=theta<=1, dashed; line style identifies reference, not full-network stability.",
+  "visual_encoding": "DN: sequential blues shared with main Figure 2-4 style. Upper mean abundance: filled circles. Lower mean amplitude: filled triangles. Shared aligned x axis; dash-dot reference theta_H=1. No connecting lines or smoothing.",
+  "style_source": "code/plots/clean_style.py",
+  "panel_shape": "two compact stacked panels with shared x axis",
+  "existing_group_statistics_unchanged": true,
+  "ensemble_protocol": "Exact shared theta samples with rounding to 11 decimals; if a history has already reached recorded extinction, carry zero forward. Otherwise a missing sample excludes that theta from the ensemble. Denominator always ten.",
+  "display_sampling": "Select actual ensemble samples about 0.9 circle diameters apart using the larger screen distance in the two panels. Identical theta samples in both panels. Additionally retain onset and last-live/extinction points. Real gaps remain unfilled. No interpolation.",
+  "groups": [
+    {
+      "DN": 0.05,
+      "available_ensemble_theta": 1200,
+      "displayed_theta": 81,
+      "denominator": 10,
+      "theta_matching_decimals": 11,
+      "interpolation": false
+    },
+    {
+      "DN": 0.1,
+      "available_ensemble_theta": 857,
+      "displayed_theta": 61,
+      "denominator": 10,
+      "theta_matching_decimals": 11,
+      "interpolation": false
+    },
+    {
+      "DN": 0.2,
+      "available_ensemble_theta": 512,
+      "displayed_theta": 40,
+      "denominator": 10,
+      "theta_matching_decimals": 11,
+      "interpolation": false
+    },
+    {
+      "DN": 0.30000000000000004,
+      "available_ensemble_theta": 378,
+      "displayed_theta": 32,
+      "denominator": 10,
+      "theta_matching_decimals": 11,
+      "interpolation": false
+    }
+  ],
+  "epsilon": 1e-05,
+  "DN": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "histories_per_DN": 10,
+  "points": 44484,
+  "raw_samples_retained_in_csv": true,
+  "new_ODE_runs": 0,
+  "accepted_status": [
+    1,
+    2,
+    3
+  ],
+  "xlim": [
+    0.6,
+    2.1525000000000003
+  ],
+  "ylim": [
+    -0.07500000001803964,
+    3.135000000754056
+  ],
+  "amplitude_ylim": [
+    -0.045,
+    1.4
+  ],
+  "text_overlaps": [],
+  "histories": [
+    {
+      "id": "d01_e0_h00",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h00/TRAJECTORY.npz",
+          "theta_states_status_sha256": "03ba91e26b14b9c9c42eb6174962e400c347cc10325c94a73e6868f284939768"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h01",
+      "points": 1600,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h01/TRAJECTORY.npz",
+          "theta_states_status_sha256": "3d8c8b4521c8c1e8e88f636aee046223d1ff3bca184f3408e92054d2cf76d835"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h02",
+      "points": 1571,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h02/TRAJECTORY.npz",
+          "theta_states_status_sha256": "78bf194ee1fc7a0c6f5342a7904faf379af5f34879fcf3795ad56e8459781f8a"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h03",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h03/TRAJECTORY.npz",
+          "theta_states_status_sha256": "d73a6873a4997b2cb28a2235233c97352c50adec03d6ec896f63b44969e2a20a"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h04",
+      "points": 1571,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h04/TRAJECTORY.npz",
+          "theta_states_status_sha256": "940c9297d94e3ce58243fb38701c9cf5e52941caefa17234532e99141ac0e3c7"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h05",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h05/TRAJECTORY.npz",
+          "theta_states_status_sha256": "2cf294655e7e68faf76a7bac9cc787a9c298bd458570dbe8efdbb518b3f40208"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h06",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h06/TRAJECTORY.npz",
+          "theta_states_status_sha256": "2a8655fc0818b461c970d5fd19256439d135ab0797c6bcb5fbbef1fe9db00069"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h07",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h07/TRAJECTORY.npz",
+          "theta_states_status_sha256": "44ad9c35a9cbe75cd68729bad68712af8e280a0b9cf83ab1c8b5f4c16fb85f5a"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h08",
+      "points": 1562,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h08/TRAJECTORY.npz",
+          "theta_states_status_sha256": "867f970aea5d1d6da568a7da75a0503d75cc9c9a8b98c6abf6a105fbda0cb820"
+        }
+      ]
+    },
+    {
+      "id": "d01_e0_h09",
+      "points": 1571,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d01_e0_h09/TRAJECTORY.npz",
+          "theta_states_status_sha256": "186c992d975cac1ad2de63b489fbd33209d0e3f5ae332c17d8026fb31b0b51ea"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h00",
+      "points": 1241,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h00/TRAJECTORY.npz",
+          "theta_states_status_sha256": "b193cf3259b775cb4a8032c22e9438d869734d55f34d2a9975f623fb836abc6e"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h01",
+      "points": 1223,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h01/TRAJECTORY.npz",
+          "theta_states_status_sha256": "ed7c4578dfa589f6bfc9dafe1a83b6b9747b152b7bffa4fd4af457828deab654"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h02",
+      "points": 1241,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h02/TRAJECTORY.npz",
+          "theta_states_status_sha256": "74cc14684e832ec0a0f36b48b34b8217e139d9314ce0d94f2af7fe0c0dcf2fde"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h03",
+      "points": 1231,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h03/TRAJECTORY.npz",
+          "theta_states_status_sha256": "4353d470d55753be601350a90311870aa6b23b81399a9a22d4775c068e239b40"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h04",
+      "points": 1257,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h04/TRAJECTORY.npz",
+          "theta_states_status_sha256": "a7a12bda4e1caca86fcdd28425ebdb768d44844aab86a27da5447dc83af93d83"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h05",
+      "points": 1231,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h05/TRAJECTORY.npz",
+          "theta_states_status_sha256": "08f8cbffed0a1918b34289efa10da6de6df5e95bcfa2224630d308535b25f98c"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h06",
+      "points": 1231,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h06/TRAJECTORY.npz",
+          "theta_states_status_sha256": "5c5367b52259a0aa3ae2d712f9718322104df98caf57254dc7975f70e9fb20ea"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h07",
+      "points": 1223,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h07/TRAJECTORY.npz",
+          "theta_states_status_sha256": "c78380211d93805ea0230083840553684327e675402f05fbdd3775a7ccf4d777"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h08",
+      "points": 1223,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h08/TRAJECTORY.npz",
+          "theta_states_status_sha256": "55703eee0155290a374efe3bbb70932858ed12eefe22659a81bccdfc4395724c"
+        }
+      ]
+    },
+    {
+      "id": "d02_e0_h09",
+      "points": 1223,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d02_e0_h09/TRAJECTORY.npz",
+          "theta_states_status_sha256": "49567e454792c25011c99fcf065f238fccbf8eeb81d19559875572875868444e"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h00",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h00/TRAJECTORY.npz",
+          "theta_states_status_sha256": "1ee1bae3bc14c595fa045b3c01590a939fdb0aefc78ab51d923b7f4833baf447"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h01",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h01/TRAJECTORY.npz",
+          "theta_states_status_sha256": "a7e95a79e2d6f33175858cfb4b45413b4c08896e63da3459d04e03c6eaba7e10"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h02",
+      "points": 912,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h02/TRAJECTORY.npz",
+          "theta_states_status_sha256": "62fbc035221145e12cdf7802f027906f59ec51797020700c2c8ecc175a0f4cfe"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h03",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h03/TRAJECTORY.npz",
+          "theta_states_status_sha256": "8a786358eae63fdb38264882299b0342bb75b8964a376a89e51d6f0004af79f0"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h04",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h04/TRAJECTORY.npz",
+          "theta_states_status_sha256": "400184b16f8f1ec9155b750581f5b188dd6bf00815323c4df4683e8009bb2524"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h05",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h05/TRAJECTORY.npz",
+          "theta_states_status_sha256": "b4cd725602145e32b4be93ed67896c9f21df444503407ae5f856cdef0360fd88"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h06",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h06/TRAJECTORY.npz",
+          "theta_states_status_sha256": "5f117766779d9d488a50ecee447afef992e1eeec3ddffa7343b8e471ab7b4645"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h07",
+      "points": 912,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h07/TRAJECTORY.npz",
+          "theta_states_status_sha256": "9d1ea3c70aca5c424a71f94a55b377ba881cf130372445400d32e049f6a5f7a7"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h08",
+      "points": 912,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h08/TRAJECTORY.npz",
+          "theta_states_status_sha256": "df1b5fce04d458882fd43fe963ffb6c45da06a2f3701176a621452078300673a"
+        }
+      ]
+    },
+    {
+      "id": "d04_e0_h09",
+      "points": 859,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d04_e0_h09/TRAJECTORY.npz",
+          "theta_states_status_sha256": "ccb340c6aebf46374c1a06e86dedfe8bcd7330dd17ef26a3ac97fae0a8745513"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h00",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h00/TRAJECTORY.npz",
+          "theta_states_status_sha256": "bc4bfa82fa8df7356f578ec301f0f3d6b8f529f69ae22ee6250bdb9af598bf9e"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h01",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h01/TRAJECTORY.npz",
+          "theta_states_status_sha256": "f516ca01142e7de36235316ac4492d4f1d789f2655083241ed3d7ee06ce7a8c3"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h02",
+      "points": 760,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h02/TRAJECTORY.npz",
+          "theta_states_status_sha256": "4ee3562bf96b0149e0f4d1d79967f8c4e51f6ff6763bf22e01dd48b7f6fb0b63"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h03",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h03/TRAJECTORY.npz",
+          "theta_states_status_sha256": "b552d5afb4e0ce0e7eabec03cd26e3cb5c6a0f98f746b67da1f16c70ee32bc45"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h04",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h04/TRAJECTORY.npz",
+          "theta_states_status_sha256": "485a284c73bb343aad6521c139849d1184e43dd38c5ce9d60b60764ba977d1c0"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h05",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h05/TRAJECTORY.npz",
+          "theta_states_status_sha256": "ad899d5cd768c693b3dac7c0e169f8b507d98a2feaa00ab5a48c9ececa4185a4"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h06",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h06/TRAJECTORY.npz",
+          "theta_states_status_sha256": "55a0e2df4ce99864501e86dfc6e123b22a67e03d083380e3a029730aff3544c2"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h07",
+      "points": 778,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h07/TRAJECTORY.npz",
+          "theta_states_status_sha256": "64755bd6b3e01b45b7a64fe43cceaf88ba784fbbc33f0fb316c18cc8b3106ec3"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h08",
+      "points": 760,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h08/TRAJECTORY.npz",
+          "theta_states_status_sha256": "16fce2c65fe5fd2a28f174bf4486edb4f3892ae7404e993cb16e22012288b6ed"
+        }
+      ]
+    },
+    {
+      "id": "d06_e0_h09",
+      "points": 760,
+      "sources": [
+        {
+          "file": "independent_analysis_gpt6Astra/rgg_DN_noise_forward_20261103/results/d06_e0_h09/TRAJECTORY.npz",
+          "theta_states_status_sha256": "f477b4e2100b993507de5fd99c0a65db2af97f32ddabd97c36d5868b82774548"
+        }
+      ]
+    }
+  ]
+}

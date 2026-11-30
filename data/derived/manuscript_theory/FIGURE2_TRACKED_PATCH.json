@@ -1,0 +1,152 @@
+{
+  "checked_local": "2026-11-04T06:25:45.634415+08:00",
+  "source": "Computation/campaigns/paper_closure_12h_20261014/figures/Figure_2/Panel_a/TRAJECTORY_SOURCES.json",
+  "source_sha256": "12601f45bb7a37b7cbfa9380a387e1f338352c9088673f2418c57aa77d563eb7",
+  "definition": "Fixed physical node chosen by maximum q_i=R_i*N_i^2 at the last accepted stable patterned state. Stored labels are one-based. Two lattice histories include their recorded ancestor prefixes.",
+  "curves": [
+    {
+      "DN": 0.01,
+      "sample": "BA_N16_5_r00",
+      "fixed_terminal_patch_one_based": 3,
+      "raw_production_max_one_based": 3,
+      "plotted_samples": 1946,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_7af3a5922f45df94388a53fd.npz",
+      "source_sha256": "0eb61b24c9d9d52b4c2ff15a736321ff39c51cd8040ded749d8d9f792ca88687",
+      "prefix_count": 0,
+      "theta_end": 2.632
+    },
+    {
+      "DN": 0.01,
+      "sample": "WS_N16_0p5_r00",
+      "fixed_terminal_patch_one_based": 2,
+      "raw_production_max_one_based": 2,
+      "plotted_samples": 1564,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_5df32b3732a95ffe6d6dd36c.npz",
+      "source_sha256": "6b7de94e158b4bd17f6fd1961f033e8ab5724d17d1d595d11390356a6b09e6ed",
+      "prefix_count": 0,
+      "theta_end": 2.1545
+    },
+    {
+      "DN": 0.01,
+      "sample": "ER_N16_None_r00",
+      "fixed_terminal_patch_one_based": 11,
+      "raw_production_max_one_based": 11,
+      "plotted_samples": 1552,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_e17f9ac06d001ed4abb926ff.npz",
+      "source_sha256": "dbd1784fd284c0ecd03361302673768a15e386dfc443878aff9838b7700700f1",
+      "prefix_count": 0,
+      "theta_end": 2.1395
+    },
+    {
+      "DN": 0.01,
+      "sample": "BearValley_SSN2_netID1",
+      "fixed_terminal_patch_one_based": 7,
+      "raw_production_max_one_based": 7,
+      "plotted_samples": 1204,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_22428a6797d802bf180f6503.npz",
+      "source_sha256": "768efa3741bdac5aadb0e55fcb4fcffd5b1afc829187f33cdc40a1e69b0e118b",
+      "prefix_count": 0,
+      "theta_end": 1.7045
+    },
+    {
+      "DN": 0.01,
+      "sample": "Lattice_N16_None_r00",
+      "fixed_terminal_patch_one_based": 6,
+      "raw_production_max_one_based": 6,
+      "plotted_samples": 1367,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_837ad2917c65ae475f9d22c4.npz",
+      "source_sha256": "9c1b4c19c4c444fb9bd07fe0c0933426b9baf93241018e9dd56058584c428be0",
+      "prefix_count": 0,
+      "theta_end": 1.90825
+    },
+    {
+      "DN": 0.01,
+      "sample": "LatticeOpen_N16_4x4_r00",
+      "fixed_terminal_patch_one_based": 7,
+      "raw_production_max_one_based": 7,
+      "plotted_samples": 292,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/nonlinear_exit_Dv1_20261008/histories/exit_1778d7291695b946ff0c3d55.npz",
+      "source_sha256": "bdbb536c717d8fa2c5d741647951cac995f055717e777377c5c5251f9aefdb90",
+      "prefix_count": 1,
+      "theta_end": 1.884
+    },
+    {
+      "DN": 0.1,
+      "sample": "BA_N16_5_r00",
+      "fixed_terminal_patch_one_based": 10,
+      "raw_production_max_one_based": 10,
+      "plotted_samples": 1179,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_5c5c5eba8ba735a211e7b9a0.npz",
+      "source_sha256": "5d854d26d14ad1b372fc4fa94e1b54a2724a7303399a2505a3b533ef5950c2d0",
+      "prefix_count": 0,
+      "theta_end": 1.67325
+    },
+    {
+      "DN": 0.1,
+      "sample": "WS_N16_0p5_r00",
+      "fixed_terminal_patch_one_based": 6,
+      "raw_production_max_one_based": 6,
+      "plotted_samples": 1075,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_16b8e57976d0c3ce5cba14ce.npz",
+      "source_sha256": "b7657a7d0a5bfa3020f214baf104c392216627b7f9e6e7517eb47fc5741308cc",
+      "prefix_count": 0,
+      "theta_end": 1.54325
+    },
+    {
+      "DN": 0.1,
+      "sample": "ER_N16_None_r00",
+      "fixed_terminal_patch_one_based": 10,
+      "raw_production_max_one_based": 10,
+      "plotted_samples": 1122,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_93ac184db53f8d21f4f25fa4.npz",
+      "source_sha256": "e4cc50b762891c3babff074a49efb57452559650442adca6d1ffe7d064da6052",
+      "prefix_count": 0,
+      "theta_end": 1.602
+    },
+    {
+      "DN": 0.1,
+      "sample": "BearValley_SSN2_netID1",
+      "fixed_terminal_patch_one_based": 12,
+      "raw_production_max_one_based": 12,
+      "plotted_samples": 988,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_81e213dd4c381d92d839c565.npz",
+      "source_sha256": "31b6ebf35f3a04ce640dde012491b7d59718171e09fc26ee400255c6a628fcf5",
+      "prefix_count": 0,
+      "theta_end": 1.4345
+    },
+    {
+      "DN": 0.1,
+      "sample": "Lattice_N16_None_r00",
+      "fixed_terminal_patch_one_based": 8,
+      "raw_production_max_one_based": 8,
+      "plotted_samples": 1091,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/data/histories/fresh_b6f7055f067a00adfa5dae26.npz",
+      "source_sha256": "2a4f8d3e665fbaec821e2602c9e742ad93592ae5a24d84a81ce69a12150de3e2",
+      "prefix_count": 0,
+      "theta_end": 1.56325
+    },
+    {
+      "DN": 0.1,
+      "sample": "LatticeOpen_N16_4x4_r00",
+      "fixed_terminal_patch_one_based": 11,
+      "raw_production_max_one_based": 11,
+      "plotted_samples": 202,
+      "maximum_raw_to_plot_population_difference": 0.0,
+      "source": "Computation/campaigns/nonlinear_exit_Dv1_20261008/histories/exit_59734851a161758157440320.npz",
+      "source_sha256": "9fedea98ff4e950070dc9e2f3323c65c775732405235d07377fe6dfe8a4a04de",
+      "prefix_count": 1,
+      "theta_end": 1.539
+    }
+  ]
+}

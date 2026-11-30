@@ -1,0 +1,126 @@
+{
+  "scope": "Read-only positional return-kernel differences in the ten regular graphs already used in Figures2\u20133. No graph or trajectory is generated.",
+  "rows": [
+    {
+      "network_id": "net_078c1eed775e04889f76",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.896211966996669,
+      "s_max": 1.9373011063565018,
+      "relative_range": 0.02141668798934386,
+      "min_node_zero_based": 10,
+      "max_node_zero_based": 0,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_078c1eed775e04889f76.npz",
+      "source_sha256": "cb4ac57666bdb1da8f9368e9b87a897a0acb7c7bbf96a940a4e6f1ac33f31c95"
+    },
+    {
+      "network_id": "net_14a990051905d0dd4353",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9242899458367029,
+      "s_max": 1.9532518846154634,
+      "relative_range": 0.0149171494378057,
+      "min_node_zero_based": 0,
+      "max_node_zero_based": 1,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_14a990051905d0dd4353.npz",
+      "source_sha256": "ba3e7a20f407b2fa267f4775f0b4ee05fd6d8cacd41e1f764bf2978a8a5d4ee9"
+    },
+    {
+      "network_id": "net_5c9da121bb6d32cc75a5",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9028608631043489,
+      "s_max": 1.9372844869214647,
+      "relative_range": 0.01789247733360862,
+      "min_node_zero_based": 2,
+      "max_node_zero_based": 15,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_5c9da121bb6d32cc75a5.npz",
+      "source_sha256": "4f9ad69727e6bca23f088b7c9c6f3191240f1c8cb373d40d802d005f11c69608"
+    },
+    {
+      "network_id": "net_6b9d2ea5d4d6d0c1bec6",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.8945054568823425,
+      "s_max": 1.952450121310842,
+      "relative_range": 0.030034311231815665,
+      "min_node_zero_based": 13,
+      "max_node_zero_based": 5,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_6b9d2ea5d4d6d0c1bec6.npz",
+      "source_sha256": "daaf955f2f96739342587ea927417f98b15d19b93f71bd5f6277499ac5740aef"
+    },
+    {
+      "network_id": "net_7c50ec51d7f4d557b626",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9151842555574499,
+      "s_max": 1.955577455631787,
+      "relative_range": 0.02088148884320846,
+      "min_node_zero_based": 14,
+      "max_node_zero_based": 12,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_7c50ec51d7f4d557b626.npz",
+      "source_sha256": "9ae7ae3b5156780bad6d7681a03ed97c27400cef9cc50584a1988c3a8e9d1979"
+    },
+    {
+      "network_id": "net_902d8b77447bc26447b3",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9162108530336517,
+      "s_max": 1.950067119563093,
+      "relative_range": 0.01752890874081603,
+      "min_node_zero_based": 6,
+      "max_node_zero_based": 11,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_902d8b77447bc26447b3.npz",
+      "source_sha256": "3bf91331c8d64943dcda7277e47d986f933b7b4bd6a4c7c9b46e459ddee692aa"
+    },
+    {
+      "network_id": "net_bb23cdc99e74df50a358",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9133780881540303,
+      "s_max": 1.9515259967489336,
+      "relative_range": 0.019691166454282334,
+      "min_node_zero_based": 7,
+      "max_node_zero_based": 11,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_bb23cdc99e74df50a358.npz",
+      "source_sha256": "ad4a7f6a79fc203789a409be33d6c859d59441d4677ac15173f741b4e19a47b7"
+    },
+    {
+      "network_id": "net_bb755e858097ab5726f9",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.921613258113462,
+      "s_max": 1.9559047214884733,
+      "relative_range": 0.01766878231992109,
+      "min_node_zero_based": 14,
+      "max_node_zero_based": 12,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_bb755e858097ab5726f9.npz",
+      "source_sha256": "a98c516995c21c23eabf8507a035f4a7f8e87863fbd7bcdcbb874c0402a0d337"
+    },
+    {
+      "network_id": "net_c150089531ab51963f92",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9188416477340409,
+      "s_max": 1.9531581902456998,
+      "relative_range": 0.01769817582563979,
+      "min_node_zero_based": 9,
+      "max_node_zero_based": 2,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_c150089531ab51963f92.npz",
+      "source_sha256": "aa9e716b26a79e1ccaf8d8b4413f998b894dbec906b2775b25c4ca29140b127f"
+    },
+    {
+      "network_id": "net_e79d17308d07a93ca6ee",
+      "degree": 4,
+      "nodes": 16,
+      "s_min": 1.9208650584023725,
+      "s_max": 1.953763867444887,
+      "relative_range": 0.016941438163242766,
+      "min_node_zero_based": 2,
+      "max_node_zero_based": 14,
+      "source": "Computation/campaigns/fig34_forest_accessibility_20261010/analysis/capacity/graphs/net_e79d17308d07a93ca6ee.npz",
+      "source_sha256": "db9a0cae8666b7928d9329add484615a1c3eae193571b2dff6e7422b68a489b8"
+    }
+  ],
+  "all_graphs_have_unequal_support": true
+}

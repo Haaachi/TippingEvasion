@@ -1,0 +1,88 @@
+{
+  "source_directory": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation",
+  "model": "dN=R*N^2-theta*N-DN*L*N; dR=2-R-R*N^2-L*R",
+  "DR": 1,
+  "inputs": [
+    {
+      "file": "network.npz",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/network.npz",
+      "sha256": "43581a9602951e4cb007df02cba61515bdd3d1e5ea42424a87a277857930e271"
+    },
+    {
+      "file": "organizer_morse.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/organizer_morse.json",
+      "sha256": "84580a727cae158132d129efdcef6c97cd010d33013d97e1a6aceeb152687a20"
+    },
+    {
+      "file": "local_morse_slices.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_morse_slices.json",
+      "sha256": "2afab77c47f50616093c3f1da20eb6e9e878dd4b2b1e23e8432cd79377b29cd1"
+    },
+    {
+      "file": "MEAN_ABUNDANCE_ENSEMBLE.csv",
+      "source": "independent_analysis_gpt6Astra/rgg_all_forward_branches_20261104/MEAN_ABUNDANCE_ENSEMBLE.csv",
+      "sha256": "56cdae80cd62d16ed25548c85474e822d67d33aacfc955aa196488003b7bf631"
+    },
+    {
+      "file": "MEAN_ABUNDANCE.json",
+      "source": "independent_analysis_gpt6Astra/rgg_all_forward_branches_20261104/MEAN_ABUNDANCE.json",
+      "sha256": "6cf224c8d7e72d5a893d1b9bb59a4e2499f882a44fc217dbaf77186d9952a812"
+    }
+  ],
+  "continuation_sources": [
+    "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/trace.py",
+    "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/organizers.py",
+    "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_chart.py"
+  ],
+  "historical_path_analysis": "data/derived/rgg_paths/",
+  "scope": "Figure 5 local Morse sections; no ODE rerun in rendering.",
+  "local_route_outcomes": [
+    {
+      "file": "route_outcomes/left_route_results.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/left_route_results.json",
+      "sha256": "4bef7b4465fc8892d40b1cdc7454db045e86c5adb1dfe7d6064a5ef3db08ca4a"
+    },
+    {
+      "file": "route_outcomes/release_results.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/release_results.json",
+      "sha256": "26f53cd115279f1198027cd54e87b71ab58635a6e39b1d85f610f307aeed167f"
+    },
+    {
+      "file": "route_outcomes/LEFT_ROUTE_PROVENANCE.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/LEFT_ROUTE_PROVENANCE.json",
+      "sha256": "6e8613a4ff54798f2da663d0e000d4bba72289266cd397152c6ed77d26297c8a"
+    },
+    {
+      "file": "route_outcomes/RELEASE_PROVENANCE.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/RELEASE_PROVENANCE.json",
+      "sha256": "8884553a4f31b818cd994dd79e7f4f9f8733b85c4c3e23c3007ed5a7de72e694"
+    },
+    {
+      "file": "route_outcomes/route_input.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/route_input.json",
+      "sha256": "535bb4ef74a98267603446b8da427787b4cfec53a4c5c01cbad9802e2d12c768"
+    },
+    {
+      "file": "route_outcomes/release_input.json",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/release_input.json",
+      "sha256": "384a9a488980236b24f577dcf95ea5034b6c9cf2ccde65db7d754bd77e912b0c"
+    },
+    {
+      "file": "route_outcomes/check_left_route.py",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/check_left_route.py",
+      "sha256": "7826bfa4d6957f737ebb502da79ea0c056cfadf7a6b522225553fe3053302962"
+    },
+    {
+      "file": "route_outcomes/release_morse_fold.py",
+      "source": "independent_analysis_gpt6Astra/figure5_path_selection_20261104/accessibility_continuation/local_context/branch_patterns/release_morse_fold.py",
+      "sha256": "57052a114c5cfbc9ffdfd56ed554daf219a653852b0d2f6de9cb91523234cde5"
+    }
+  ],
+  "terminal_selection": "data/derived/rgg_paths/RGG_PATH_SUMMARY.json",
+  "current_panels": {
+    "a": "neutral RGG network",
+    "b": "mean abundance and amplitude; theta_H reference only",
+    "c": "terminal core fractions, degree-ordered, DN=0..0.35",
+    "d,e": "N33 equilibrium sections and focal peak outcomes around local Morse point"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "arms": 26,
+  "routes": [
+    {
+      "route": "c1_h02",
+      "pulse_theta": 1.19325,
+      "top_node_1based": 24,
+      "control_node_1based": 26,
+      "baseline_terminal": 5,
+      "baseline_endpoint": 1.65075,
+      "rescued_endpoint": 1.68575,
+      "improvement": 0.03500000000000014,
+      "n_targeted_rescue": 3,
+      "n_control_rescue": 0,
+      "tested_dose_threshold_bracket_fraction": [
+        0.2,
+        0.4
+      ],
+      "minimum_successful_tested_removal": 0.8809935968504675
+    },
+    {
+      "route": "c1_h32",
+      "pulse_theta": 1.18325,
+      "top_node_1based": 3,
+      "control_node_1based": 17,
+      "baseline_terminal": 3,
+      "baseline_endpoint": 1.67075,
+      "rescued_endpoint": 1.68575,
+      "improvement": 0.015000000000000124,
+      "n_targeted_rescue": 4,
+      "n_control_rescue": 0,
+      "tested_dose_threshold_bracket_fraction": [
+        0.1,
+        0.2
+      ],
+      "minimum_successful_tested_removal": 0.4820615996200383
+    }
+  ],
+  "baseline_reproduction": [
+    {
+      "route": "c1_h02",
+      "max_state_difference_from_archived_continuation": 1.026860818598152e-10,
+      "endpoint": [
+        1.65075,
+        1.652
+      ]
+    },
+    {
+      "route": "c1_h32",
+      "max_state_difference_from_archived_continuation": 4.3424375206768673e-10,
+      "endpoint": [
+        1.67075,
+        1.672
+      ]
+    }
+  ],
+  "max_equilibrium_residual": 9.615507279292501e-10,
+  "max_stable_alpha": -0.0037222317241007996,
+  "interpretation": "Finite one-off population removal. Rankings fixed before outcomes; matched absolute removal and inherited RNG streams. Extremal score comparison in two existing routes, not validation of the whole ranking or an infinitesimal-response theorem."
+}

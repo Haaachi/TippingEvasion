@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Path10",
+    "DN": 0.4,
+    "theta_fold": 0.9863158445429431,
+    "capacity": 0.9677122953502995,
+    "signed_error_percent": -1.8861655012005278,
+    "peripheral_production_fraction": 0.3384437961147971,
+    "core_1based": 1
+  },
+  {
+    "name": "Star4",
+    "DN": 0.36,
+    "theta_fold": 1.0023518845834234,
+    "capacity": 0.9996036363520753,
+    "signed_error_percent": -0.274179983458632,
+    "peripheral_production_fraction": 0.1289890843688468,
+    "core_1based": 2
+  }
+]

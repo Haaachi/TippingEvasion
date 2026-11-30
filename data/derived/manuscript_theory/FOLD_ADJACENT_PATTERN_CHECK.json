@@ -1,0 +1,119 @@
+{
+  "purpose": "Check the second-order equilibrium mortality identity near the homogeneous fold and final Turing onset; these are local equilibria, not forward histories.",
+  "results": [
+    {
+      "graph": "path10",
+      "nodes": 10,
+      "lambda2": 0.09788696740969273,
+      "DT": 0.4766701045074521,
+      "predicted_curvature": -0.04533402090149043,
+      "checks": [
+        {
+          "amplitude": 0.03,
+          "theta": 0.9999585954678999,
+          "DN": 0.4852115218009944,
+          "mortality_curvature": -0.046005035666787625,
+          "expected_curvature": -0.04533402090149043,
+          "relative_curvature_error": 0.014801571798700452,
+          "stationary_residual": 4.233809483555895e-15,
+          "exact_balance_error": 3.4843005217166656e-15,
+          "quadratic_remainder": 4.923312312077668e-07,
+          "spectral_abscissa": 0.01852460332811334
+        },
+        {
+          "amplitude": 0.01,
+          "theta": 0.9999954572748359,
+          "DN": 0.47771979096837736,
+          "mortality_curvature": -0.04542725164147221,
+          "expected_curvature": -0.04533402090149043,
+          "relative_curvature_error": 0.0020565292495093868,
+          "stationary_residual": 1.8343345505739128e-16,
+          "exact_balance_error": 1.1434673737389933e-15,
+          "quadratic_remainder": 6.45133589656662e-09,
+          "spectral_abscissa": 0.0059215325269218536
+        },
+        {
+          "amplitude": 0.003,
+          "theta": 0.9999995919159621,
+          "DN": 0.47676588534690906,
+          "mortality_curvature": -0.04534267087722791,
+          "expected_curvature": -0.04533402090149043,
+          "relative_curvature_error": 0.00019080539439197963,
+          "stationary_residual": 2.502135326189203e-16,
+          "exact_balance_error": 5.001712612877698e-16,
+          "quadratic_remainder": 5.268638037613904e-11,
+          "spectral_abscissa": 0.0017428362131896606
+        },
+        {
+          "amplitude": 0.001,
+          "theta": 0.9999999546650155,
+          "DN": 0.47668076002160437,
+          "mortality_curvature": -0.04533498454417639,
+          "expected_curvature": -0.04533402090149043,
+          "relative_curvature_error": 2.1256501558930552e-05,
+          "stationary_residual": 6.1236755141518e-16,
+          "exact_balance_error": 2.040523334001054e-15,
+          "quadratic_remainder": 6.529641132651409e-13,
+          "spectral_abscissa": 0.000577590645991306
+        }
+      ]
+    },
+    {
+      "graph": "RGG36",
+      "nodes": 36,
+      "lambda2": 0.06645188290743491,
+      "DT": 0.4839212605294397,
+      "predicted_curvature": -0.01299562558496887,
+      "checks": [
+        {
+          "amplitude": 0.03,
+          "theta": 0.9999854246892244,
+          "DN": 0.5081351897190722,
+          "mortality_curvature": -0.01619478975071568,
+          "expected_curvature": -0.01299562558496887,
+          "relative_curvature_error": 0.24617238661038843,
+          "stationary_residual": 4.0559921957519784e-14,
+          "exact_balance_error": 1.2040368702059823e-13,
+          "quadratic_remainder": 7.788863208484185e-07,
+          "spectral_abscissa": 0.013440218265284245
+        },
+        {
+          "amplitude": 0.01,
+          "theta": 0.9999986157509123,
+          "DN": 0.48573817041822476,
+          "mortality_curvature": -0.01384249087688083,
+          "expected_curvature": -0.01299562558496887,
+          "relative_curvature_error": 0.06516541172834889,
+          "stationary_residual": 1.0611594881883984e-15,
+          "exact_balance_error": 2.2408697076745088e-15,
+          "quadratic_remainder": 9.39841490476569e-09,
+          "spectral_abscissa": 0.0036619883448922464
+        },
+        {
+          "amplitude": 0.003,
+          "theta": 0.9999998824623024,
+          "DN": 0.48320349166395055,
+          "mortality_curvature": -0.013059744174981347,
+          "expected_curvature": -0.01299562558496887,
+          "relative_curvature_error": 0.004933859443183586,
+          "stationary_residual": 1.1200693591205142e-15,
+          "exact_balance_error": 8.184508368887407e-15,
+          "quadratic_remainder": -8.66065043709759e-12,
+          "spectral_abscissa": 0.0009227734417133222
+        },
+        {
+          "amplitude": 0.001,
+          "theta": 0.9999999869982178,
+          "DN": 0.4835790103247133,
+          "mortality_curvature": -0.013001782206423229,
+          "expected_curvature": -0.01299562558496887,
+          "relative_curvature_error": 0.00047374567804414625,
+          "stationary_residual": 1.7446062328888966e-15,
+          "exact_balance_error": 7.1611417967396e-15,
+          "quadratic_remainder": -2.41726567567524e-12,
+          "spectral_abscissa": 0.0002945617729977865
+        }
+      ]
+    }
+  ]
+}
