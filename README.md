@@ -14,7 +14,7 @@ Code, numerical solvers, analytical verification scripts, and source datasets ac
 │   ├── data_access.py             # SQLite + ZIP archive reader for preserved network histories
 │   ├── verify_package.py          # Zero-dependency SHA-256 verification of files & archived inputs
 │   ├── run_theory_checks.py       # Unified runner for analytical derivations & C++17 ablations
-│   ├── reproduce_all.py           # Master script to regenerate main (Figs. 1-6) and SI (Figs. S1-S5) figures
+│   ├── reproduce_all.py           # Master script to regenerate main (Figs. 1-6) and SI (Figs. S1-S10) figures
 │   ├── reproduce_figures.py       # Regenerate main figures 1-6 from archived/derived inputs
 │   ├── simulation/
 │   │   ├── quickstart_demo.py         # Minimal runnable Eq. (6) + BDF 5-patch star demo across D_A
@@ -45,7 +45,7 @@ Code, numerical solvers, analytical verification scripts, and source datasets ac
 │   │   ├── audit_star_selection.py                  # Five-patch star forward selection Wilson-interval audit (Fig. 4e)
 │   │   └── predict_rgg_overlap.py                   # Zero-parameter single-source spatial profile & overlap check (Fig. 5)
 │   ├── derive/                        # Kept symlink-free copy of ring_c16_atlas.py for legacy reproduce_figures
-│   └── plots/                         # Figure 1-6 & SI panel/composition scripts (incl. Figs. S4 and S7)
+│   └── plots/                         # Figure 1-6 & SI (Figs. S1-S10) panel/composition scripts
 ├── data/
 │   ├── FIGURE_INPUTS.json             # Manifest mapping main figures 1-4 to archived trajectories
 │   ├── catalog.sqlite                 # Content-addressed index for selected_inputs.zip
@@ -53,7 +53,7 @@ Code, numerical solvers, analytical verification scripts, and source datasets ac
 │   ├── rgg_history_ledger.csv         # Complete 550-history random geometric graph ledger
 │   ├── tables/                        # Tabulated threshold summaries
 │   ├── derived/                       # Verified continuation, Morse slice, Figure 6 & RGG derived outputs
-│   └── supplementary/                 # Consolidated tables/JSONs for Supplementary Figures S1-S5
+│   └── supplementary/                 # Consolidated tables/JSONs for Supplementary Figures S1-S3, S5-S6
 ├── environment/
 │   └── tested-versions.json           # Exact Python library versions verified during development
 ├── LICENSE                            # MIT License
@@ -80,9 +80,10 @@ python3 -m pip install -r requirements.txt
    ```bash
    python3 code/simulation/quickstart_demo.py
    ```
-3. **Reproduce Supplementary Figures S1–S5 and Figure 5d,e (pure Python standard library):**
+3. **Reproduce pure-stdlib Supplementary Figures (S1, S2, S3, S5, S6) and Figure 5d,e (Python stdlib only), or all ten SI figures S1–S10 (with NumPy/SciPy/Matplotlib):**
    ```bash
    python3 code/reproduce_all.py --si-only --output output
+   python3 code/reproduce_all.py --all-si --output output
    python3 code/reproduce_all.py --fig5-de-only --output output
    ```
 4. **Compile and run the C++17 cross-model Morse universality & ablation solver:**
@@ -112,6 +113,9 @@ python3 -m pip install -r requirements.txt
 | **Fig. S5** | `code/interventions/rgg_competitor_removal/{prepare.py, run.py, analyze.py}` | `code/plots/render_si_figures.py` | `data/supplementary/rgg_intervention/` |
 | **Fig. S6** | `code/continuation/star4/calculate_star4_branch.py`, `code/continuation/path10/*.py`, `check_exact_persistence_bound.py` | `code/plots/render_si_figures.py` | `data/supplementary/persistence_regimes/` |
 | **Fig. S7** | `code/analysis/compute_fig6_edge_bifurcations.py`, `code/analysis/verify_fig6_path_cycle_exclusion.py` | `code/plots/render_si_fig6_bifurcations.py` | `data/derived/figure6_theory/FIG6_EDGE_BIFURCATIONS.json`, `data/derived/manuscript_theory/FIG6_PATH_CYCLE_EXCLUSION_AUDIT.json` |
+| **Fig. S8** | `code/interventions/capacity_fold_audit/prepare_capacity.py`, `code/simulation/quasistatic_ode_engine.py` | `code/plots/render_si_s8_theta_end.py` | `data/catalog.sqlite`, `data/archives/selected_inputs.zip`, `data/derived/rgg_paths/` |
+| **Fig. S9** | `code/simulation/quasistatic_ode_engine.py` | `code/plots/render_si_s9_surviving_fraction.py` | `data/catalog.sqlite`, `data/archives/selected_inputs.zip`, `data/derived/rgg_paths/` |
+| **Fig. S10** | `code/simulation/size_scaling_campaign.py`, Newton 24×24 equilibrium solver in `render_si_s10_terminal_mechanisms.py` | `code/plots/render_si_s10_terminal_mechanisms.py` | `data/catalog.sqlite`, `data/archives/selected_inputs.zip`, `data/derived/rgg_paths/` |
 | **S5 noise/ramp** | `code/analysis/star5_noise_ramp_robustness.cpp` | — | `data/derived/manuscript_theory/STAR5_NOISE_RAMP_ROBUSTNESS.json` |
 
 ## Third-Party Data Provenance

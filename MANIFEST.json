@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10335,
-      "sha256": "aa34364e08b85cb49a83709a21970d2dd230b650b615de18f0c3421dd3644b59"
+      "bytes": 11200,
+      "sha256": "31c6f5da3c9377b6e060aa0bc726b107577b935caef4111f952090510b19d5ea"
     },
     {
       "path": "code/analysis/audit_star_selection.py",
@@ -333,8 +333,23 @@
     },
     {
       "path": "code/plots/render_si_figures.py",
-      "bytes": 57595,
-      "sha256": "655335cfe8e234b041345427e5ba7f5a44331555c67ceb3f9f5befa9e2437d10"
+      "bytes": 57626,
+      "sha256": "0c4d644012f7c5855a8ecdf81f0b45258f8c6d0129aadb1d1d0fd1d94452f640"
+    },
+    {
+      "path": "code/plots/render_si_s10_terminal_mechanisms.py",
+      "bytes": 16695,
+      "sha256": "0ceae327391ce49f14644bbe37967d9de2bcf4b9635dd1ed3536861ceb46fb11"
+    },
+    {
+      "path": "code/plots/render_si_s8_theta_end.py",
+      "bytes": 12841,
+      "sha256": "b0ee31c24e9c3bc3af82016ff6ce42ad6dc0544f0eddb6b4af7536df4aad25ad"
+    },
+    {
+      "path": "code/plots/render_si_s9_surviving_fraction.py",
+      "bytes": 10318,
+      "sha256": "c17ad5ad89d4df51dc297db0f337b7d14bc097f69747bad1ace083305544b49e"
     },
     {
       "path": "code/plots/render_si_star_orientation_scaling.py",
@@ -348,8 +363,8 @@
     },
     {
       "path": "code/reproduce_all.py",
-      "bytes": 1545,
-      "sha256": "77dd57a263f6c4a8206c8dbfb2085f5cb861985518d8f980798fd185668d89ca"
+      "bytes": 2141,
+      "sha256": "f81345c99291b8a38fb8d6878d62c8c199af43b6f0d8ee1da8bc6716b4c2ffda"
     },
     {
       "path": "code/reproduce_figures.py",

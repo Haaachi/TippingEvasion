@@ -459,8 +459,8 @@ def build_s2():
     ca.draw_box_and_ticks(
         xticks=[1.0, 1.5, 2.0, 2.5], xticklabels=["1.0", "1.5", "2.0", "2.5"],
         yticks=[1.0, 1.5, 2.0, 2.5], yticklabels=["1.0", "1.5", "2.0", "2.5"],
-        xlabel=f"Full-system fold {math_it('θ')}{sub('end')}{sup('branch')}",
-        ylabel=f"Predicted capacity {math_it('κ')}{sub('c')}",
+        xlabel=f"Persistence limit {math_it('θ')}{sub('end')}{sup('branch')}",
+        ylabel=f"Survival capacity {math_it('κ')}{sub('c')}",
         xlabel_pad=19, ylabel_pad=24,
     )
     # Vector circumflex over italic κ in y-axis label of panel a (vertical text, rotated -90 around xs[0]-24, ay+ah/2)
@@ -511,7 +511,7 @@ def build_s2():
         yticks=[1e-7, 1e-6, 1e-5], yticklabels=[f"10{sup('−7')}", f"10{sup('−6')}", f"10{sup('−5')}"],
         yminor=[2e-8, 4e-8, 6e-8, 8e-8, 2e-7, 4e-7, 6e-7, 8e-7, 2e-6, 4e-6, 6e-6, 8e-6, 2e-5],
         xlabel=f"Population dispersal {math_it('D')}{sub('N')}",
-        ylabel=f"Fold difference {math_it('κ')}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}",
+        ylabel=f"Capacity difference {math_it('κ')}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}",
         xlabel_pad=19, ylabel_pad=27,
     )
 
@@ -535,10 +535,10 @@ def build_s2():
     # Panel a ylabel center: (xs[0]-24, ay+ah/2 = 72). Let's keep text as "κ̂_c" using combining U+0302 ONLY if Illustrator likes it, or test in PNG!
     # Wait: let's patch ca/cc labels to use \u03ba\u0302 right now cleanly:
     kappa_hat = "\u03ba\u0302"
-    ca_y_old = f"Predicted capacity {math_it('κ')}{sub('c')}"
-    ca_y_new = f"Predicted capacity {math_it(kappa_hat)}{sub('c')}"
-    cc_y_old = f"Fold difference {math_it('κ')}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}"
-    cc_y_new = f"Fold difference {math_it(kappa_hat)}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}"
+    ca_y_old = f"Survival capacity {math_it('κ')}{sub('c')}"
+    ca_y_new = f"Survival capacity {math_it(kappa_hat)}{sub('c')}"
+    cc_y_old = f"Capacity difference {math_it('κ')}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}"
+    cc_y_new = f"Capacity difference {math_it(kappa_hat)}{sub('c')} − {math_it('θ')}{sub('end,c')}{sup('branch')}"
     ca.fg_elems = [s.replace(ca_y_old, ca_y_new) for s in ca.fg_elems]
     cc.fg_elems = [s.replace(cc_y_old, cc_y_new) for s in cc.fg_elems]
 
@@ -830,7 +830,7 @@ def build_s4():
             xticks=[0.0, 0.5, 1.0, 1.5, 2.0], xticklabels=["0", "0.5", "1.0", "1.5", "2.0"],
             yticks=[1.65, 1.67, 1.69], yticklabels=["1.65", "1.67", "1.69"],
             xlabel=f"Removed population {math_it('ΔN')}",
-            ylabel=f"Last living mortality {math_it('θ')}{sub('end')}",
+            ylabel=f"Persistence limit {math_it('θ')}{sub('end')}",
             title=ttl, xlabel_pad=19, ylabel_pad=28,
         )
         c_panels.append((ltr, ax))
@@ -841,7 +841,7 @@ def build_s4():
         {"letter": "c", "canvas": c_panels[0][1], "letter_dx": 34, "crop_margins": (40, 8, 16, 26)},
         {"letter": "d", "canvas": c_panels[1][1], "letter_dx": 34, "crop_margins": (40, 8, 16, 26)},
     ]
-    save_figure_bundle("Figure_S4", W, H, panel_specs)
+    save_figure_bundle("Figure_S5", W, H, panel_specs)
 
 
 # ==============================================================================
@@ -952,14 +952,14 @@ def build_s5():
     cc.fg_elems.append(f'<line x1="{lx+4:.2f}" y1="{ly+7:.2f}" x2="{lx+16:.2f}" y2="{ly+7:.2f}" stroke="{BLUE}" stroke-width="1.35"/>')
     cc.text(lx + 19, ly + 9.3, "Full leaf-branch fold", size=6.2)
     cc.fg_elems.append(f'<line x1="{lx+4:.2f}" y1="{ly+17:.2f}" x2="{lx+16:.2f}" y2="{ly+17:.2f}" stroke="{ORANGE}" stroke-width="1.15" stroke-dasharray="3.5,2.0"/>')
-    cc.text(lx + 19, ly + 19.3, "Single-source capacity", size=6.2)
+    cc.text(lx + 19, ly + 19.3, f"Survival capacity {math_it('\u03ba\u0302')}", size=6.2)
     cc.marker(lx + 10, ly + 27, shape="o", r=1.8, fill="white", stroke=TEAL, sw=0.9, data_coords=False, layer="fg")
     cc.text(lx + 19, ly + 29.3, "Verified stable state", size=6.2)
     cc.draw_box_and_ticks(
         xticks=[0.30, 0.32, 0.34, 0.36, 0.38],
         yticks=[0.99, 1.00, 1.01, 1.02, 1.03, 1.04], yticklabels=["0.99", "1.00", "1.01", "1.02", "1.03", "1.04"],
         xlabel=f"Population dispersal {math_it('D')}{sub('N')}",
-        ylabel=f"Fold mortality {math_it('θ')}",
+        ylabel=f"Persistence limit {math_it('θ')}",
         title="Four-patch star: stable postfold cutoff",
         xlabel_pad=19, ylabel_pad=28,
     )
@@ -1014,7 +1014,7 @@ def build_s5():
         {"letter": "c", "canvas": cc, "letter_dx": 34, "crop_margins": (40, 8, 16, 26)},
         {"letter": "d", "canvas": cd, "letter_dx": 34, "crop_margins": (40, 8, 16, 26)},
     ]
-    save_figure_bundle("Figure_S5", W, H, panel_specs)
+    save_figure_bundle("Figure_S6", W, H, panel_specs)
 
 
 def main():
