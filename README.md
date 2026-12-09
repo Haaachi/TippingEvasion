@@ -36,12 +36,16 @@ Code, numerical solvers, analytical verification scripts, and source datasets ac
 │   │   └── capacity_fold_audit/       # Ensemble single-source capacity & 376-fold audits (Fig. 2-3, Fig. S2)
 │   ├── analysis/
 │   │   ├── reconnection_universality_ablations.cpp  # C++17 Morse organizer, universality & ablations (Fig. S3)
-│   │   ├── compute_fig6_theory.py     # Spectral onset envelopes & single-source capacity bounds (Fig. 6)
-│   │   ├── check_*.py                 # Exact analytical map, expansion, Morse & persistence checks
-│   │   ├── audit_star_selection.py    # Five-patch star forward selection Wilson-interval audit (Fig. 4e)
-│   │   └── predict_rgg_overlap.py     # Zero-parameter single-source spatial profile & overlap check (Fig. 5)
+│   │   ├── star5_noise_ramp_robustness.cpp          # C++17 finite-rate ramping & stochastic noise robustness on S_5
+│   │   ├── compute_star_orientation_reversal.py     # Star Morse curvature decomposition & k=3..100 scaling (Fig. S4)
+│   │   ├── compute_fig6_theory.py                   # Spectral onset envelopes & single-source capacity bounds (Fig. 6)
+│   │   ├── compute_fig6_edge_bifurcations.py        # Full-system edge-D_N bifurcations & forward dynamics (Fig. S7)
+│   │   ├── verify_fig6_path_cycle_exclusion.py      # 500-seed multi-start Newton postfold exclusion audit (P_16, C_16)
+│   │   ├── check_*.py                               # Exact analytical map, expansion, Morse & persistence checks
+│   │   ├── audit_star_selection.py                  # Five-patch star forward selection Wilson-interval audit (Fig. 4e)
+│   │   └── predict_rgg_overlap.py                   # Zero-parameter single-source spatial profile & overlap check (Fig. 5)
 │   ├── derive/                        # Kept symlink-free copy of ring_c16_atlas.py for legacy reproduce_figures
-│   └── plots/                         # Figure 1-6 panel/composition scripts & pure-Python render_si_figures.py
+│   └── plots/                         # Figure 1-6 & SI panel/composition scripts (incl. Figs. S4 and S7)
 ├── data/
 │   ├── FIGURE_INPUTS.json             # Manifest mapping main figures 1-4 to archived trajectories
 │   ├── catalog.sqlite                 # Content-addressed index for selected_inputs.zip
@@ -104,8 +108,11 @@ python3 -m pip install -r requirements.txt
 | **Table S1, Fig. S1** | `code/cross_models/verify_{saturating_cooperation, fhn, two_field_sis}.py` | `code/plots/render_si_figures.py` | `data/supplementary/cross_model/` |
 | **Fig. S2** | `code/interventions/capacity_fold_audit/{prepare_folds.py, audit_folds.py}`, `check_full_fold_expansion.py` | `code/plots/render_si_figures.py` | `data/supplementary/capacity_audit/`, `data/derived/manuscript_theory/` |
 | **Fig. S3** | `code/analysis/reconnection_universality_ablations.cpp` | `code/plots/render_si_figures.py` | `data/derived/manuscript_theory/MORSE_UNIVERSALITY_ABLATIONS.json` |
-| **Fig. S4** | `code/interventions/rgg_competitor_removal/{prepare.py, run.py, analyze.py}` | `code/plots/render_si_figures.py` | `data/supplementary/rgg_intervention/` |
-| **Fig. S5** | `code/continuation/star4/calculate_star4_branch.py`, `code/continuation/path10/*.py`, `check_exact_persistence_bound.py` | `code/plots/render_si_figures.py` | `data/supplementary/persistence_regimes/` |
+| **Fig. S4** | `code/analysis/compute_star_orientation_reversal.py` | `code/plots/render_si_star_orientation_scaling.py` | `data/derived/manuscript_theory/STAR_ORIENTATION_REVERSAL.json` |
+| **Fig. S5** | `code/interventions/rgg_competitor_removal/{prepare.py, run.py, analyze.py}` | `code/plots/render_si_figures.py` | `data/supplementary/rgg_intervention/` |
+| **Fig. S6** | `code/continuation/star4/calculate_star4_branch.py`, `code/continuation/path10/*.py`, `check_exact_persistence_bound.py` | `code/plots/render_si_figures.py` | `data/supplementary/persistence_regimes/` |
+| **Fig. S7** | `code/analysis/compute_fig6_edge_bifurcations.py`, `code/analysis/verify_fig6_path_cycle_exclusion.py` | `code/plots/render_si_fig6_bifurcations.py` | `data/derived/figure6_theory/FIG6_EDGE_BIFURCATIONS.json`, `data/derived/manuscript_theory/FIG6_PATH_CYCLE_EXCLUSION_AUDIT.json` |
+| **S5 noise/ramp** | `code/analysis/star5_noise_ramp_robustness.cpp` | — | `data/derived/manuscript_theory/STAR5_NOISE_RAMP_ROBUSTNESS.json` |
 
 ## Third-Party Data Provenance
 

@@ -1,0 +1,105 @@
+{
+  "description": "Multi-start Newton audit for nontrivial postfold equilibria (theta=1.0005) on P_16 and C_16.",
+  "graphs": [
+    {
+      "name": "Path_16",
+      "M": 16,
+      "lambda2": 0.038429439193539014,
+      "DT": 0.490573762708033,
+      "DB": 0.4952864625003735,
+      "theta_test": 1.0005,
+      "sweeps": [
+        {
+          "DN": 0.355,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 78,
+          "n_stable_equilibria": 49,
+          "max_N": 1.4043965090468389
+        },
+        {
+          "DN": 0.365,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.37,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.4,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.45,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        }
+      ]
+    },
+    {
+      "name": "Cycle_16",
+      "M": 16,
+      "lambda2": 0.15224093497742638,
+      "DT": 0.4646319953070163,
+      "DB": 0.4822938212946107,
+      "theta_test": 1.0005,
+      "sweeps": [
+        {
+          "DN": 0.355,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 102,
+          "n_stable_equilibria": 63,
+          "max_N": 1.4044009978145713
+        },
+        {
+          "DN": 0.365,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.37,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.4,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        },
+        {
+          "DN": 0.45,
+          "below_DT": true,
+          "n_seeds": 500,
+          "n_nontrivial_equilibria": 0,
+          "n_stable_equilibria": 0,
+          "max_N": null
+        }
+      ]
+    }
+  ]
+}

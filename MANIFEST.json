@@ -13,8 +13,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9135,
-      "sha256": "395106d8b0bfbe80445db5cea75655483bbcbdb2ad7fae0596642c63b11bd25f"
+      "bytes": 10335,
+      "sha256": "aa34364e08b85cb49a83709a21970d2dd230b650b615de18f0c3421dd3644b59"
     },
     {
       "path": "code/analysis/audit_star_selection.py",
@@ -42,9 +42,19 @@
       "sha256": "f0449a44f38f184d0d9aeb0e2528f514d617d81c936b9e1e124772ed4e5c037d"
     },
     {
+      "path": "code/analysis/compute_fig6_edge_bifurcations.py",
+      "bytes": 23168,
+      "sha256": "6cf341096d720cc15f199cea856677746f1200051406ad82068b7fe85de350ad"
+    },
+    {
       "path": "code/analysis/compute_fig6_theory.py",
       "bytes": 10911,
       "sha256": "942c6ef391fd343b3b9793d5651986adb412ab10f1028686916dff70adc78041"
+    },
+    {
+      "path": "code/analysis/compute_star_orientation_reversal.py",
+      "bytes": 26378,
+      "sha256": "f3eaea1d428780945f3aa0436511ebe03f7dfbf433d180012c3527375e7b044d"
     },
     {
       "path": "code/analysis/predict_rgg_overlap.py",
@@ -55,6 +65,16 @@
       "path": "code/analysis/reconnection_universality_ablations.cpp",
       "bytes": 44030,
       "sha256": "59a1be28f39209d381a6b56f84b5c15eb4015c83230e90d43330704eb1a3fe85"
+    },
+    {
+      "path": "code/analysis/star5_noise_ramp_robustness.cpp",
+      "bytes": 14126,
+      "sha256": "d455ae22d83822211ac5938940136a23f67b741e2526413a428a5fa7140f0c7d"
+    },
+    {
+      "path": "code/analysis/verify_fig6_path_cycle_exclusion.py",
+      "bytes": 5023,
+      "sha256": "f11ce7724907c691c8dc3e3f33fd969aa27509db0dad2c62eaab5d47d652830b"
     },
     {
       "path": "code/continuation/path10/branches.py",
@@ -307,9 +327,19 @@
       "sha256": "c5103e3f0313f6bd7dc346ccb2f1a69e55ed60585e13ff02b730def74f14b8af"
     },
     {
+      "path": "code/plots/render_si_fig6_bifurcations.py",
+      "bytes": 31652,
+      "sha256": "6f028a567edb82641112c6c38665317cce06ccef16cc17a9f24ea74f95233572"
+    },
+    {
       "path": "code/plots/render_si_figures.py",
       "bytes": 57595,
       "sha256": "655335cfe8e234b041345427e5ba7f5a44331555c67ceb3f9f5befa9e2437d10"
+    },
+    {
+      "path": "code/plots/render_si_star_orientation_scaling.py",
+      "bytes": 19841,
+      "sha256": "342b33097e8e513b091775be03416de982d6d72c1078162980586cd062a07724"
     },
     {
       "path": "code/plots/update_fig1_panel_b.py",
@@ -402,6 +432,11 @@
       "sha256": "c2912f5ee478dd6a8006feb6868ef38efb7e4e84e67c483fd0059cbb000ba369"
     },
     {
+      "path": "data/derived/figure6_theory/FIG6_EDGE_BIFURCATIONS.json",
+      "bytes": 5149630,
+      "sha256": "5be36188757dc51454d088058cfa86c25d0957cefd56dbb04bed3e113ed7c6a3"
+    },
+    {
       "path": "data/derived/figure6_theory/RESULTS.json",
       "bytes": 87692,
       "sha256": "4fdbcc3688398def32292c68a8f63fcf0a98744f8904324cf49bbf1239bdc59c"
@@ -460,6 +495,11 @@
       "path": "data/derived/manuscript_theory/EXACT_PERSISTENCE_BOUND.json",
       "bytes": 143698,
       "sha256": "8b1161f1465e225abdfa2da0590decde2f077ba65781838f33e4ba4be048bcde"
+    },
+    {
+      "path": "data/derived/manuscript_theory/FIG6_PATH_CYCLE_EXCLUSION_AUDIT.json",
+      "bytes": 2555,
+      "sha256": "f7b37f1ecffec805707357fe83f2a65e8514fa18821747abca54dc463d514d19"
     },
     {
       "path": "data/derived/manuscript_theory/FIGURE2_FAMILY_LINE_AUDIT.json",
@@ -547,6 +587,11 @@
       "sha256": "3cab0d151729b441a95301d1cfb7c8725358a71f7300e2f1187fec79d5321b34"
     },
     {
+      "path": "data/derived/manuscript_theory/STAR5_NOISE_RAMP_ROBUSTNESS.json",
+      "bytes": 174640,
+      "sha256": "3cfb863fbf48a1418812091d318e901da61add0a43ab1c6d771d6a036cf3dbff"
+    },
+    {
       "path": "data/derived/manuscript_theory/STAR5_RIGHT_CASE.json",
       "bytes": 1581,
       "sha256": "711fd141ab750de13206b9d5fc9f3a64c7052f0bfc45833019f2e6e5688084e3"
@@ -560,6 +605,11 @@
       "path": "data/derived/manuscript_theory/STAR_ENTRY_SWITCH.json",
       "bytes": 1604,
       "sha256": "41717f6bae9ae752410873045c6206e18e33e5616ea2326dd78831d6452627bd"
+    },
+    {
+      "path": "data/derived/manuscript_theory/STAR_ORIENTATION_REVERSAL.json",
+      "bytes": 2969241,
+      "sha256": "5b37b2ac1b2df5711ba45e60517ece45b5170ac28375636143ea8ae87318eb53"
     },
     {
       "path": "data/derived/rgg_morse/MEAN_ABUNDANCE.json",
