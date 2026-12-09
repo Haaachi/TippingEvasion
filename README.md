@@ -1,8 +1,8 @@
-# Evasion of Tipping Through Network-Organized Pattern Formation
+# Accessible and Inaccessible Routes to Tipping Evasion on Dispersal Networks
 
 Code, numerical solvers, analytical verification scripts, and source datasets accompanying the manuscript:
 
-> **Evasion of tipping through network-organized pattern formation**
+> **Accessible and inaccessible routes to tipping evasion on dispersal networks**
 > Zifeng Hu, Wei Gou, Junfeng Li, Wei Lin, Yang-Yu Liu & Jiliang Hu
 
 ## Repository Structure
